@@ -15,12 +15,19 @@ for (const [name, id] of Object.entries(CH)) {
         }
     } catch (e) { console.error('FAIL', name, String(e)); }
 }
-// keep only embeddable videos (oembed 200)
-const ok = [];
+// Accumulate: keep previously found videos (RSS only shows the latest ~15 per channel), drop anything older than 9 days.
+const out = process.argv[2] || 'highlights.json';
+let old = [];
+try { old = JSON.parse(fs.readFileSync(out, 'utf8')).items || []; }
+catch (e) { try { old = (await (await fetch('https://matchtime-amr.github.io/match-time/highlights.json?x=' + Date.now())).json()).items || []; } catch (e2) { /* first run */ } }
+const known = new Set(old.map((x) => x.v));
+const ok = old.filter((x) => Date.now() - new Date(x.p).getTime() < 9 * 86400000);
 for (const it of items) {
+    if (known.has(it.v)) continue;
     if (/classic|best of|top \d|top goals|preview|press conference|\blive\b|training|inside|fantasy|fpl|reaction|interview|trailer|promo|build-?up|lineups?|behind the scenes|mic'?d/i.test(it.t)) continue;
     const r = await fetch(`https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=${it.v}&format=json`);
     if (r.status === 200) ok.push(it);
 }
-fs.writeFileSync(process.argv[2] || 'highlights.json', JSON.stringify({ generated: new Date().toISOString(), items: ok }));
+ok.sort((a, b) => new Date(b.p) - new Date(a.p));
+fs.writeFileSync(out, JSON.stringify({ generated: new Date().toISOString(), items: ok }));
 console.log('videos', items.length, 'embeddable highlights', ok.length);
