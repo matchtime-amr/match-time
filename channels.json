@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T10:53:07.403Z",
+ "generated": "2026-12-05T10:55:21.182Z",
  "note": "carriers from official sources only; empty carriers = unverified. free: true/false/null (null = not confirmed by an official source). free first inside each league",
  "leagues": {
   "epl": {
@@ -2593,6 +2593,27 @@
      }
     ],
     "note": "القناة الرياضية المغربية"
+   },
+   {
+    "name": "Abu Dhabi Sports 1 / 2 HD",
+    "free": true,
+    "euro": null,
+    "lang": "عربي",
+    "carriers": [
+     {
+      "sat": "Badr 8",
+      "pos": "26°E",
+      "tp": "11805 H · SR 30000 · FEC 3/4",
+      "src": "KingOfSat (Clear)"
+     },
+     {
+      "sat": "Eutelsat 7 West A",
+      "pos": "7.3°W",
+      "tp": "11410 H · SR 30000 · FEC 3/4",
+      "src": "KingOfSat (Clear)"
+     }
+    ],
+    "note": "أبوظبي الرياضية"
    },
    {
     "name": "Dubai Sports 1 / 2 HD",
