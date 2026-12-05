@@ -1,7 +1,8 @@
 // Fetch latest videos from official league YouTube channels (RSS, no key) -> public/highlights.json
 // Usage: node highlights.mjs [out.json]   (Node 18+, no packages, no login, ~15 s). Writes highlights.json in the current folder, then upload it to the repo root like fixtures.json.
 import fs from 'fs';
-const CH = { 'Premier League': 'UCG5qGWdu8nIRZqJ_GgDwQ-w', 'LALIGA': 'UCTv-XvfzLX3i4IGWAm4sbmA', 'Serie A': 'UCBJeMCIeLQos7wacox4hmLQ', 'UEFA': 'UCyGa1YEx9ST66rYrJTGIKOw', 'Bundesliga': 'UC6UL29enLNe4mqwTfAyeNuw' };
+const CH = { 'Premier League': 'UCG5qGWdu8nIRZqJ_GgDwQ-w', 'LALIGA': 'UCTv-XvfzLX3i4IGWAm4sbmA', 'Serie A': 'UCBJeMCIeLQos7wacox4hmLQ', 'UEFA': 'UCyGa1YEx9ST66rYrJTGIKOw', 'Bundesliga': 'UC6UL29enLNe4mqwTfAyeNuw',
+  'Ligue 1': 'UCQsH5XtIc9hONE1BQjucM0g', 'Saudi Pro League': 'UCqXAWrjSgLb0EPa_icPt-pw', 'Süper Lig': 'UC8W51NTJvusqK0_BBVxqe8g', 'Egyptian Pro League': 'UCc6TnDj0mcXTXIP1YW-RHFg' };
 const dec = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 const items = [];
 for (const [name, id] of Object.entries(CH)) {
@@ -24,7 +25,7 @@ const known = new Set(old.map((x) => x.v));
 const ok = old.filter((x) => Date.now() - new Date(x.p).getTime() < 9 * 86400000);
 for (const it of items) {
     if (known.has(it.v)) continue;
-    if (/classic|best of|top \d|top goals|preview|press conference|\blive\b|training|inside|fantasy|fpl|reaction|interview|trailer|promo|build-?up|lineups?|behind the scenes|mic'?d/i.test(it.t)) continue;
+    if (/classic|best of|top \d|top goals|preview|press conference|\blive\b|training|inside|fantasy|fpl|reaction|interview|trailer|promo|build-?up|lineups?|behind the scenes|mic'?d|#shorts|\bshorts?\b|top arrêts|bangers/i.test(it.t)) continue;
     const r = await fetch(`https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=${it.v}&format=json`);
     if (r.status === 200) ok.push(it);
 }
