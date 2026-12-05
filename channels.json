@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T11:05:15.807Z",
+ "generated": "2026-12-05T11:08:03.365Z",
  "note": "carriers from official sources only; empty carriers = unverified. free: true/false/null (null = not confirmed by an official source). free first inside each league",
  "leagues": {
   "epl": {
@@ -446,6 +446,20 @@
        "src": "bein.com/en/frequencies"
       }
      ]
+    },
+    {
+     "name": "Sky Sports Premier League",
+     "free": false,
+     "lang": "إنجليزي",
+     "carriers": [
+      {
+       "sat": "Astra 2E",
+       "pos": "28.2°E",
+       "tp": "12090 V · SR 29500 · FEC 8/9",
+       "src": "GoalSat + KingOfSat"
+      }
+     ],
+     "note": "مشفّرة (VideoGuard) — ناقل البريميرليج في بريطانيا"
     }
    ]
   },
@@ -893,6 +907,34 @@
        "src": "bein.com/en/frequencies"
       }
      ]
+    },
+    {
+     "name": "M+ LaLiga (إسبانيا)",
+     "free": false,
+     "lang": "إسباني",
+     "carriers": [
+      {
+       "sat": "Astra 1M",
+       "pos": "19.2°E",
+       "tp": "10876 V · SR 22000 · FEC 5/6",
+       "src": "GoalSat"
+      }
+     ],
+     "note": "مشفّرة — ناقل الليجا في إسبانيا"
+    },
+    {
+     "name": "DAZN LaLiga (إسبانيا)",
+     "free": false,
+     "lang": "إسباني",
+     "carriers": [
+      {
+       "sat": "Astra 1KR",
+       "pos": "19.2°E",
+       "tp": "11127 V · SR 22000 · FEC 2/3",
+       "src": "GoalSat"
+      }
+     ],
+     "note": "مشفّرة (NagraVision)"
     }
    ]
   },
@@ -2285,6 +2327,20 @@
      "lang": "ألماني",
      "carriers": [],
      "note": "ملخصات البوندسليجا مش بث كامل — sportschau.de"
+    },
+    {
+     "name": "Sky Sport Bundesliga",
+     "free": false,
+     "lang": "ألماني",
+     "carriers": [
+      {
+       "sat": "Astra 1N",
+       "pos": "19.2°E",
+       "tp": "12304 H · SR 27500 · FEC 9/10",
+       "src": "LyngSat + GoalSat"
+      }
+     ],
+     "note": "مشفّرة (VideoGuard) — ناقل البوندسليجا في ألمانيا"
     }
    ]
   },
@@ -2318,6 +2374,20 @@
      "lang": "عربي / إنجليزي",
      "carriers": [],
      "note": "مفيش قناة فضائية"
+    },
+    {
+     "name": "DAZN 1 Italia",
+     "free": false,
+     "lang": "إيطالي",
+     "carriers": [
+      {
+       "sat": "Hot Bird 13F",
+       "pos": "13°E",
+       "tp": "11843 V · SR 29900 · FEC 5/6",
+       "src": "GoalSat"
+      }
+     ],
+     "note": "مشفّرة (VideoGuard) — ناقل السيري آ في إيطاليا"
     }
    ]
   },
@@ -2416,6 +2486,20 @@
      "lang": "عربي / تركي",
      "carriers": [],
      "note": "مفيش قناة فضائية مؤكدة في MENA"
+    },
+    {
+     "name": "beIN Sports Türkiye 1",
+     "free": false,
+     "lang": "تركي",
+     "carriers": [
+      {
+       "sat": "Türksat 3A",
+       "pos": "42°E",
+       "tp": "11180 H · SR 30000 · FEC 3/4",
+       "src": "GoalSat (KingOfSat بيدي ترددات تانية على 42°E)"
+      }
+     ],
+     "note": "مشفّرة (Irdeto) — ناقل السوبر ليج في تركيا"
     }
    ]
   }
