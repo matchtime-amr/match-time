@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T10:26:22.609Z",
+ "generated": "2026-12-05T10:28:16.561Z",
  "note": "carriers from official sources only; empty carriers = unverified. free first inside each league",
  "leagues": {
   "epl": {
@@ -2239,7 +2239,8 @@
   },
   "bundesliga": {
    "name": "الدوري الألماني",
-   "src": "bundesliga-group.com — MBC GROUP مجانًا من 2025/26؛ التردد من arabsat.com",
+   "src": "bundesliga-group.com (21/8/2025): ٣ ماتشات في الأسبوع على MBC Action مجانًا، وكل الماتشات على Shahid؛ التردد من arabsat.com",
+   "note": "ماتش الافتتاح بس على MBC1 (قمره لسه مش متأكد)",
    "channels": [
     {
      "name": "MBC Action",
@@ -2252,8 +2253,14 @@
        "tp": "11270 V · SR 27500 · FEC 5/6 · DVB-S",
        "src": "arabsat.com/arabsat-channel/mbc-action-1532"
       }
-     ],
-     "note": "بيان البوندسليجا بيقول قنوات MBC من غير تحديد؛ دي القناة اللي بتنزل عليها ملخصات البوندسليجا"
+     ]
+    },
+    {
+     "name": "Shahid (منصة إنترنت)",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [],
+     "note": "كل ماتشات البوندسليجا أونلاين"
     }
    ]
   },
