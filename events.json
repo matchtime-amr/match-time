@@ -1,0 +1,264 @@
+{
+ "generated": "2026-12-05T13:14:01Z",
+ "day": "2026-12-05",
+ "src": "365scores.com",
+ "api": {
+  "game": "https://webws.365scores.com/web/game/?appTypeId=5&langId=27&timezoneName=Egypt+Standard+Time&userCountryId=59&gameId=<gid>",
+  "cors": "access-control-allow-origin: *"
+ },
+ "matches": {
+  "7|تشيلسي|ليفربول": {
+   "gid": 4741968,
+   "comp": "7",
+   "status": "live",
+   "statusText": "الشوط الأول",
+   "minute": "44'",
+   "score": {
+    "تشيلسي": 1,
+    "ليفربول": 0
+   },
+   "events": [
+    {
+     "minute": "13'",
+     "min": 13.0,
+     "type": "yellow",
+     "team": "ليفربول",
+     "player": "رونالد  أراوخو",
+     "detail": null
+    },
+    {
+     "minute": "17'",
+     "min": 17.0,
+     "type": "goal",
+     "team": "تشيلسي",
+     "player": "مويسيس كايسيدو",
+     "detail": "1-0 · هدف ميداني · صناعة بيدرو نيتو"
+    },
+    {
+     "minute": "27'",
+     "min": 27.0,
+     "type": "yellow",
+     "team": "تشيلسي",
+     "player": "ليفي كولويل",
+     "detail": null
+    },
+    {
+     "minute": "32'",
+     "min": 32.0,
+     "type": "other",
+     "team": "تشيلسي",
+     "player": "كول بالمر",
+     "detail": "Woodwork"
+    },
+    {
+     "minute": "32'",
+     "min": 32.0,
+     "type": "yellow",
+     "team": "تشيلسي",
+     "player": "كول بالمر",
+     "detail": null
+    },
+    {
+     "minute": "33'",
+     "min": 33.0,
+     "type": "yellow",
+     "team": "ليفربول",
+     "player": "اليكسيس ماك اليستر",
+     "detail": null
+    }
+   ]
+  },
+  "11|راسينج سانتاندير|ديبورتيفو لاكورونيا": {
+   "gid": 4750765,
+   "comp": "11",
+   "status": "live",
+   "statusText": "الشوط الأول",
+   "minute": "14'",
+   "score": {
+    "راسينج سانتاندير": 0,
+    "ديبورتيفو لاكورونيا": 0
+   },
+   "events": []
+  },
+  "7|مانشستر يونايتد|كوفنتري سيتي": {
+   "gid": 4741965,
+   "comp": "7",
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "مانشستر يونايتد": -1,
+    "كوفنتري سيتي": -1
+   },
+   "events": []
+  },
+  "7|ليدز يونايتد|إبسويتش تاون": {
+   "gid": 4741966,
+   "comp": "7",
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "ليدز يونايتد": -1,
+    "إبسويتش تاون": -1
+   },
+   "events": []
+  },
+  "7|أستون فيلا|كريستال بالاس": {
+   "gid": 4741970,
+   "comp": "7",
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "أستون فيلا": -1,
+    "كريستال بالاس": -1
+   },
+   "events": []
+  },
+  "7|بورنموث|هال سيتي": {
+   "gid": 4741971,
+   "comp": "7",
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "بورنموث": -1,
+    "هال سيتي": -1
+   },
+   "events": []
+  },
+  "11|رايو فاييكانو|ليفانتي": {
+   "gid": 4750764,
+   "comp": "11",
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "رايو فاييكانو": -1,
+    "ليفانتي": -1
+   },
+   "events": []
+  },
+  "78|باشاك شهير|فنربخشة": {
+   "gid": 4763728,
+   "comp": "78",
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "باشاك شهير": -1,
+    "فنربخشة": -1
+   },
+   "events": []
+  },
+  "35|ليل|أوكسير": {
+   "gid": 4735189,
+   "comp": "35",
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "ليل": -1,
+    "أوكسير": -1
+   },
+   "events": []
+  },
+  "7|نوتنجهام فورست|برايتون": {
+   "gid": 4741963,
+   "comp": "7",
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "نوتنجهام فورست": -1,
+    "برايتون": -1
+   },
+   "events": []
+  },
+  "11|فياريال|ريال سوسيداد": {
+   "gid": 4750762,
+   "comp": "11",
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "فياريال": -1,
+    "ريال سوسيداد": -1
+   },
+   "events": []
+  },
+  "35|ستراسبورج|لوريان": {
+   "gid": 4735184,
+   "comp": "35",
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "ستراسبورج": -1,
+    "لوريان": -1
+   },
+   "events": []
+  },
+  "35|باريس أف.سي.|لومان": {
+   "gid": 4735186,
+   "comp": "35",
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "باريس أف.سي.": -1,
+    "لومان": -1
+   },
+   "events": []
+  },
+  "35|موناكو|أنجيه": {
+   "gid": 4735187,
+   "comp": "35",
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "موناكو": -1,
+    "أنجيه": -1
+   },
+   "events": []
+  },
+  "35|لانس|لو آفر": {
+   "gid": 4735190,
+   "comp": "35",
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "لانس": -1,
+    "لو آفر": -1
+   },
+   "events": []
+  },
+  "7|برينتفورد|مانشستر سيتي": {
+   "gid": 4741969,
+   "comp": "7",
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "برينتفورد": -1,
+    "مانشستر سيتي": -1
+   },
+   "events": []
+  },
+  "11|برشلونة|سيلتا فيجو": {
+   "gid": 4750768,
+   "comp": "11",
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "برشلونة": -1,
+    "سيلتا فيجو": -1
+   },
+   "events": []
+  }
+ }
+}
