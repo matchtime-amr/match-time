@@ -1,25 +1,46 @@
 {
- "generated": "2026-12-05T10:16:41.705Z",
- "note": "free first, then encrypted; carriers empty = unverified satellite",
+ "generated": "2026-12-05T10:26:22.609Z",
+ "note": "carriers from official sources only; empty carriers = unverified. free first inside each league",
  "leagues": {
   "epl": {
    "name": "الدوري الإنجليزي",
-   "src": "premierleague.com/ar/media/broadcasters — MENA = beIN Sports 2025-28",
+   "src": "premierleague.com — MENA = beIN Sports حتى 2027/28",
    "channels": [
+    {
+     "name": "beIN SPORTS",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
     {
      "name": "beIN SPORTS 1",
      "free": false,
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -29,9 +50,10 @@
      "lang": "إنجليزي",
      "carriers": [
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -41,9 +63,10 @@
      "lang": "فرنسي",
      "carriers": [
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11390 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -53,14 +76,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -70,9 +95,10 @@
      "lang": "إنجليزي",
      "carriers": [
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11390 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -82,9 +108,10 @@
      "lang": "فرنسي",
      "carriers": [
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -94,14 +121,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -111,31 +140,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11054 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11390 V"
-      }
-     ]
-    },
-    {
-     "name": "beIN SPORTS 4K",
-     "free": false,
-     "lang": "عربي",
-     "carriers": [
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "12604 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11310 H"
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -145,14 +159,10 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -162,14 +172,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11054 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11390 V"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -179,14 +191,10 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -198,12 +206,8 @@
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "11054 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -213,14 +217,10 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -232,12 +232,8 @@
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "12604 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -247,14 +243,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -264,14 +262,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -281,14 +281,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12604 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -298,26 +300,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11054 H"
-      }
-     ]
-    },
-    {
-     "name": "beIN SPORTS MAX 6",
-     "free": false,
-     "lang": "عربي",
-     "carriers": [
-      {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -327,14 +319,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12604 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -344,14 +338,10 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -363,29 +353,8 @@
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "11054 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
-      }
-     ]
-    },
-    {
-     "name": "beIN SPORTS XTRA 4",
-     "free": false,
-     "lang": "عربي",
-     "carriers": [
-      {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -395,14 +364,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -412,14 +383,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12604 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -429,14 +402,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -446,14 +421,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11054 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -465,12 +442,8 @@
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "12604 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     }
@@ -478,22 +451,43 @@
   },
   "laliga": {
    "name": "الدوري الإسباني",
-   "src": "laliga.com — beIN حصري في MENA حتى 2027/28 (مصر ضمن القائمة)",
+   "src": "laliga.com — beIN حصري في MENA حتى 2027/28",
    "channels": [
+    {
+     "name": "beIN SPORTS",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
     {
      "name": "beIN SPORTS 1",
      "free": false,
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -503,9 +497,10 @@
      "lang": "إنجليزي",
      "carriers": [
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -515,9 +510,10 @@
      "lang": "فرنسي",
      "carriers": [
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11390 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -527,14 +523,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -544,9 +542,10 @@
      "lang": "إنجليزي",
      "carriers": [
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11390 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -556,9 +555,10 @@
      "lang": "فرنسي",
      "carriers": [
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -568,14 +568,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -585,31 +587,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11054 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11390 V"
-      }
-     ]
-    },
-    {
-     "name": "beIN SPORTS 4K",
-     "free": false,
-     "lang": "عربي",
-     "carriers": [
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "12604 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11310 H"
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -619,14 +606,10 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -636,14 +619,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11054 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11390 V"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -653,14 +638,10 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -672,12 +653,8 @@
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "11054 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -687,14 +664,10 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -706,12 +679,8 @@
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "12604 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -721,14 +690,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -738,14 +709,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -755,14 +728,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12604 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -772,26 +747,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11054 H"
-      }
-     ]
-    },
-    {
-     "name": "beIN SPORTS MAX 6",
-     "free": false,
-     "lang": "عربي",
-     "carriers": [
-      {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -801,14 +766,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12604 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -818,14 +785,10 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -837,29 +800,8 @@
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "11054 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
-      }
-     ]
-    },
-    {
-     "name": "beIN SPORTS XTRA 4",
-     "free": false,
-     "lang": "عربي",
-     "carriers": [
-      {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -869,14 +811,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -886,14 +830,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12604 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -903,14 +849,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -920,14 +868,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11054 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -939,12 +889,8 @@
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "12604 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     }
@@ -955,19 +901,40 @@
    "src": "beinmediagroup.com — حقوق UEFA في MENA حتى 2027",
    "channels": [
     {
+     "name": "beIN SPORTS",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
      "name": "beIN SPORTS 1",
      "free": false,
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -977,9 +944,10 @@
      "lang": "إنجليزي",
      "carriers": [
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -989,9 +957,10 @@
      "lang": "فرنسي",
      "carriers": [
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11390 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1001,14 +970,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1018,9 +989,10 @@
      "lang": "إنجليزي",
      "carriers": [
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11390 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1030,9 +1002,10 @@
      "lang": "فرنسي",
      "carriers": [
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1042,14 +1015,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1059,31 +1034,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11054 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11390 V"
-      }
-     ]
-    },
-    {
-     "name": "beIN SPORTS 4K",
-     "free": false,
-     "lang": "عربي",
-     "carriers": [
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "12604 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11310 H"
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1093,14 +1053,10 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1110,14 +1066,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11054 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11390 V"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1127,14 +1085,10 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1146,12 +1100,8 @@
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "11054 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1161,14 +1111,10 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1180,12 +1126,8 @@
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "12604 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1195,14 +1137,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1212,14 +1156,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1229,14 +1175,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12604 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1246,26 +1194,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11054 H"
-      }
-     ]
-    },
-    {
-     "name": "beIN SPORTS MAX 6",
-     "free": false,
-     "lang": "عربي",
-     "carriers": [
-      {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1275,14 +1213,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12604 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1292,14 +1232,10 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1311,29 +1247,8 @@
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "11054 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
-      }
-     ]
-    },
-    {
-     "name": "beIN SPORTS XTRA 4",
-     "free": false,
-     "lang": "عربي",
-     "carriers": [
-      {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1343,14 +1258,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1360,14 +1277,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12604 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1377,14 +1296,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1394,14 +1315,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11054 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1413,12 +1336,8 @@
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "12604 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     }
@@ -1429,19 +1348,40 @@
    "src": "beinmediagroup.com — حقوق UEFA في MENA حتى 2027",
    "channels": [
     {
+     "name": "beIN SPORTS",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
      "name": "beIN SPORTS 1",
      "free": false,
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1451,9 +1391,10 @@
      "lang": "إنجليزي",
      "carriers": [
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1463,9 +1404,10 @@
      "lang": "فرنسي",
      "carriers": [
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11390 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1475,14 +1417,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1492,9 +1436,10 @@
      "lang": "إنجليزي",
      "carriers": [
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11390 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1504,9 +1449,10 @@
      "lang": "فرنسي",
      "carriers": [
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1516,14 +1462,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1533,31 +1481,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11054 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11390 V"
-      }
-     ]
-    },
-    {
-     "name": "beIN SPORTS 4K",
-     "free": false,
-     "lang": "عربي",
-     "carriers": [
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "12604 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11310 H"
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1567,14 +1500,10 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1584,14 +1513,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11054 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11390 V"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1601,14 +1532,10 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1620,12 +1547,8 @@
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "11054 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1635,14 +1558,10 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1654,12 +1573,8 @@
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "12604 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1669,14 +1584,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1686,14 +1603,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1703,14 +1622,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12604 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1720,26 +1641,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11054 H"
-      }
-     ]
-    },
-    {
-     "name": "beIN SPORTS MAX 6",
-     "free": false,
-     "lang": "عربي",
-     "carriers": [
-      {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1749,14 +1660,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12604 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1766,14 +1679,10 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1785,29 +1694,8 @@
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "11054 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
-      }
-     ]
-    },
-    {
-     "name": "beIN SPORTS XTRA 4",
-     "free": false,
-     "lang": "عربي",
-     "carriers": [
-      {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1817,14 +1705,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1834,14 +1724,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12604 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1851,14 +1743,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1868,14 +1762,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11054 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1887,12 +1783,8 @@
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "12604 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     }
@@ -1903,19 +1795,40 @@
    "src": "beinmediagroup.com — Ligue 1 حصري في MENA حتى 2028/29",
    "channels": [
     {
+     "name": "beIN SPORTS",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
      "name": "beIN SPORTS 1",
      "free": false,
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1925,9 +1838,10 @@
      "lang": "إنجليزي",
      "carriers": [
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1937,9 +1851,10 @@
      "lang": "فرنسي",
      "carriers": [
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11390 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1949,14 +1864,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1966,9 +1883,10 @@
      "lang": "إنجليزي",
      "carriers": [
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11390 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1978,9 +1896,10 @@
      "lang": "فرنسي",
      "carriers": [
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -1990,14 +1909,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -2007,31 +1928,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11054 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11390 V"
-      }
-     ]
-    },
-    {
-     "name": "beIN SPORTS 4K",
-     "free": false,
-     "lang": "عربي",
-     "carriers": [
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "12604 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11310 H"
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -2041,14 +1947,10 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -2058,14 +1960,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11054 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "11390 V"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -2075,14 +1979,10 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -2094,12 +1994,8 @@
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "11054 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -2109,14 +2005,10 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -2128,12 +2020,8 @@
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "12604 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -2143,14 +2031,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -2160,14 +2050,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -2177,14 +2069,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12604 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -2194,26 +2088,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11054 H"
-      }
-     ]
-    },
-    {
-     "name": "beIN SPORTS MAX 6",
-     "free": false,
-     "lang": "عربي",
-     "carriers": [
-      {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -2223,14 +2107,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12604 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -2240,14 +2126,10 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -2259,29 +2141,8 @@
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "11054 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
-      }
-     ]
-    },
-    {
-     "name": "beIN SPORTS XTRA 4",
-     "free": false,
-     "lang": "عربي",
-     "carriers": [
-      {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12245 V"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -2291,14 +2152,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -2308,14 +2171,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "12604 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -2325,14 +2190,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11013 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 V"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -2342,14 +2209,16 @@
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8°W",
-       "tp": "11054 H"
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       },
       {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10850 H"
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     },
@@ -2361,12 +2230,8 @@
       {
        "sat": "Eutelsat 8 West B",
        "pos": "8°W",
-       "tp": "12604 H"
-      },
-      {
-       "sat": "SuhailSat",
-       "pos": "26°E",
-       "tp": "10810 V"
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
       }
      ]
     }
@@ -2374,52 +2239,60 @@
   },
   "bundesliga": {
    "name": "الدوري الألماني",
-   "src": "bundesliga-group.com — MBC GROUP، ٣ سنوات من 2025/26، مجاني على قنوات MBC",
+   "src": "bundesliga-group.com — MBC GROUP مجانًا من 2025/26؛ التردد من arabsat.com",
    "channels": [
     {
-     "name": "MBC (قنوات المجموعة)",
+     "name": "MBC Action",
      "free": true,
-     "lang": "عربي",
-     "carriers": [],
-     "note": "القمر والتردد محتاجين تأكيد من صفحة MBC الرسمية"
+     "lang": "إنجليزي",
+     "carriers": [
+      {
+       "sat": "Arabsat BADR-7",
+       "pos": "26°E",
+       "tp": "11270 V · SR 27500 · FEC 5/6 · DVB-S",
+       "src": "arabsat.com/arabsat-channel/mbc-action-1532"
+      }
+     ],
+     "note": "بيان البوندسليجا بيقول قنوات MBC من غير تحديد؛ دي القناة اللي بتنزل عليها ملخصات البوندسليجا"
     }
    ]
   },
   "saudi": {
    "name": "الدوري السعودي",
-   "src": "ssc.tv — SSC الناقل الحصري لدوري روشن في السعودية وMENA; arabsat.com — SSC Extra 1 على BADR-8",
+   "src": "ssc.tv — SSC الناقل الحصري؛ التردد من arabsat.com",
    "channels": [
     {
-     "name": "SSC (٩ قنوات)",
+     "name": "SSC Extra 1",
      "free": false,
      "lang": "عربي",
      "carriers": [
       {
        "sat": "Arabsat BADR-8",
        "pos": "26°E",
-       "tp": "12418 H · SR 27500 · FEC 3/4"
+       "tp": "12418 H · SR 27500 · FEC 3/4 · DVB-S2",
+       "src": "arabsat.com/arabsat-channel/ssc-extra-1-7285"
       }
      ],
-     "note": "التردد ده لـ SSC Extra 1 من صفحة عرب سات؛ باقي قنوات SSC محتاجة تأكيد"
+     "note": "باقي قنوات SSC التمانية محتاجة صفحات ترددات رسمية"
     }
    ]
   },
   "seriea": {
    "name": "الدوري الإيطالي",
-   "src": "Sportcal / BroadcastProME — StarzPlay حصري في MENA (مصادر تجارية مش رسمية)",
+   "src": "Sportcal / BroadcastProME — StarzPlay حصري في MENA (مصادر تجارية)",
    "channels": [
     {
      "name": "StarzPlay (منصة إنترنت)",
      "free": false,
      "lang": "عربي / إنجليزي",
      "carriers": [],
-     "note": "مفيش قناة فضائية — بث أونلاين باشتراك"
+     "note": "مفيش قناة فضائية"
     }
    ]
   },
   "egypt": {
    "name": "الدوري المصري",
-   "src": "nilesat.org (القائمة الرسمية للقنوات على نايل سات) — ON Sport هي القناة الناقلة للدوري",
+   "src": "nilesat.org (قائمة نايل سات الرسمية) — ON Sport الناقلة",
    "channels": [
     {
      "name": "ON Sport HD",
@@ -2429,7 +2302,8 @@
       {
        "sat": "Nilesat",
        "pos": "7°W",
-       "tp": "11977 V · SR 27500 · FEC 5/6"
+       "tp": "11977 V · SR 27500 · FEC 5/6",
+       "src": "nilesat.org"
       }
      ]
     },
@@ -2441,7 +2315,8 @@
       {
        "sat": "Nilesat",
        "pos": "7°W",
-       "tp": "11977 V · SR 27500 · FEC 5/6"
+       "tp": "11977 V · SR 27500 · FEC 5/6",
+       "src": "nilesat.org"
       }
      ]
     },
@@ -2453,7 +2328,8 @@
       {
        "sat": "Nilesat",
        "pos": "7°W",
-       "tp": "11977 V · SR 27500 · FEC 5/6"
+       "tp": "11977 V · SR 27500 · FEC 5/6",
+       "src": "nilesat.org"
       }
      ]
     },
@@ -2465,7 +2341,8 @@
       {
        "sat": "Nilesat",
        "pos": "7°W",
-       "tp": "12015 V · SR 27500 · FEC 5/6"
+       "tp": "12015 V · SR 27500 · FEC 5/6",
+       "src": "nilesat.org"
       }
      ]
     },
@@ -2477,7 +2354,8 @@
       {
        "sat": "Nilesat",
        "pos": "7°W",
-       "tp": "12015 V · SR 27500 · FEC 5/6"
+       "tp": "12015 V · SR 27500 · FEC 5/6",
+       "src": "nilesat.org"
       }
      ]
     },
@@ -2489,23 +2367,24 @@
       {
        "sat": "Nilesat",
        "pos": "7°W",
-       "tp": "12015 V · SR 27500 · FEC 5/6"
+       "tp": "12015 V · SR 27500 · FEC 5/6",
+       "src": "nilesat.org"
       }
      ]
     }
    ],
-   "note": "الترددات من قائمة نايل سات الرسمية؛ كون ON Sport هي الناقلة للدوري من تغطية صحفية مش بيان رسمي"
+   "note": "الترددات رسمية من نايل سات؛ كون ON Sport هي الناقلة من تغطية صحفية"
   },
   "superlig": {
    "name": "الدوري التركي",
-   "src": "SportsPro / BroadcastProME — TOD (منصة beIN) حصري في MENA (مصادر تجارية مش رسمية)",
+   "src": "SportsPro / BroadcastProME — TOD (beIN) حصري في MENA (مصادر تجارية)",
    "channels": [
     {
      "name": "TOD (منصة إنترنت)",
      "free": false,
      "lang": "عربي / تركي",
      "carriers": [],
-     "note": "مفيش قناة فضائية مؤكدة في MENA — بث أونلاين"
+     "note": "مفيش قناة فضائية مؤكدة في MENA"
     }
    ]
   }
