@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T10:55:21.182Z",
+ "generated": "2026-12-05T11:05:15.807Z",
  "note": "carriers from official sources only; empty carriers = unverified. free: true/false/null (null = not confirmed by an official source). free first inside each league",
  "leagues": {
   "epl": {
@@ -2421,7 +2421,7 @@
   }
  },
  "freetv": {
-  "note": "قنوات رياضية مفتوحة على أقمار مختلفة. free: true = مفتوحة، false = مشفّرة، null = مش متأكد. euro = بتنقل دوريات أوروبية (null = مش مؤكد). الترددات من LyngSat/KingOfSat ومعلّمة في src",
+  "note": "قنوات رياضية مفتوحة على أقمار مختلفة. free: true = مفتوحة، false = مشفّرة، null = مش متأكد. euro = بتنقل دوريات أوروبية (null = مش مؤكد). الترددات من LyngSat/KingOfSat/GoalSat ومعلّمة في src. على عاموس 4°W مفيش ولا قناة رياضية مفتوحة — الـ20 كلها مشفّرة (GoalSat + FlySat)",
   "channels": [
    {
     "name": "Idman TV",
@@ -2614,6 +2614,324 @@
      }
     ],
     "note": "أبوظبي الرياضية"
+   },
+   {
+    "name": "5 SPORT Israel",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11140 V · SR 27500 · FEC 3/4",
+      "src": "GoalSat"
+     },
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11259 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة — VideoGuard"
+   },
+   {
+    "name": "5 PLUS Israel",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11259 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة"
+   },
+   {
+    "name": "5 LIVE Israel",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11259 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة"
+   },
+   {
+    "name": "5 STARS Israel",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11259 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة"
+   },
+   {
+    "name": "5 GOLD Israel",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11140 V · SR 27500 · FEC 3/4",
+      "src": "GoalSat"
+     },
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11259 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة — VideoGuard"
+   },
+   {
+    "name": "Sport 1 Israel",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11259 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة"
+   },
+   {
+    "name": "Sport 2 Israel",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11259 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة"
+   },
+   {
+    "name": "Sport 3 Israel",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11259 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة"
+   },
+   {
+    "name": "Sport 4 Israel",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11259 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة"
+   },
+   {
+    "name": "Sport 6 Israel",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11259 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة"
+   },
+   {
+    "name": "ONE Sport Israel",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11259 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة"
+   },
+   {
+    "name": "ONE2 Sport Israel",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11259 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة"
+   },
+   {
+    "name": "M4 Sport Hungary",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Amos 3",
+      "pos": "4°W",
+      "tp": "10806 V · SR 30000 · FEC 3/4",
+      "src": "GoalSat"
+     },
+     {
+      "sat": "Amos 3",
+      "pos": "4°W",
+      "tp": "11258 H · SR 30000 · FEC 3/4",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة — Conax"
+   },
+   {
+    "name": "M4 Sport+",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Amos 3",
+      "pos": "4°W",
+      "tp": "10758 V · SR 30000 · FEC 3/4",
+      "src": "GoalSat"
+     },
+     {
+      "sat": "Amos 3",
+      "pos": "4°W",
+      "tp": "11222 H · SR 30000 · FEC 3/4",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة — Conax"
+   },
+   {
+    "name": "Sport 1 Hungary",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Amos 3",
+      "pos": "4°W",
+      "tp": "10806 V · SR 30000 · FEC 3/4",
+      "src": "GoalSat"
+     },
+     {
+      "sat": "Amos 3",
+      "pos": "4°W",
+      "tp": "11222 H · SR 30000 · FEC 3/4",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة — Conax"
+   },
+   {
+    "name": "Sport 2 Hungary",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Amos 3",
+      "pos": "4°W",
+      "tp": "10806 V · SR 30000 · FEC 3/4",
+      "src": "GoalSat"
+     },
+     {
+      "sat": "Amos 3",
+      "pos": "4°W",
+      "tp": "11258 H · SR 30000 · FEC 3/4",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة — Conax"
+   },
+   {
+    "name": "Spíler 1 TV Hungary",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Amos 3",
+      "pos": "4°W",
+      "tp": "10722 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     },
+     {
+      "sat": "Amos 3",
+      "pos": "4°W",
+      "tp": "11389 H · SR 30000 · FEC 3/4",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة — Conax"
+   },
+   {
+    "name": "Spíler 2 TV Hungary",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Amos 3",
+      "pos": "4°W",
+      "tp": "10806 V · SR 30000 · FEC 3/4",
+      "src": "GoalSat"
+     },
+     {
+      "sat": "Amos 3",
+      "pos": "4°W",
+      "tp": "11258 H · SR 30000 · FEC 3/4",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة — Conax"
    },
    {
     "name": "Dubai Sports 1 / 2 HD",
