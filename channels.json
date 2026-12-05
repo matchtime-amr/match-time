@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T10:31:44.753Z",
+ "generated": "2026-12-05T10:38:50.219Z",
  "note": "carriers from official sources only; empty carriers = unverified. free: true/false/null (null = not confirmed by an official source). free first inside each league",
  "leagues": {
   "epl": {
@@ -2423,6 +2423,20 @@
  "freetv": {
   "note": "قنوات مفتوحة/رياضية على أقمار مختلفة — مجاني بس لو المصدر الرسمي قال كده؛ التحقق جاري",
   "channels": [
+   {
+    "name": "Turkmenistan Sport",
+    "free": null,
+    "lang": "تركماني",
+    "carriers": [
+     {
+      "sat": "TurkmenAlem/MonacoSat",
+      "pos": "52°E",
+      "tp": "12303 V · SR 27500 · FEC 2/3",
+      "src": "turkmenistan.gov.tm (بوابة الحكومة الرسمية)"
+     }
+    ],
+    "note": "قناة رياضة وطنية — المصدر الرسمي بيذكر القناة والتردد، ومقالش تشفير ولا إنها بتنقل دوريات"
+   },
    {
     "name": "Varzish TV",
     "free": false,
