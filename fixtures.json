@@ -1,0 +1,303 @@
+{
+ "generated": "2026-12-05T10:13:21.036Z",
+ "day": "2026-12-05",
+ "fixtures": {
+  "7|تشيلسي|ليفربول": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11013 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    },
+    {
+     "n": "beIN 4K",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 12604 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 11310 أفقي · 27500 · 2/3",
+     "unv": true
+    },
+    {
+     "n": "beIN SPORTS EN 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "سهيل سات 26 شرق · 10850 رأسي · 27500 · 2/3",
+     "unv": true
+    }
+   ],
+   "commentator": "حفيظ دراجي",
+   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+  },
+  "11|راسينج سانتاندير|ديبورتيفو لاكورونيا": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 4",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11054 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 11390 رأسي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": "محمد السعدي",
+   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+  },
+  "7|مانشستر يونايتد|كوفنتري سيتي": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11013 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    },
+    {
+     "n": "beIN SPORTS EN 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "سهيل سات 26 شرق · 10850 رأسي · 27500 · 2/3",
+     "unv": true
+    }
+   ],
+   "commentator": "علي سعيد الكعبي",
+   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+  },
+  "7|ليدز يونايتد|إبسويتش تاون": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 5",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 12245 رأسي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": "محمد بركات",
+   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+  },
+  "7|أستون فيلا|كريستال بالاس": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 3",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11013 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": "منتصر الأزهري",
+   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+  },
+  "7|بورنموث|هال سيتي": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 6",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11054 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 11390 رأسي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": "محمد نضال",
+   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+  },
+  "11|رايو فاييكانو|ليفانتي": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS XTRA 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 12604 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": "بكر علوان",
+   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+  },
+  "78|باشاك شهير|فنربخشة": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 4",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11054 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 11390 رأسي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": null,
+   "commentator_src": null
+  },
+  "35|ليل|أوكسير": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 8",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11054 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 رأسي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": "عبدالله الغامدي",
+   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+  },
+  "7|نوتنجهام فورست|برايتون": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11013 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    },
+    {
+     "n": "beIN SPORTS EN 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "سهيل سات 26 شرق · 10850 رأسي · 27500 · 2/3",
+     "unv": true
+    }
+   ],
+   "commentator": "عامر الخوذيري",
+   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+  },
+  "11|فياريال|ريال سوسيداد": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 3",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11013 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": "حسن العيدروس",
+   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+  },
+  "35|ستراسبورج|لوريان": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 5",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 12245 رأسي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": "جواد بدة",
+   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+  },
+  "35|باريس أف.سي.|لومان": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 4",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11054 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 11390 رأسي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": "أحمد عبده",
+   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+  },
+  "35|موناكو|أنجيه": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 6",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11054 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 11390 رأسي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": "محمد المبروكي",
+   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+  },
+  "35|لانس|لو آفر": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 8",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11054 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 رأسي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": "أحمد سوكو",
+   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+  },
+  "7|برينتفورد|مانشستر سيتي": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11013 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    },
+    {
+     "n": "beIN SPORTS EN 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "سهيل سات 26 شرق · 10850 رأسي · 27500 · 2/3",
+     "unv": true
+    }
+   ],
+   "commentator": "خليل البلوشي",
+   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+  },
+  "11|برشلونة|سيلتا فيجو": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 3",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11013 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    },
+    {
+     "n": "beIN SPORTS EN 2",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "سهيل سات 26 شرق · 11390 رأسي · 27500 · 2/3",
+     "unv": true
+    }
+   ],
+   "commentator": "أحمد البلوشي",
+   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+  }
+ }
+}
