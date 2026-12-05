@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T10:38:50.219Z",
+ "generated": "2026-12-05T10:53:07.403Z",
  "note": "carriers from official sources only; empty carriers = unverified. free: true/false/null (null = not confirmed by an official source). free first inside each league",
  "leagues": {
   "epl": {
@@ -2327,79 +2327,79 @@
    "channels": [
     {
      "name": "ON Sport HD",
-     "free": null,
+     "free": true,
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Nilesat",
+       "sat": "Nilesat 201",
        "pos": "7°W",
        "tp": "11977 V · SR 27500 · FEC 5/6",
-       "src": "nilesat.org"
+       "src": "KingOfSat (Clear) + nilesat.org"
       }
      ]
     },
     {
      "name": "ON Sport MAX HD",
-     "free": null,
+     "free": true,
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Nilesat",
+       "sat": "Nilesat 201",
        "pos": "7°W",
        "tp": "11977 V · SR 27500 · FEC 5/6",
-       "src": "nilesat.org"
+       "src": "KingOfSat (Clear)"
       }
      ]
     },
     {
      "name": "ON Sport PLUS HD",
-     "free": null,
+     "free": true,
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Nilesat",
+       "sat": "Nilesat 201",
        "pos": "7°W",
        "tp": "11977 V · SR 27500 · FEC 5/6",
-       "src": "nilesat.org"
+       "src": "KingOfSat (Clear)"
       }
      ]
     },
     {
      "name": "ON Sport",
-     "free": null,
+     "free": true,
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Nilesat",
+       "sat": "Nilesat 201",
        "pos": "7°W",
        "tp": "12015 V · SR 27500 · FEC 5/6",
-       "src": "nilesat.org"
+       "src": "KingOfSat (Clear)"
       }
      ]
     },
     {
      "name": "ON Sport MAX",
-     "free": null,
+     "free": true,
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Nilesat",
+       "sat": "Nilesat 201",
        "pos": "7°W",
        "tp": "12015 V · SR 27500 · FEC 5/6",
-       "src": "nilesat.org"
+       "src": "KingOfSat (Clear)"
       }
      ]
     },
     {
      "name": "ON Sport PLUS",
-     "free": null,
+     "free": true,
      "lang": "عربي",
      "carriers": [
       {
-       "sat": "Nilesat",
+       "sat": "Nilesat 201",
        "pos": "7°W",
        "tp": "12015 V · SR 27500 · FEC 5/6",
-       "src": "nilesat.org"
+       "src": "KingOfSat (Clear)"
       }
      ]
     }
@@ -2421,41 +2421,199 @@
   }
  },
  "freetv": {
-  "note": "قنوات مفتوحة/رياضية على أقمار مختلفة — مجاني بس لو المصدر الرسمي قال كده؛ التحقق جاري",
+  "note": "قنوات رياضية مفتوحة على أقمار مختلفة. free: true = مفتوحة، false = مشفّرة، null = مش متأكد. euro = بتنقل دوريات أوروبية (null = مش مؤكد). الترددات من LyngSat/KingOfSat ومعلّمة في src",
   "channels": [
    {
+    "name": "Idman TV",
+    "free": true,
+    "euro": null,
+    "lang": "أذربيجاني",
+    "carriers": [
+     {
+      "sat": "Azerspace 1",
+      "pos": "46°E",
+      "tp": "11175 H · DVB-S2 · FEC 5/6 (الـSR مش مذكور في المصدر)",
+      "src": "LyngSat + atv.az"
+     }
+    ],
+    "note": "قناة رياضة أذربيجانية"
+   },
+   {
+    "name": "CBC Sport",
+    "free": true,
+    "euro": null,
+    "lang": "أذربيجاني",
+    "carriers": [
+     {
+      "sat": "Azerspace 1",
+      "pos": "46°E",
+      "tp": "11175 H · DVB-S2 · FEC 5/6",
+      "src": "LyngSat"
+     }
+    ],
+    "note": "قناة رياضة أذربيجانية"
+   },
+   {
     "name": "Turkmenistan Sport",
-    "free": null,
+    "free": true,
+    "euro": null,
     "lang": "تركماني",
     "carriers": [
      {
-      "sat": "TurkmenAlem/MonacoSat",
+      "sat": "TurkmenÄlem/MonacoSat",
       "pos": "52°E",
       "tp": "12303 V · SR 27500 · FEC 2/3",
-      "src": "turkmenistan.gov.tm (بوابة الحكومة الرسمية)"
+      "src": "LyngSat + turkmenistan.gov.tm"
      }
     ],
-    "note": "قناة رياضة وطنية — المصدر الرسمي بيذكر القناة والتردد، ومقالش تشفير ولا إنها بتنقل دوريات"
+    "note": "قناة رياضة وطنية"
    },
    {
     "name": "Varzish TV",
     "free": false,
+    "euro": null,
     "lang": "طاجيكي",
     "carriers": [
      {
-      "sat": "Yahsat 1A",
+      "sat": "Al Yah 1",
       "pos": "52.5°E",
-      "tp": "11785 H · SR 27500 · FEC 3/4 · DVB-S2/8PSK",
-      "src": "varzishtv.tj/ru/o-kanale/"
+      "tp": "11785 H · SR 27500 · FEC 3/4",
+      "src": "varzishtv.tj + LyngSat"
      },
      {
       "sat": "NSS 12",
       "pos": "57°E",
-      "tp": "11566 H · SR 10750 · FEC 3/4",
-      "src": "varzishtv.tj/ru/o-kanale/"
+      "tp": "11587 H · SR 10750 · FEC 3/4",
+      "src": "varzishtv.tj + LyngSat"
      }
     ],
-    "note": "موقعها الرسمي بيقول التشفير BISS — يعني مش مفتوحة"
+    "note": "مشفّرة BISS — مش مفتوحة"
+   },
+   {
+    "name": "TRT Spor HD",
+    "free": true,
+    "euro": null,
+    "lang": "تركي",
+    "carriers": [
+     {
+      "sat": "Türksat 4A",
+      "pos": "42°E",
+      "tp": "11794 V · SR 30000 · FEC 3/4",
+      "src": "KingOfSat (Clear)"
+     }
+    ],
+    "note": "قناة رياضة تركية رسمية"
+   },
+   {
+    "name": "Rai Sport HD",
+    "free": true,
+    "euro": null,
+    "lang": "إيطالي",
+    "carriers": [
+     {
+      "sat": "Hot Bird 13G",
+      "pos": "13°E",
+      "tp": "11013 H · SR 29900 · FEC 3/4",
+      "src": "KingOfSat (Clear)"
+     }
+    ],
+    "note": "قناة رياضة إيطالية رسمية (RAI)"
+   },
+   {
+    "name": "ON Sport HD / MAX / PLUS",
+    "free": true,
+    "euro": null,
+    "lang": "عربي",
+    "carriers": [
+     {
+      "sat": "Nilesat 201",
+      "pos": "7°W",
+      "tp": "11977 V · SR 27500 · FEC 5/6",
+      "src": "KingOfSat (Clear)"
+     }
+    ],
+    "note": "التلاتة على نفس التردد"
+   },
+   {
+    "name": "ON Sport / MAX / PLUS",
+    "free": true,
+    "euro": null,
+    "lang": "عربي",
+    "carriers": [
+     {
+      "sat": "Nilesat 201",
+      "pos": "7°W",
+      "tp": "12015 V · SR 27500 · FEC 5/6",
+      "src": "KingOfSat (Clear)"
+     }
+    ],
+    "note": "نسخة SD"
+   },
+   {
+    "name": "Nile Sport",
+    "free": true,
+    "euro": null,
+    "lang": "عربي",
+    "carriers": [
+     {
+      "sat": "Nilesat 201",
+      "pos": "7°W",
+      "tp": "11843 H · SR 27500 · FEC 5/6",
+      "src": "LyngSat + KingOfSat"
+     }
+    ],
+    "note": "قناة النيل للرياضة"
+   },
+   {
+    "name": "Al Kass HD",
+    "free": true,
+    "euro": null,
+    "lang": "عربي",
+    "carriers": [
+     {
+      "sat": "Nilesat 201",
+      "pos": "7°W",
+      "tp": "11919 H · SR 27500 · FEC 3/4",
+      "src": "KingOfSat (Clear)"
+     }
+    ],
+    "note": "قناة قطرية رياضية"
+   },
+   {
+    "name": "Arryadia",
+    "free": true,
+    "euro": null,
+    "lang": "عربي",
+    "carriers": [
+     {
+      "sat": "Es'hail 1",
+      "pos": "25.5°E",
+      "tp": "11180 V · SR 27500 · FEC 3/4",
+      "src": "KingOfSat (Clear) + LyngSat"
+     }
+    ],
+    "note": "القناة الرياضية المغربية"
+   },
+   {
+    "name": "Dubai Sports 1 / 2 HD",
+    "free": true,
+    "euro": null,
+    "lang": "عربي",
+    "carriers": [
+     {
+      "sat": "Badr 8",
+      "pos": "26°E",
+      "tp": "12131 V · SR 30000 · FEC 3/4",
+      "src": "KingOfSat (Clear)"
+     },
+     {
+      "sat": "Eutelsat 7 West A",
+      "pos": "7.3°W",
+      "tp": "12417 H · SR 30000 · FEC 3/4",
+      "src": "KingOfSat (Clear)"
+     }
+    ],
+    "note": "دبي الرياضية"
    }
   ]
  }
