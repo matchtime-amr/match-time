@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05T10:28:16.561Z",
- "note": "carriers from official sources only; empty carriers = unverified. free first inside each league",
+ "generated": "2026-12-05T10:31:44.753Z",
+ "note": "carriers from official sources only; empty carriers = unverified. free: true/false/null (null = not confirmed by an official source). free first inside each league",
  "leagues": {
   "epl": {
    "name": "الدوري الإنجليزي",
@@ -2234,6 +2234,22 @@
        "src": "bein.com/en/frequencies"
       }
      ]
+    },
+    {
+     "name": "TF1 / Téléfoot",
+     "free": true,
+     "highlights": true,
+     "lang": "فرنسي",
+     "carriers": [],
+     "note": "ملخصات وبرنامج، مش بث كامل — tf1.fr"
+    },
+    {
+     "name": "L'Équipe",
+     "free": true,
+     "highlights": true,
+     "lang": "فرنسي",
+     "carriers": [],
+     "note": "ملخصات ومقتطفات، مش بث كامل — lequipe.fr"
     }
    ]
   },
@@ -2257,10 +2273,18 @@
     },
     {
      "name": "Shahid (منصة إنترنت)",
-     "free": false,
+     "free": null,
      "lang": "عربي",
      "carriers": [],
      "note": "كل ماتشات البوندسليجا أونلاين"
+    },
+    {
+     "name": "ARD Sportschau (Das Erste)",
+     "free": true,
+     "highlights": true,
+     "lang": "ألماني",
+     "carriers": [],
+     "note": "ملخصات البوندسليجا مش بث كامل — sportschau.de"
     }
    ]
   },
@@ -2270,7 +2294,7 @@
    "channels": [
     {
      "name": "SSC Extra 1",
-     "free": false,
+     "free": null,
      "lang": "عربي",
      "carriers": [
       {
@@ -2303,7 +2327,7 @@
    "channels": [
     {
      "name": "ON Sport HD",
-     "free": false,
+     "free": null,
      "lang": "عربي",
      "carriers": [
       {
@@ -2316,7 +2340,7 @@
     },
     {
      "name": "ON Sport MAX HD",
-     "free": false,
+     "free": null,
      "lang": "عربي",
      "carriers": [
       {
@@ -2329,7 +2353,7 @@
     },
     {
      "name": "ON Sport PLUS HD",
-     "free": false,
+     "free": null,
      "lang": "عربي",
      "carriers": [
       {
@@ -2342,7 +2366,7 @@
     },
     {
      "name": "ON Sport",
-     "free": false,
+     "free": null,
      "lang": "عربي",
      "carriers": [
       {
@@ -2355,7 +2379,7 @@
     },
     {
      "name": "ON Sport MAX",
-     "free": false,
+     "free": null,
      "lang": "عربي",
      "carriers": [
       {
@@ -2368,7 +2392,7 @@
     },
     {
      "name": "ON Sport PLUS",
-     "free": false,
+     "free": null,
      "lang": "عربي",
      "carriers": [
       {
@@ -2395,5 +2419,30 @@
     }
    ]
   }
+ },
+ "freetv": {
+  "note": "قنوات مفتوحة/رياضية على أقمار مختلفة — مجاني بس لو المصدر الرسمي قال كده؛ التحقق جاري",
+  "channels": [
+   {
+    "name": "Varzish TV",
+    "free": false,
+    "lang": "طاجيكي",
+    "carriers": [
+     {
+      "sat": "Yahsat 1A",
+      "pos": "52.5°E",
+      "tp": "11785 H · SR 27500 · FEC 3/4 · DVB-S2/8PSK",
+      "src": "varzishtv.tj/ru/o-kanale/"
+     },
+     {
+      "sat": "NSS 12",
+      "pos": "57°E",
+      "tp": "11566 H · SR 10750 · FEC 3/4",
+      "src": "varzishtv.tj/ru/o-kanale/"
+     }
+    ],
+    "note": "موقعها الرسمي بيقول التشفير BISS — يعني مش مفتوحة"
+   }
+  ]
  }
 }
