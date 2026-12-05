@@ -1,0 +1,3247 @@
+{
+ "generated": "2026-12-05T11:20:13.371Z",
+ "note": "carriers from official sources only; empty carriers = unverified. free: true/false/null (null = not confirmed by an official source). free first inside each league",
+ "leagues": {
+  "epl": {
+   "name": "الدوري الإنجليزي",
+   "src": "premierleague.com — MENA = beIN Sports حتى 2027/28",
+   "channels": [
+    {
+     "name": "beIN SPORTS",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 1",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 1 EN",
+     "free": false,
+     "lang": "إنجليزي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 1 FR",
+     "free": false,
+     "lang": "فرنسي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 2",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 2 EN",
+     "free": false,
+     "lang": "إنجليزي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 2 FR",
+     "free": false,
+     "lang": "فرنسي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 3",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 4",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 5",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 6",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 7",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 8",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 9",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 1",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 2",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 3",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 4",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 5",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 1",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 2",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 3",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 5",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 6",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 7",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 8",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 9",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "Sky Sports Premier League",
+     "free": false,
+     "lang": "إنجليزي",
+     "carriers": [
+      {
+       "sat": "Astra 2E",
+       "pos": "28.2°E",
+       "tp": "12090 V · SR 29500 · FEC 8/9",
+       "src": "GoalSat + KingOfSat"
+      }
+     ],
+     "note": "مشفّرة (VideoGuard) — ناقل البريميرليج في بريطانيا"
+    }
+   ]
+  },
+  "laliga": {
+   "name": "الدوري الإسباني",
+   "src": "laliga.com — beIN حصري في MENA حتى 2027/28",
+   "channels": [
+    {
+     "name": "beIN SPORTS",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 1",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 1 EN",
+     "free": false,
+     "lang": "إنجليزي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 1 FR",
+     "free": false,
+     "lang": "فرنسي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 2",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 2 EN",
+     "free": false,
+     "lang": "إنجليزي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 2 FR",
+     "free": false,
+     "lang": "فرنسي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 3",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 4",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 5",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 6",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 7",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 8",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 9",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 1",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 2",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 3",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 4",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 5",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 1",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 2",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 3",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 5",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 6",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 7",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 8",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 9",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "M+ LaLiga (إسبانيا)",
+     "free": false,
+     "lang": "إسباني",
+     "carriers": [
+      {
+       "sat": "Astra 1M",
+       "pos": "19.2°E",
+       "tp": "10876 V · SR 22000 · FEC 5/6",
+       "src": "GoalSat"
+      }
+     ],
+     "note": "مشفّرة — ناقل الليجا في إسبانيا"
+    },
+    {
+     "name": "DAZN LaLiga (إسبانيا)",
+     "free": false,
+     "lang": "إسباني",
+     "carriers": [
+      {
+       "sat": "Astra 1KR",
+       "pos": "19.2°E",
+       "tp": "11127 V · SR 22000 · FEC 2/3",
+       "src": "GoalSat"
+      }
+     ],
+     "note": "مشفّرة (NagraVision)"
+    }
+   ]
+  },
+  "ucl": {
+   "name": "دوري أبطال أوروبا",
+   "src": "beinmediagroup.com — حقوق UEFA في MENA حتى 2027",
+   "channels": [
+    {
+     "name": "beIN SPORTS",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 1",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 1 EN",
+     "free": false,
+     "lang": "إنجليزي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 1 FR",
+     "free": false,
+     "lang": "فرنسي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 2",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 2 EN",
+     "free": false,
+     "lang": "إنجليزي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 2 FR",
+     "free": false,
+     "lang": "فرنسي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 3",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 4",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 5",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 6",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 7",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 8",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 9",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 1",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 2",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 3",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 4",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 5",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 1",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 2",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 3",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 5",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 6",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 7",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 8",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 9",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "Canal+ Sport (فرنسا)",
+     "free": false,
+     "lang": "فرنسي",
+     "carriers": [
+      {
+       "sat": "Astra 1P",
+       "pos": "19.2°E",
+       "tp": "12012 V · SR 29700 · FEC 2/3",
+       "src": "GoalSat"
+      }
+     ],
+     "note": "مشفّرة (Mediaguard/NagraVision) — ناقل دوري الأبطال في فرنسا"
+    },
+    {
+     "name": "TNT Sports 1 (بريطانيا)",
+     "free": false,
+     "lang": "إنجليزي",
+     "carriers": [
+      {
+       "sat": "Astra 2G",
+       "pos": "28.2°E",
+       "tp": "11582 H · SR 23000 · FEC 2/3",
+       "src": "GoalSat"
+      }
+     ],
+     "note": "مشفّرة (VideoGuard) — ناقل دوري الأبطال في بريطانيا"
+    }
+   ]
+  },
+  "uel": {
+   "name": "الدوري الأوروبي",
+   "src": "beinmediagroup.com — حقوق UEFA في MENA حتى 2027",
+   "channels": [
+    {
+     "name": "beIN SPORTS",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 1",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 1 EN",
+     "free": false,
+     "lang": "إنجليزي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 1 FR",
+     "free": false,
+     "lang": "فرنسي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 2",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 2 EN",
+     "free": false,
+     "lang": "إنجليزي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 2 FR",
+     "free": false,
+     "lang": "فرنسي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 3",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 4",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 5",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 6",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 7",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 8",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 9",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 1",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 2",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 3",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 4",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 5",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 1",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 2",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 3",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 5",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 6",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 7",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 8",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 9",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "Canal+ Sport (فرنسا)",
+     "free": false,
+     "lang": "فرنسي",
+     "carriers": [
+      {
+       "sat": "Astra 1P",
+       "pos": "19.2°E",
+       "tp": "12012 V · SR 29700 · FEC 2/3",
+       "src": "GoalSat"
+      }
+     ],
+     "note": "مشفّرة (Mediaguard/NagraVision) — ناقل الدوري الأوروبي في فرنسا"
+    },
+    {
+     "name": "TNT Sports 1 (بريطانيا)",
+     "free": false,
+     "lang": "إنجليزي",
+     "carriers": [
+      {
+       "sat": "Astra 2G",
+       "pos": "28.2°E",
+       "tp": "11582 H · SR 23000 · FEC 2/3",
+       "src": "GoalSat"
+      }
+     ],
+     "note": "مشفّرة (VideoGuard) — ناقل الدوري الأوروبي في بريطانيا"
+    }
+   ]
+  },
+  "ligue1": {
+   "name": "الدوري الفرنسي",
+   "src": "beinmediagroup.com — Ligue 1 حصري في MENA حتى 2028/29",
+   "channels": [
+    {
+     "name": "beIN SPORTS",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 1",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 1 EN",
+     "free": false,
+     "lang": "إنجليزي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 1 FR",
+     "free": false,
+     "lang": "فرنسي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 2",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 2 EN",
+     "free": false,
+     "lang": "إنجليزي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 2 FR",
+     "free": false,
+     "lang": "فرنسي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 3",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 4",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 5",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 6",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "11390 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 7",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 8",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS 9",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 1",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 2",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 3",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 4",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS MAX 5",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 1",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10810 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 2",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 3",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 5",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 6",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 7",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 V · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11013 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 8",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "SuhailSat (Es'hail-2)",
+       "pos": "26.0°E",
+       "tp": "10850 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "11054 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA 9",
+     "free": false,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8°W",
+       "tp": "12604 H · SR 27500 · FEC 2/3 · DVB-S2",
+       "src": "bein.com/en/frequencies"
+      }
+     ]
+    },
+    {
+     "name": "TF1 / Téléfoot",
+     "free": true,
+     "highlights": true,
+     "lang": "فرنسي",
+     "carriers": [],
+     "note": "ملخصات وبرنامج، مش بث كامل — tf1.fr"
+    },
+    {
+     "name": "L'Équipe",
+     "free": true,
+     "highlights": true,
+     "lang": "فرنسي",
+     "carriers": [],
+     "note": "ملخصات ومقتطفات، مش بث كامل — lequipe.fr"
+    },
+    {
+     "name": "beIN Sports 1 (فرنسا)",
+     "free": false,
+     "lang": "فرنسي",
+     "carriers": [
+      {
+       "sat": "Astra 1M",
+       "pos": "19.2°E",
+       "tp": "11856 V · SR 29700 · FEC 2/3",
+       "src": "GoalSat"
+      }
+     ],
+     "note": "مشفّرة (Viaccess/NagraVision) — ناقل الليج 1 في فرنسا"
+    }
+   ]
+  },
+  "bundesliga": {
+   "name": "الدوري الألماني",
+   "src": "bundesliga-group.com (21/8/2025): ٣ ماتشات في الأسبوع على MBC Action مجانًا، وكل الماتشات على Shahid؛ التردد من arabsat.com",
+   "note": "ماتش الافتتاح بس على MBC1 (قمره لسه مش متأكد)",
+   "channels": [
+    {
+     "name": "MBC Action",
+     "free": true,
+     "lang": "إنجليزي",
+     "carriers": [
+      {
+       "sat": "Arabsat BADR-7",
+       "pos": "26°E",
+       "tp": "11270 V · SR 27500 · FEC 5/6 · DVB-S",
+       "src": "arabsat.com/arabsat-channel/mbc-action-1532"
+      }
+     ]
+    },
+    {
+     "name": "Shahid (منصة إنترنت)",
+     "free": null,
+     "lang": "عربي",
+     "carriers": [],
+     "note": "كل ماتشات البوندسليجا أونلاين"
+    },
+    {
+     "name": "ARD Sportschau (Das Erste)",
+     "free": true,
+     "highlights": true,
+     "lang": "ألماني",
+     "carriers": [],
+     "note": "ملخصات البوندسليجا مش بث كامل — sportschau.de"
+    },
+    {
+     "name": "Sky Sport Bundesliga",
+     "free": false,
+     "lang": "ألماني",
+     "carriers": [
+      {
+       "sat": "Astra 1N",
+       "pos": "19.2°E",
+       "tp": "12304 H · SR 27500 · FEC 9/10",
+       "src": "LyngSat + GoalSat"
+      }
+     ],
+     "note": "مشفّرة (VideoGuard) — ناقل البوندسليجا في ألمانيا"
+    }
+   ]
+  },
+  "saudi": {
+   "name": "الدوري السعودي",
+   "src": "ssc.tv — SSC الناقل الحصري؛ التردد من arabsat.com",
+   "channels": [
+    {
+     "name": "SSC Extra 1",
+     "free": null,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Arabsat BADR-8",
+       "pos": "26°E",
+       "tp": "12418 H · SR 27500 · FEC 3/4 · DVB-S2",
+       "src": "arabsat.com/arabsat-channel/ssc-extra-1-7285"
+      }
+     ],
+     "note": "التردد من arabsat.com"
+    },
+    {
+     "name": "KSA Sports 1",
+     "free": null,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Badr 4",
+       "pos": "26°E",
+       "tp": "12149 H · SR 27500 · FEC 5/6",
+       "src": "GoalSat"
+      },
+      {
+       "sat": "Badr 7",
+       "pos": "26°E",
+       "tp": "11230 H · SR 27500 · FEC 3/4",
+       "src": "GoalSat"
+      }
+     ],
+     "note": "قناة سعودية (SSC) — GoalSat بيقول مفتوحة لكن SSC خدمة باشتراك، فمش متأكد من حالة التشفير"
+    },
+    {
+     "name": "KSA Sports 2",
+     "free": null,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Badr 4",
+       "pos": "26°E",
+       "tp": "12149 H · SR 27500 · FEC 5/6",
+       "src": "GoalSat"
+      },
+      {
+       "sat": "Badr 7",
+       "pos": "26°E",
+       "tp": "11230 H · SR 27500 · FEC 3/4",
+       "src": "GoalSat"
+      }
+     ],
+     "note": "قناة سعودية (SSC) — GoalSat بيقول مفتوحة لكن SSC خدمة باشتراك، فمش متأكد من حالة التشفير"
+    },
+    {
+     "name": "KSA Sports 3",
+     "free": null,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Badr 4",
+       "pos": "26°E",
+       "tp": "12149 H · SR 27500 · FEC 5/6",
+       "src": "GoalSat"
+      },
+      {
+       "sat": "Badr 7",
+       "pos": "26°E",
+       "tp": "11230 H · SR 27500 · FEC 3/4",
+       "src": "GoalSat"
+      }
+     ],
+     "note": "قناة سعودية (SSC) — GoalSat بيقول مفتوحة لكن SSC خدمة باشتراك، فمش متأكد من حالة التشفير"
+    },
+    {
+     "name": "KSA Sports 4",
+     "free": null,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Badr 4",
+       "pos": "26°E",
+       "tp": "12149 H · SR 27500 · FEC 5/6",
+       "src": "GoalSat"
+      },
+      {
+       "sat": "Badr 7",
+       "pos": "26°E",
+       "tp": "11230 H · SR 27500 · FEC 3/4",
+       "src": "GoalSat"
+      }
+     ],
+     "note": "قناة سعودية (SSC) — GoalSat بيقول مفتوحة لكن SSC خدمة باشتراك، فمش متأكد من حالة التشفير"
+    }
+   ]
+  },
+  "seriea": {
+   "name": "الدوري الإيطالي",
+   "src": "Sportcal / BroadcastProME — StarzPlay حصري في MENA (مصادر تجارية)",
+   "channels": [
+    {
+     "name": "StarzPlay (منصة إنترنت)",
+     "free": false,
+     "lang": "عربي / إنجليزي",
+     "carriers": [],
+     "note": "مفيش قناة فضائية"
+    },
+    {
+     "name": "DAZN 1 Italia",
+     "free": false,
+     "lang": "إيطالي",
+     "carriers": [
+      {
+       "sat": "Hot Bird 13F",
+       "pos": "13°E",
+       "tp": "11843 V · SR 29900 · FEC 5/6",
+       "src": "GoalSat"
+      }
+     ],
+     "note": "مشفّرة (VideoGuard) — ناقل السيري آ في إيطاليا"
+    }
+   ]
+  },
+  "egypt": {
+   "name": "الدوري المصري",
+   "src": "nilesat.org (قائمة نايل سات الرسمية) — ON Sport الناقلة",
+   "channels": [
+    {
+     "name": "ON Sport HD",
+     "free": true,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Nilesat 201",
+       "pos": "7°W",
+       "tp": "11977 V · SR 27500 · FEC 5/6",
+       "src": "KingOfSat (Clear) + nilesat.org"
+      }
+     ]
+    },
+    {
+     "name": "ON Sport MAX HD",
+     "free": true,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Nilesat 201",
+       "pos": "7°W",
+       "tp": "11977 V · SR 27500 · FEC 5/6",
+       "src": "KingOfSat (Clear)"
+      }
+     ]
+    },
+    {
+     "name": "ON Sport PLUS HD",
+     "free": true,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Nilesat 201",
+       "pos": "7°W",
+       "tp": "11977 V · SR 27500 · FEC 5/6",
+       "src": "KingOfSat (Clear)"
+      }
+     ]
+    },
+    {
+     "name": "ON Sport",
+     "free": true,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Nilesat 201",
+       "pos": "7°W",
+       "tp": "12015 V · SR 27500 · FEC 5/6",
+       "src": "KingOfSat (Clear)"
+      }
+     ]
+    },
+    {
+     "name": "ON Sport MAX",
+     "free": true,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Nilesat 201",
+       "pos": "7°W",
+       "tp": "12015 V · SR 27500 · FEC 5/6",
+       "src": "KingOfSat (Clear)"
+      }
+     ]
+    },
+    {
+     "name": "ON Sport PLUS",
+     "free": true,
+     "lang": "عربي",
+     "carriers": [
+      {
+       "sat": "Nilesat 201",
+       "pos": "7°W",
+       "tp": "12015 V · SR 27500 · FEC 5/6",
+       "src": "KingOfSat (Clear)"
+      }
+     ]
+    }
+   ],
+   "note": "الترددات رسمية من نايل سات؛ كون ON Sport هي الناقلة من تغطية صحفية"
+  },
+  "superlig": {
+   "name": "الدوري التركي",
+   "src": "SportsPro / BroadcastProME — TOD (beIN) حصري في MENA (مصادر تجارية)",
+   "channels": [
+    {
+     "name": "TOD (منصة إنترنت)",
+     "free": false,
+     "lang": "عربي / تركي",
+     "carriers": [],
+     "note": "مفيش قناة فضائية مؤكدة في MENA"
+    },
+    {
+     "name": "beIN Sports Türkiye 1",
+     "free": false,
+     "lang": "تركي",
+     "carriers": [
+      {
+       "sat": "Türksat 3A",
+       "pos": "42°E",
+       "tp": "11180 H · SR 30000 · FEC 3/4",
+       "src": "GoalSat (KingOfSat بيدي ترددات تانية على 42°E)"
+      }
+     ],
+     "note": "مشفّرة (Irdeto) — ناقل السوبر ليج في تركيا"
+    }
+   ]
+  }
+ },
+ "freetv": {
+  "note": "قنوات رياضية مفتوحة على أقمار مختلفة. free: true = مفتوحة، false = مشفّرة، null = مش متأكد. euro = بتنقل دوريات أوروبية (null = مش مؤكد). الترددات من LyngSat/KingOfSat/GoalSat ومعلّمة في src. على عاموس 4°W مفيش ولا قناة رياضية مفتوحة — الـ20 كلها مشفّرة (GoalSat + FlySat)",
+  "channels": [
+   {
+    "name": "Idman TV",
+    "free": true,
+    "euro": null,
+    "lang": "أذربيجاني",
+    "carriers": [
+     {
+      "sat": "Azerspace 1",
+      "pos": "46°E",
+      "tp": "11175 H · DVB-S2 · FEC 5/6 (الـSR مش مذكور في المصدر)",
+      "src": "LyngSat + atv.az"
+     }
+    ],
+    "note": "قناة رياضة أذربيجانية",
+    "leagues": []
+   },
+   {
+    "name": "CBC Sport",
+    "free": true,
+    "euro": null,
+    "lang": "أذربيجاني",
+    "carriers": [
+     {
+      "sat": "Azerspace 1",
+      "pos": "46°E",
+      "tp": "11175 H · DVB-S2 · FEC 5/6",
+      "src": "LyngSat"
+     }
+    ],
+    "note": "قناة رياضة أذربيجانية",
+    "leagues": []
+   },
+   {
+    "name": "Turkmenistan Sport",
+    "free": true,
+    "euro": null,
+    "lang": "تركماني",
+    "carriers": [
+     {
+      "sat": "TurkmenÄlem/MonacoSat",
+      "pos": "52°E",
+      "tp": "12303 V · SR 27500 · FEC 2/3",
+      "src": "LyngSat + turkmenistan.gov.tm"
+     }
+    ],
+    "note": "قناة رياضة وطنية",
+    "leagues": []
+   },
+   {
+    "name": "Varzish TV",
+    "free": false,
+    "euro": null,
+    "lang": "طاجيكي",
+    "carriers": [
+     {
+      "sat": "Al Yah 1",
+      "pos": "52.5°E",
+      "tp": "11785 H · SR 27500 · FEC 3/4",
+      "src": "varzishtv.tj + LyngSat"
+     },
+     {
+      "sat": "NSS 12",
+      "pos": "57°E",
+      "tp": "11587 H · SR 10750 · FEC 3/4",
+      "src": "varzishtv.tj + LyngSat"
+     }
+    ],
+    "note": "مشفّرة BISS — مش مفتوحة",
+    "leagues": []
+   },
+   {
+    "name": "TRT Spor HD",
+    "free": true,
+    "euro": null,
+    "lang": "تركي",
+    "carriers": [
+     {
+      "sat": "Türksat 4A",
+      "pos": "42°E",
+      "tp": "11794 V · SR 30000 · FEC 3/4",
+      "src": "KingOfSat (Clear)"
+     }
+    ],
+    "note": "قناة رياضة تركية رسمية",
+    "leagues": []
+   },
+   {
+    "name": "Rai Sport HD",
+    "free": true,
+    "euro": null,
+    "lang": "إيطالي",
+    "carriers": [
+     {
+      "sat": "Hot Bird 13G",
+      "pos": "13°E",
+      "tp": "11013 H · SR 29900 · FEC 3/4",
+      "src": "KingOfSat (Clear)"
+     }
+    ],
+    "note": "قناة رياضة إيطالية رسمية (RAI)",
+    "leagues": []
+   },
+   {
+    "name": "ON Sport HD / MAX / PLUS",
+    "free": true,
+    "euro": null,
+    "lang": "عربي",
+    "carriers": [
+     {
+      "sat": "Nilesat 201",
+      "pos": "7°W",
+      "tp": "11977 V · SR 27500 · FEC 5/6",
+      "src": "KingOfSat (Clear)"
+     }
+    ],
+    "note": "التلاتة على نفس التردد",
+    "leagues": [
+     "egypt"
+    ]
+   },
+   {
+    "name": "ON Sport / MAX / PLUS",
+    "free": true,
+    "euro": null,
+    "lang": "عربي",
+    "carriers": [
+     {
+      "sat": "Nilesat 201",
+      "pos": "7°W",
+      "tp": "12015 V · SR 27500 · FEC 5/6",
+      "src": "KingOfSat (Clear)"
+     }
+    ],
+    "note": "نسخة SD",
+    "leagues": [
+     "egypt"
+    ]
+   },
+   {
+    "name": "Nile Sport",
+    "free": true,
+    "euro": null,
+    "lang": "عربي",
+    "carriers": [
+     {
+      "sat": "Nilesat 201",
+      "pos": "7°W",
+      "tp": "11843 H · SR 27500 · FEC 5/6",
+      "src": "LyngSat + KingOfSat"
+     }
+    ],
+    "note": "قناة النيل للرياضة",
+    "leagues": []
+   },
+   {
+    "name": "Al Kass HD",
+    "free": true,
+    "euro": null,
+    "lang": "عربي",
+    "carriers": [
+     {
+      "sat": "Nilesat 201",
+      "pos": "7°W",
+      "tp": "11919 H · SR 27500 · FEC 3/4",
+      "src": "KingOfSat (Clear)"
+     }
+    ],
+    "note": "قناة قطرية رياضية",
+    "leagues": []
+   },
+   {
+    "name": "Arryadia",
+    "free": true,
+    "euro": null,
+    "lang": "عربي",
+    "carriers": [
+     {
+      "sat": "Es'hail 1",
+      "pos": "25.5°E",
+      "tp": "11180 V · SR 27500 · FEC 3/4",
+      "src": "KingOfSat (Clear) + LyngSat"
+     }
+    ],
+    "note": "القناة الرياضية المغربية",
+    "leagues": []
+   },
+   {
+    "name": "Abu Dhabi Sports 1 / 2 HD",
+    "free": true,
+    "euro": null,
+    "lang": "عربي",
+    "carriers": [
+     {
+      "sat": "Badr 8",
+      "pos": "26°E",
+      "tp": "11805 H · SR 30000 · FEC 3/4",
+      "src": "KingOfSat (Clear)"
+     },
+     {
+      "sat": "Eutelsat 7 West A",
+      "pos": "7.3°W",
+      "tp": "11410 H · SR 30000 · FEC 3/4",
+      "src": "KingOfSat (Clear)"
+     }
+    ],
+    "note": "أبوظبي الرياضية",
+    "leagues": []
+   },
+   {
+    "name": "5 SPORT Israel",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11140 V · SR 27500 · FEC 3/4",
+      "src": "GoalSat"
+     },
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11259 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة — VideoGuard",
+    "leagues": []
+   },
+   {
+    "name": "5 PLUS Israel",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11259 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة",
+    "leagues": [
+     "ligue1"
+    ]
+   },
+   {
+    "name": "5 LIVE Israel",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11259 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة",
+    "leagues": []
+   },
+   {
+    "name": "5 STARS Israel",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11259 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة",
+    "leagues": []
+   },
+   {
+    "name": "5 GOLD Israel",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11140 V · SR 27500 · FEC 3/4",
+      "src": "GoalSat"
+     },
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11259 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة — VideoGuard",
+    "leagues": []
+   },
+   {
+    "name": "Sport 1 Israel",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11259 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة",
+    "leagues": [
+     "epl"
+    ]
+   },
+   {
+    "name": "Sport 2 Israel",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11259 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة",
+    "leagues": [
+     "epl"
+    ]
+   },
+   {
+    "name": "Sport 3 Israel",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11259 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة",
+    "leagues": [
+     "bundesliga"
+    ]
+   },
+   {
+    "name": "Sport 4 Israel",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11259 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة",
+    "leagues": [
+     "superlig"
+    ]
+   },
+   {
+    "name": "Sport 6 Israel",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11259 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة",
+    "leagues": []
+   },
+   {
+    "name": "ONE Sport Israel",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11259 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة",
+    "leagues": [
+     "laliga"
+    ]
+   },
+   {
+    "name": "ONE2 Sport Israel",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Dror 1",
+      "pos": "4°W",
+      "tp": "11259 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة",
+    "leagues": [
+     "seriea"
+    ]
+   },
+   {
+    "name": "M4 Sport Hungary",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Amos 3",
+      "pos": "4°W",
+      "tp": "10806 V · SR 30000 · FEC 3/4",
+      "src": "GoalSat"
+     },
+     {
+      "sat": "Amos 3",
+      "pos": "4°W",
+      "tp": "11258 H · SR 30000 · FEC 3/4",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة — Conax",
+    "leagues": []
+   },
+   {
+    "name": "M4 Sport+",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Amos 3",
+      "pos": "4°W",
+      "tp": "10758 V · SR 30000 · FEC 3/4",
+      "src": "GoalSat"
+     },
+     {
+      "sat": "Amos 3",
+      "pos": "4°W",
+      "tp": "11222 H · SR 30000 · FEC 3/4",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة — Conax",
+    "leagues": []
+   },
+   {
+    "name": "Sport 1 Hungary",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Amos 3",
+      "pos": "4°W",
+      "tp": "10806 V · SR 30000 · FEC 3/4",
+      "src": "GoalSat"
+     },
+     {
+      "sat": "Amos 3",
+      "pos": "4°W",
+      "tp": "11222 H · SR 30000 · FEC 3/4",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة — Conax",
+    "leagues": []
+   },
+   {
+    "name": "Sport 2 Hungary",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Amos 3",
+      "pos": "4°W",
+      "tp": "10806 V · SR 30000 · FEC 3/4",
+      "src": "GoalSat"
+     },
+     {
+      "sat": "Amos 3",
+      "pos": "4°W",
+      "tp": "11258 H · SR 30000 · FEC 3/4",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة — Conax",
+    "leagues": []
+   },
+   {
+    "name": "Spíler 1 TV Hungary",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Amos 3",
+      "pos": "4°W",
+      "tp": "10722 V · SR 30000 · FEC 2/3",
+      "src": "GoalSat"
+     },
+     {
+      "sat": "Amos 3",
+      "pos": "4°W",
+      "tp": "11389 H · SR 30000 · FEC 3/4",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة — Conax",
+    "leagues": [
+     "epl"
+    ]
+   },
+   {
+    "name": "Spíler 2 TV Hungary",
+    "free": false,
+    "euro": null,
+    "lang": "عبري/هنغاري",
+    "carriers": [
+     {
+      "sat": "Amos 3",
+      "pos": "4°W",
+      "tp": "10806 V · SR 30000 · FEC 3/4",
+      "src": "GoalSat"
+     },
+     {
+      "sat": "Amos 3",
+      "pos": "4°W",
+      "tp": "11258 H · SR 30000 · FEC 3/4",
+      "src": "GoalSat"
+     }
+    ],
+    "note": "مشفّرة — Conax",
+    "leagues": [
+     "laliga"
+    ]
+   },
+   {
+    "name": "Dubai Sports 1 / 2 HD",
+    "free": true,
+    "euro": null,
+    "lang": "عربي",
+    "carriers": [
+     {
+      "sat": "Badr 8",
+      "pos": "26°E",
+      "tp": "12131 V · SR 30000 · FEC 3/4",
+      "src": "KingOfSat (Clear)"
+     },
+     {
+      "sat": "Eutelsat 7 West A",
+      "pos": "7.3°W",
+      "tp": "12417 H · SR 30000 · FEC 3/4",
+      "src": "KingOfSat (Clear)"
+     }
+    ],
+    "note": "دبي الرياضية",
+    "leagues": []
+   }
+  ],
+  "leagues_note": "leagues = الدوريات اللي القناة بتنقلها حسب جدول الماتشات على GoalSat (٤٨ ساعة) أو بيانات الدوري نفسها. فاضية = مش متأكد، فالقناة تظهر في تاب القنوات المفتوحة بس ومش جوّه ماتش."
+ }
+}
