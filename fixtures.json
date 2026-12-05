@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T16:12:24.561Z",
+ "generated": "2026-12-05T19:15:54.520Z",
  "day": "2026-12-05",
  "fixtures": {
   "7|تشيلسي|ليفربول": {
@@ -31,6 +31,11 @@
    "commentator": "حفيظ دراجي",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "7",
+   "home": "تشيلسي",
+   "away": "ليفربول",
+   "score_home": 3,
+   "score_away": 0,
+   "status": "finished",
    "gid": 4741968,
    "live": {
     "status": "finished",
@@ -226,12 +231,7 @@
       "detail": "Substitution"
      }
     ]
-   },
-   "home": "تشيلسي",
-   "away": "ليفربول",
-   "score_home": 3,
-   "score_away": 0,
-   "status": "finished"
+   }
   },
   "11|راسينج سانتاندير|ديبورتيفو لاكورونيا": {
    "src": "official",
@@ -248,6 +248,11 @@
    "commentator": "محمد السعدي",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "11",
+   "home": "راسينج سانتاندير",
+   "away": "ديبورتيفو لاكورونيا",
+   "score_home": 1,
+   "score_away": 2,
+   "status": "finished",
    "gid": 4750765,
    "live": {
     "status": "finished",
@@ -307,7 +312,7 @@
       "detail": "Substitution"
      },
      {
-      "minute": "77'",
+      "minute": "76'",
       "min": 76.0,
       "type": "other",
       "team": "ديبورتيفو لاكورونيا",
@@ -379,12 +384,7 @@
       "detail": null
      }
     ]
-   },
-   "home": "راسينج سانتاندير",
-   "away": "ديبورتيفو لاكورونيا",
-   "score_home": 1,
-   "score_away": 2,
-   "status": "finished"
+   }
   },
   "7|ليدز يونايتد|إبسويتش تاون": {
    "src": "official",
@@ -401,6 +401,11 @@
    "commentator": "محمد بركات",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "7",
+   "home": "ليدز يونايتد",
+   "away": "إبسويتش تاون",
+   "score_home": 2,
+   "score_away": 1,
+   "status": "finished",
    "gid": 4741966,
    "live": {
     "status": "finished",
@@ -444,7 +449,7 @@
       "detail": null
      },
      {
-      "minute": "45+1'",
+      "minute": "46'",
       "min": 46.0,
       "type": "other",
       "team": "ليدز يونايتد",
@@ -464,7 +469,7 @@
       "min": 64.0,
       "type": "other",
       "team": "إبسويتش تاون",
-      "player": "ديازين ماييدا",
+      "player": "جاك كلارك",
       "detail": "Substitution"
      },
      {
@@ -472,7 +477,7 @@
       "min": 64.0,
       "type": "other",
       "team": "إبسويتش تاون",
-      "player": "جاك كلارك",
+      "player": "ديازين ماييدا",
       "detail": "Substitution"
      },
      {
@@ -496,7 +501,7 @@
       "min": 75.0,
       "type": "other",
       "team": "إبسويتش تاون",
-      "player": "زيان فليمنج",
+      "player": "آزور ماتوسيوا",
       "detail": "Substitution"
      },
      {
@@ -504,15 +509,7 @@
       "min": 75.0,
       "type": "other",
       "team": "إبسويتش تاون",
-      "player": "آزور ماتوسيوا",
-      "detail": "Substitution"
-     },
-     {
-      "minute": "76'",
-      "min": 76.0,
-      "type": "other",
-      "team": "ليدز يونايتد",
-      "player": "هاري ويلسون",
+      "player": "زيان فليمنج",
       "detail": "Substitution"
      },
      {
@@ -521,6 +518,14 @@
       "type": "other",
       "team": "ليدز يونايتد",
       "player": "لوكاس نميتشا",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "76'",
+      "min": 76.0,
+      "type": "other",
+      "team": "ليدز يونايتد",
+      "player": "هاري ويلسون",
       "detail": "Substitution"
      },
      {
@@ -556,12 +561,7 @@
       "detail": "Substitution"
      }
     ]
-   },
-   "home": "ليدز يونايتد",
-   "away": "إبسويتش تاون",
-   "score_home": 2,
-   "score_away": 1,
-   "status": "finished"
+   }
   },
   "7|أستون فيلا|كريستال بالاس": {
    "src": "official",
@@ -578,10 +578,15 @@
    "commentator": "منتصر الأزهري",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "7",
+   "home": "أستون فيلا",
+   "away": "كريستال بالاس",
+   "score_home": 3,
+   "score_away": 3,
+   "status": "finished",
    "gid": 4741970,
    "live": {
     "status": "finished",
-    "statusText": "انتهت للتو",
+    "statusText": "انتهت",
     "minute": null,
     "score": {
      "أستون فيلا": 3,
@@ -765,12 +770,7 @@
       "detail": "3-3 · هدف ميداني · صناعة ايمليانو بوينديا"
      }
     ]
-   },
-   "home": "أستون فيلا",
-   "away": "كريستال بالاس",
-   "score_home": 3,
-   "score_away": 3,
-   "status": "finished"
+   }
   },
   "7|بورنموث|هال سيتي": {
    "src": "official",
@@ -787,10 +787,15 @@
    "commentator": "محمد نضال",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "7",
+   "home": "بورنموث",
+   "away": "هال سيتي",
+   "score_home": 0,
+   "score_away": 2,
+   "status": "finished",
    "gid": 4741971,
    "live": {
     "status": "finished",
-    "statusText": "انتهت للتو",
+    "statusText": "انتهت",
     "minute": null,
     "score": {
      "بورنموث": 0,
@@ -826,7 +831,7 @@
       "min": 63.0,
       "type": "other",
       "team": "بورنموث",
-      "player": "ريان كريستي",
+      "player": "لويس كوك",
       "detail": "Substitution"
      },
      {
@@ -834,7 +839,7 @@
       "min": 63.0,
       "type": "other",
       "team": "بورنموث",
-      "player": "لويس كوك",
+      "player": "ريان كريستي",
       "detail": "Substitution"
      },
      {
@@ -850,7 +855,7 @@
       "min": 64.0,
       "type": "other",
       "team": "هال سيتي",
-      "player": "محمد بشير بلومي",
+      "player": "ينس هيرتو دال",
       "detail": "Substitution"
      },
      {
@@ -858,7 +863,7 @@
       "min": 64.0,
       "type": "other",
       "team": "هال سيتي",
-      "player": "ينس هيرتو دال",
+      "player": "محمد بشير بلومي",
       "detail": "Substitution"
      },
      {
@@ -942,12 +947,7 @@
       "detail": "Woodwork"
      }
     ]
-   },
-   "home": "بورنموث",
-   "away": "هال سيتي",
-   "score_home": 0,
-   "score_away": 2,
-   "status": "finished"
+   }
   },
   "11|رايو فاييكانو|ليفانتي": {
    "src": "official",
@@ -964,11 +964,16 @@
    "commentator": "بكر علوان",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "11",
+   "home": "رايو فاييكانو",
+   "away": "ليفانتي",
+   "score_home": 2,
+   "score_away": 1,
+   "status": "finished",
    "gid": 4750764,
    "live": {
-    "status": "live",
-    "statusText": "الشوط الثاني",
-    "minute": "90+5'",
+    "status": "finished",
+    "statusText": "انتهت",
+    "minute": null,
     "score": {
      "رايو فاييكانو": 2,
      "ليفانتي": 1
@@ -995,7 +1000,7 @@
       "min": 62.0,
       "type": "other",
       "team": "رايو فاييكانو",
-      "player": "هيورهي تسيتايشفيلي",
+      "player": "راندي نتيكا",
       "detail": "Substitution"
      },
      {
@@ -1003,7 +1008,7 @@
       "min": 62.0,
       "type": "other",
       "team": "رايو فاييكانو",
-      "player": "راندي نتيكا",
+      "player": "هيورهي تسيتايشفيلي",
       "detail": "Substitution"
      },
      {
@@ -1067,7 +1072,7 @@
       "min": 85.0,
       "type": "other",
       "team": "رايو فاييكانو",
-      "player": "أليماو",
+      "player": "أوسكار فالانتين",
       "detail": "Substitution"
      },
      {
@@ -1075,7 +1080,7 @@
       "min": 85.0,
       "type": "other",
       "team": "رايو فاييكانو",
-      "player": "أوسكار فالانتين",
+      "player": "أليماو",
       "detail": "Substitution"
      },
      {
@@ -1085,14 +1090,17 @@
       "team": "رايو فاييكانو",
       "player": "فران بيريز",
       "detail": "Woodwork"
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "yellow",
+      "team": "رايو فاييكانو",
+      "player": "فلوريان ليجويني",
+      "detail": null
      }
     ]
-   },
-   "home": "رايو فاييكانو",
-   "away": "ليفانتي",
-   "score_home": 2,
-   "score_away": 1,
-   "status": "live"
+   }
   },
   "78|باشاك شهير|فنربخشة": {
    "src": "official",
@@ -1109,14 +1117,19 @@
    "commentator": null,
    "commentator_src": null,
    "comp": "78",
+   "home": "باشاك شهير",
+   "away": "فنربخشة",
+   "score_home": 2,
+   "score_away": 2,
+   "status": "finished",
    "gid": 4763728,
    "live": {
-    "status": "live",
-    "statusText": "الشوط الثاني",
-    "minute": "47'",
+    "status": "finished",
+    "statusText": "انتهت",
+    "minute": null,
     "score": {
-     "باشاك شهير": 1,
-     "فنربخشة": 0
+     "باشاك شهير": 2,
+     "فنربخشة": 2
     },
     "events": [
      {
@@ -1136,20 +1149,151 @@
       "detail": "1-0 · هدف ذاتي"
      },
      {
-      "minute": "36'",
-      "min": 36.0,
+      "minute": "38'",
+      "min": 38.0,
       "type": "goal",
       "team": "باشاك شهير",
       "player": "أندرياس أولسن",
       "detail": "2-0 · Var"
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "فنربخشة",
+      "player": "عرفان قهوجي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "47'",
+      "min": 47.0,
+      "type": "other",
+      "team": "باشاك شهير",
+      "player": "أندرياس أولسن",
+      "detail": "Woodwork"
+     },
+     {
+      "minute": "56'",
+      "min": 56.0,
+      "type": "goal",
+      "team": "فنربخشة",
+      "player": "ماسون جرينوود",
+      "detail": "2-1 · هدف ميداني"
+     },
+     {
+      "minute": "61'",
+      "min": 61.0,
+      "type": "goal",
+      "team": "باشاك شهير",
+      "player": "دافي سيلك",
+      "detail": "3-1 · هدف ميداني · صناعة إيفان برنيتش"
+     },
+     {
+      "minute": "65'",
+      "min": 65.0,
+      "type": "yellow",
+      "team": "باشاك شهير",
+      "player": "سابا خريباشفيلي",
+      "detail": null
+     },
+     {
+      "minute": "69'",
+      "min": 69.0,
+      "type": "other",
+      "team": "باشاك شهير",
+      "player": "يرتوغ يلدريم",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "70'",
+      "min": 70.0,
+      "type": "yellow",
+      "team": "باشاك شهير",
+      "player": "انور بولوت",
+      "detail": null
+     },
+     {
+      "minute": "71'",
+      "min": 71.0,
+      "type": "yellow",
+      "team": "باشاك شهير",
+      "player": "محمد شينجزر",
+      "detail": null
+     },
+     {
+      "minute": "72'",
+      "min": 72.0,
+      "type": "other",
+      "team": "فنربخشة",
+      "player": "نيني دورجيليس",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "73'",
+      "min": 73.0,
+      "type": "other",
+      "team": "فنربخشة",
+      "player": "ناثان آكي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "73'",
+      "min": 73.0,
+      "type": "other",
+      "team": "فنربخشة",
+      "player": "ماثيو جوندوزي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "81'",
+      "min": 81.0,
+      "type": "other",
+      "team": "فنربخشة",
+      "player": "روميلو لوكاكو",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "84'",
+      "min": 84.0,
+      "type": "other",
+      "team": "باشاك شهير",
+      "player": "إيدين فيسكا",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "84'",
+      "min": 84.0,
+      "type": "yellow",
+      "team": "باشاك شهير",
+      "player": "ياكوب كالوزينسكي",
+      "detail": null
+     },
+     {
+      "minute": "84'",
+      "min": 84.0,
+      "type": "other",
+      "team": "باشاك شهير",
+      "player": "أونور إرغون",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "87'",
+      "min": 87.0,
+      "type": "goal",
+      "team": "فنربخشة",
+      "player": "نيني دورجيليس",
+      "detail": "3-2 · هدف ميداني · صناعة أوغوز أيدين"
+     },
+     {
+      "minute": "88'",
+      "min": 88.0,
+      "type": "other",
+      "team": "باشاك شهير",
+      "player": "أوسينو با",
+      "detail": "Substitution"
      }
     ]
-   },
-   "home": "باشاك شهير",
-   "away": "فنربخشة",
-   "score_home": 1,
-   "score_away": 0,
-   "status": "live"
+   }
   },
   "35|ليل|أوكسير": {
    "src": "official",
@@ -1166,13 +1310,18 @@
    "commentator": "عبدالله الغامدي",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "35",
+   "home": "ليل",
+   "away": "أوكسير",
+   "score_home": 1,
+   "score_away": 1,
+   "status": "finished",
    "gid": 4735189,
    "live": {
-    "status": "live",
-    "statusText": "شوط",
-    "minute": "45'",
+    "status": "finished",
+    "statusText": "انتهت",
+    "minute": null,
     "score": {
-     "ليل": 0,
+     "ليل": 1,
      "أوكسير": 1
     },
     "events": [
@@ -1207,14 +1356,145 @@
       "team": "أوكسير",
       "player": "كاميرون آرتشر",
       "detail": null
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "ليل",
+      "player": "سوريبا دياون",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "58'",
+      "min": 58.0,
+      "type": "other",
+      "team": "أوكسير",
+      "player": "كليمنت أكبا",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "59'",
+      "min": 59.0,
+      "type": "other",
+      "team": "أوكسير",
+      "player": "فريدريك أوبيغورد",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "59'",
+      "min": 59.0,
+      "type": "yellow",
+      "team": "ليل",
+      "player": "إيثان مبابي",
+      "detail": null
+     },
+     {
+      "minute": "65'",
+      "min": 65.0,
+      "type": "yellow",
+      "team": "أوكسير",
+      "player": "نويرو أحمد",
+      "detail": null
+     },
+     {
+      "minute": "67'",
+      "min": 67.0,
+      "type": "goal",
+      "team": "ليل",
+      "player": "اياسي أويدا",
+      "detail": "1-1 · ركلة جزاء"
+     },
+     {
+      "minute": "71'",
+      "min": 71.0,
+      "type": "other",
+      "team": "أوكسير",
+      "player": "لامفيا ديوباتيه",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "72'",
+      "min": 72.0,
+      "type": "other",
+      "team": "أوكسير",
+      "player": "أريستيد زوسو",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "78'",
+      "min": 78.0,
+      "type": "other",
+      "team": "ليل",
+      "player": "أسامة صحراوي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "78'",
+      "min": 78.0,
+      "type": "other",
+      "team": "ليل",
+      "player": "ديلان باكوا",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "78'",
+      "min": 78.0,
+      "type": "other",
+      "team": "ليل",
+      "player": "موريتس كيارجارد",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "85'",
+      "min": 85.0,
+      "type": "other",
+      "team": "ليل",
+      "player": "اوليفيه جيرو",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "87'",
+      "min": 87.0,
+      "type": "yellow",
+      "team": "أوكسير",
+      "player": "بيير إيكواه",
+      "detail": null
+     },
+     {
+      "minute": "87'",
+      "min": 87.0,
+      "type": "yellow",
+      "team": "أوكسير",
+      "player": "لامفيا ديوباتيه",
+      "detail": null
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "other",
+      "team": "ليل",
+      "player": "اوليفيه جيرو",
+      "detail": "Woodwork"
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "other",
+      "team": "ليل",
+      "player": "موريتس كيارجارد",
+      "detail": "Woodwork"
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "other",
+      "team": "أوكسير",
+      "player": "كرايست ماكوسو",
+      "detail": "Substitution"
      }
     ]
-   },
-   "home": "ليل",
-   "away": "أوكسير",
-   "score_home": 0,
-   "score_away": 1,
-   "status": "live"
+   }
   },
   "7|مانشستر يونايتد|كوفنتري سيتي": {
    "src": "official",
@@ -1238,14 +1518,19 @@
    "commentator": "علي سعيد الكعبي",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "7",
+   "home": "مانشستر يونايتد",
+   "away": "كوفنتري سيتي",
+   "score_home": 3,
+   "score_away": 1,
+   "status": "finished",
    "gid": 4741965,
    "live": {
-    "status": "live",
-    "statusText": "الشوط الأول",
-    "minute": "31'",
+    "status": "finished",
+    "statusText": "انتهت",
+    "minute": null,
     "score": {
      "مانشستر يونايتد": 3,
-     "كوفنتري سيتي": 0
+     "كوفنتري سيتي": 1
     },
     "events": [
      {
@@ -1287,53 +1572,234 @@
       "team": "مانشستر يونايتد",
       "player": "برونو فيرنانديز",
       "detail": "3-0 · هدف ميداني · صناعة ديوجو دالوت"
+     },
+     {
+      "minute": "43'",
+      "min": 43.0,
+      "type": "goal",
+      "team": "مانشستر يونايتد",
+      "player": "",
+      "detail": "4-0 · Var"
+     },
+     {
+      "minute": "45+1'",
+      "min": 46.0,
+      "type": "other",
+      "team": "مانشستر يونايتد",
+      "player": "أيدين هيفين",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "كوفنتري سيتي",
+      "player": "جاي داسيلفا",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "53'",
+      "min": 53.0,
+      "type": "goal",
+      "team": "كوفنتري سيتي",
+      "player": "جاك رودوني",
+      "detail": "4-1 · ركلة جزاء"
+     },
+     {
+      "minute": "62'",
+      "min": 62.0,
+      "type": "other",
+      "team": "كوفنتري سيتي",
+      "player": "جوستافو هامر",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "62'",
+      "min": 62.0,
+      "type": "other",
+      "team": "كوفنتري سيتي",
+      "player": "إفرون ماسون-كلارك",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "67'",
+      "min": 67.0,
+      "type": "yellow",
+      "team": "كوفنتري سيتي",
+      "player": "ايثان بينوك",
+      "detail": null
+     },
+     {
+      "minute": "69'",
+      "min": 69.0,
+      "type": "other",
+      "team": "مانشستر يونايتد",
+      "player": "باتريك دورغو",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "76'",
+      "min": 76.0,
+      "type": "other",
+      "team": "مانشستر يونايتد",
+      "player": "نصير مزراوي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "76'",
+      "min": 76.0,
+      "type": "other",
+      "team": "مانشستر يونايتد",
+      "player": "جوشوا زيركزي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "78'",
+      "min": 78.0,
+      "type": "yellow",
+      "team": "مانشستر يونايتد",
+      "player": "ماوريسيو بوتشيتينو",
+      "detail": null
+     },
+     {
+      "minute": "79'",
+      "min": 79.0,
+      "type": "other",
+      "team": "كوفنتري سيتي",
+      "player": "سديكي شريف",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "yellow",
+      "team": "كوفنتري سيتي",
+      "player": "جوستافو هامر",
+      "detail": null
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "yellow",
+      "team": "مانشستر يونايتد",
+      "player": "باتريك دورغو",
+      "detail": null
      }
     ]
-   },
-   "home": "مانشستر يونايتد",
-   "away": "كوفنتري سيتي",
-   "score_home": 3,
-   "score_away": 0,
-   "status": "live"
+   }
   },
   "7|نوتنجهام فورست|برايتون": {
    "src": "official",
    "from": "جدول beIN الرسمي",
    "chs": [
     {
-     "n": "beIN SPORTS XTRA 2",
+     "n": "beIN SPORTS 5",
      "enc": "enc",
      "lbl": "مشفرة · Irdeto",
-     "sat": "يوتلسات 8 غرب · 12245 رأسي · 27500 · 2/3 | سهيل سات 26 شرق · 10850 أفقي · 27500 · 2/3",
+     "sat": "يوتلسات 8 غرب · 12245 رأسي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
      "unv": false
-    },
-    {
-     "n": "beIN SPORTS EN 1",
-     "enc": "enc",
-     "lbl": "مشفرة · Irdeto",
-     "sat": "سهيل سات 26 شرق · 10850 رأسي · 27500 · 2/3",
-     "unv": true
     }
    ],
    "commentator": "عامر الخوذيري",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "7",
-   "gid": 4741963,
-   "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
-    "score": {
-     "نوتنجهام فورست": -1,
-     "برايتون": -1
-    },
-    "events": []
-   },
    "home": "نوتنجهام فورست",
    "away": "برايتون",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming"
+   "score_home": 0,
+   "score_away": 0,
+   "status": "live",
+   "gid": 4741963,
+   "live": {
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": "88'",
+    "score": {
+     "نوتنجهام فورست": 0,
+     "برايتون": 0
+    },
+    "events": [
+     {
+      "minute": "57'",
+      "min": 57.0,
+      "type": "other",
+      "team": "نوتنجهام فورست",
+      "player": "كريس وود",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "57'",
+      "min": 57.0,
+      "type": "other",
+      "team": "نوتنجهام فورست",
+      "player": "إبراهيم سنجاري",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "65'",
+      "min": 65.0,
+      "type": "other",
+      "team": "برايتون",
+      "player": "مكسيم دي كويبر",
+      "detail": "Woodwork"
+     },
+     {
+      "minute": "68'",
+      "min": 68.0,
+      "type": "other",
+      "team": "برايتون",
+      "player": "جوان حجام",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "68'",
+      "min": 68.0,
+      "type": "other",
+      "team": "برايتون",
+      "player": "يانكوبا مينته",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "69'",
+      "min": 69.0,
+      "type": "other",
+      "team": "نوتنجهام فورست",
+      "player": "لوكا نتز",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "80'",
+      "min": 79.0,
+      "type": "other",
+      "team": "نوتنجهام فورست",
+      "player": "كالوم هودسون أودوي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "79'",
+      "min": 79.0,
+      "type": "other",
+      "team": "برايتون",
+      "player": "جاك هنشلوود",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "79'",
+      "min": 79.0,
+      "type": "other",
+      "team": "برايتون",
+      "player": "تشارالامبوس كوستولاس",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "81'",
+      "min": 81.0,
+      "type": "yellow",
+      "team": "برايتون",
+      "player": "تشيما أندريس",
+      "detail": null
+     }
+    ]
+   }
   },
   "11|فياريال|ريال سوسيداد": {
    "src": "official",
@@ -1350,22 +1816,151 @@
    "commentator": "حسن العيدروس",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "11",
-   "gid": 4750762,
-   "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
-    "score": {
-     "فياريال": -1,
-     "ريال سوسيداد": -1
-    },
-    "events": []
-   },
    "home": "فياريال",
    "away": "ريال سوسيداد",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming"
+   "score_home": 3,
+   "score_away": 1,
+   "status": "live",
+   "gid": 4750762,
+   "live": {
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": "90'",
+    "score": {
+     "فياريال": 3,
+     "ريال سوسيداد": 1
+    },
+    "events": [
+     {
+      "minute": "19'",
+      "min": 19.0,
+      "type": "yellow",
+      "team": "فياريال",
+      "player": "لوجان كوستا",
+      "detail": null
+     },
+     {
+      "minute": "21'",
+      "min": 21.0,
+      "type": "other",
+      "team": "فياريال",
+      "player": "ألبرتو موليرو",
+      "detail": "Woodwork"
+     },
+     {
+      "minute": "53'",
+      "min": 53.0,
+      "type": "yellow",
+      "team": "ريال سوسيداد",
+      "player": "إيجور زوبيلديا",
+      "detail": null
+     },
+     {
+      "minute": "55'",
+      "min": 55.0,
+      "type": "yellow",
+      "team": "فياريال",
+      "player": "سيرجي كاردونا",
+      "detail": null
+     },
+     {
+      "minute": "57'",
+      "min": 57.0,
+      "type": "goal",
+      "team": "فياريال",
+      "player": "كارلوس روميرو",
+      "detail": "1-0 · هدف ميداني"
+     },
+     {
+      "minute": "62'",
+      "min": 62.0,
+      "type": "other",
+      "team": "ريال سوسيداد",
+      "player": "أرسين زاخاريان",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "63'",
+      "min": 62.0,
+      "type": "other",
+      "team": "ريال سوسيداد",
+      "player": "مامادو سار",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "63'",
+      "min": 62.0,
+      "type": "other",
+      "team": "ريال سوسيداد",
+      "player": "هيكتور فورت",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "67'",
+      "min": 67.0,
+      "type": "goal",
+      "team": "فياريال",
+      "player": "جيورجيس ميكاوتادزي",
+      "detail": "2-0 · هدف ميداني · صناعة ألبرتو موليرو"
+     },
+     {
+      "minute": "68'",
+      "min": 68.0,
+      "type": "other",
+      "team": "فياريال",
+      "player": "جيرارد مورينو",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "68'",
+      "min": 68.0,
+      "type": "other",
+      "team": "فياريال",
+      "player": "سانتي كومسانيا",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "75'",
+      "min": 75.0,
+      "type": "other",
+      "team": "ريال سوسيداد",
+      "player": "أوري أوسكارسون",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "78'",
+      "min": 78.0,
+      "type": "goal",
+      "team": "ريال سوسيداد",
+      "player": "لوكا سوتشيتش",
+      "detail": "2-1 · هدف ميداني · صناعة ميكيل اويارزابال"
+     },
+     {
+      "minute": "85'",
+      "min": 85.0,
+      "type": "other",
+      "team": "فياريال",
+      "player": "أيوزي بيريز",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "85'",
+      "min": 85.0,
+      "type": "other",
+      "team": "فياريال",
+      "player": "سيرجي كاردونا",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "89'",
+      "min": 89.0,
+      "type": "goal",
+      "team": "فياريال",
+      "player": "أيوزي بيريز",
+      "detail": "3-1 · هدف ميداني · صناعة باب غايي"
+     }
+    ]
+   }
   },
   "35|ستراسبورج|لوريان": {
    "src": "official",
@@ -1382,6 +1977,11 @@
    "commentator": "جواد بدة",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "35",
+   "home": "ستراسبورج",
+   "away": "لوريان",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
    "gid": 4735184,
    "live": {
     "status": "upcoming",
@@ -1392,12 +1992,7 @@
      "لوريان": -1
     },
     "events": []
-   },
-   "home": "ستراسبورج",
-   "away": "لوريان",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming"
+   }
   },
   "35|باريس أف.سي.|لومان": {
    "src": "official",
@@ -1414,6 +2009,11 @@
    "commentator": "أحمد عبده",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "35",
+   "home": "باريس أف.سي.",
+   "away": "لومان",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
    "gid": 4735186,
    "live": {
     "status": "upcoming",
@@ -1424,12 +2024,7 @@
      "لومان": -1
     },
     "events": []
-   },
-   "home": "باريس أف.سي.",
-   "away": "لومان",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming"
+   }
   },
   "35|موناكو|أنجيه": {
    "src": "official",
@@ -1446,6 +2041,11 @@
    "commentator": "محمد المبروكي",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "35",
+   "home": "موناكو",
+   "away": "أنجيه",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
    "gid": 4735187,
    "live": {
     "status": "upcoming",
@@ -1456,12 +2056,7 @@
      "أنجيه": -1
     },
     "events": []
-   },
-   "home": "موناكو",
-   "away": "أنجيه",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming"
+   }
   },
   "35|لانس|لو آفر": {
    "src": "official",
@@ -1478,6 +2073,11 @@
    "commentator": "أحمد سوكو",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "35",
+   "home": "لانس",
+   "away": "لو آفر",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
    "gid": 4735190,
    "live": {
     "status": "upcoming",
@@ -1488,12 +2088,7 @@
      "لو آفر": -1
     },
     "events": []
-   },
-   "home": "لانس",
-   "away": "لو آفر",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming"
+   }
   },
   "7|برينتفورد|مانشستر سيتي": {
    "src": "official",
@@ -1517,6 +2112,11 @@
    "commentator": "خليل البلوشي",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "7",
+   "home": "برينتفورد",
+   "away": "مانشستر سيتي",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
    "gid": 4741969,
    "live": {
     "status": "upcoming",
@@ -1527,12 +2127,7 @@
      "مانشستر سيتي": -1
     },
     "events": []
-   },
-   "home": "برينتفورد",
-   "away": "مانشستر سيتي",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming"
+   }
   },
   "11|برشلونة|سيلتا فيجو": {
    "src": "official",
@@ -1556,6 +2151,11 @@
    "commentator": "أحمد البلوشي",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "11",
+   "home": "برشلونة",
+   "away": "سيلتا فيجو",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
    "gid": 4750768,
    "live": {
     "status": "upcoming",
@@ -1566,12 +2166,8 @@
      "سيلتا فيجو": -1
     },
     "events": []
-   },
-   "home": "برشلونة",
-   "away": "سيلتا فيجو",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming"
+   }
   }
- }
+ },
+ "updated": "2026-12-05T19:15:57Z"
 }
