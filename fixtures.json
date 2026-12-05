@@ -29,7 +29,36 @@
     }
    ],
    "commentator": "حفيظ دراجي",
-   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "7",
+   "gid": 4741968,
+   "live": {
+    "status": "live",
+    "statusText": "الشوط الأول",
+    "minute": "18'",
+    "score": {
+     "تشيلسي": 1,
+     "ليفربول": 0
+    },
+    "events": [
+     {
+      "minute": "13'",
+      "min": 13.0,
+      "type": "yellow",
+      "team": "ليفربول",
+      "player": "رونالد  أراوخو",
+      "detail": null
+     },
+     {
+      "minute": "17'",
+      "min": 17.0,
+      "type": "goal",
+      "team": "تشيلسي",
+      "player": "مويسيس كايسيدو",
+      "detail": "1-0 · هدف ميداني · صناعة بيدرو نيتو"
+     }
+    ]
+   }
   },
   "11|راسينج سانتاندير|ديبورتيفو لاكورونيا": {
    "src": "official",
@@ -44,7 +73,19 @@
     }
    ],
    "commentator": "محمد السعدي",
-   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "11",
+   "gid": 4750765,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "راسينج سانتاندير": -1,
+     "ديبورتيفو لاكورونيا": -1
+    },
+    "events": []
+   }
   },
   "7|مانشستر يونايتد|كوفنتري سيتي": {
    "src": "official",
@@ -66,7 +107,19 @@
     }
    ],
    "commentator": "علي سعيد الكعبي",
-   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "7",
+   "gid": 4741965,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "مانشستر يونايتد": -1,
+     "كوفنتري سيتي": -1
+    },
+    "events": []
+   }
   },
   "7|ليدز يونايتد|إبسويتش تاون": {
    "src": "official",
@@ -81,7 +134,19 @@
     }
    ],
    "commentator": "محمد بركات",
-   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "7",
+   "gid": 4741966,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "ليدز يونايتد": -1,
+     "إبسويتش تاون": -1
+    },
+    "events": []
+   }
   },
   "7|أستون فيلا|كريستال بالاس": {
    "src": "official",
@@ -96,7 +161,19 @@
     }
    ],
    "commentator": "منتصر الأزهري",
-   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "7",
+   "gid": 4741970,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "أستون فيلا": -1,
+     "كريستال بالاس": -1
+    },
+    "events": []
+   }
   },
   "7|بورنموث|هال سيتي": {
    "src": "official",
@@ -111,7 +188,19 @@
     }
    ],
    "commentator": "محمد نضال",
-   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "7",
+   "gid": 4741971,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "بورنموث": -1,
+     "هال سيتي": -1
+    },
+    "events": []
+   }
   },
   "11|رايو فاييكانو|ليفانتي": {
    "src": "official",
@@ -126,7 +215,19 @@
     }
    ],
    "commentator": "بكر علوان",
-   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "11",
+   "gid": 4750764,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "رايو فاييكانو": -1,
+     "ليفانتي": -1
+    },
+    "events": []
+   }
   },
   "78|باشاك شهير|فنربخشة": {
    "src": "official",
@@ -141,7 +242,19 @@
     }
    ],
    "commentator": null,
-   "commentator_src": null
+   "commentator_src": null,
+   "comp": "78",
+   "gid": 4763728,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "باشاك شهير": -1,
+     "فنربخشة": -1
+    },
+    "events": []
+   }
   },
   "35|ليل|أوكسير": {
    "src": "official",
@@ -156,7 +269,19 @@
     }
    ],
    "commentator": "عبدالله الغامدي",
-   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "35",
+   "gid": 4735189,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "ليل": -1,
+     "أوكسير": -1
+    },
+    "events": []
+   }
   },
   "7|نوتنجهام فورست|برايتون": {
    "src": "official",
@@ -178,7 +303,19 @@
     }
    ],
    "commentator": "عامر الخوذيري",
-   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "7",
+   "gid": 4741963,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "نوتنجهام فورست": -1,
+     "برايتون": -1
+    },
+    "events": []
+   }
   },
   "11|فياريال|ريال سوسيداد": {
    "src": "official",
@@ -193,7 +330,19 @@
     }
    ],
    "commentator": "حسن العيدروس",
-   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "11",
+   "gid": 4750762,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "فياريال": -1,
+     "ريال سوسيداد": -1
+    },
+    "events": []
+   }
   },
   "35|ستراسبورج|لوريان": {
    "src": "official",
@@ -208,7 +357,19 @@
     }
    ],
    "commentator": "جواد بدة",
-   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "35",
+   "gid": 4735184,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "ستراسبورج": -1,
+     "لوريان": -1
+    },
+    "events": []
+   }
   },
   "35|باريس أف.سي.|لومان": {
    "src": "official",
@@ -223,7 +384,19 @@
     }
    ],
    "commentator": "أحمد عبده",
-   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "35",
+   "gid": 4735186,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "باريس أف.سي.": -1,
+     "لومان": -1
+    },
+    "events": []
+   }
   },
   "35|موناكو|أنجيه": {
    "src": "official",
@@ -238,7 +411,19 @@
     }
    ],
    "commentator": "محمد المبروكي",
-   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "35",
+   "gid": 4735187,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "موناكو": -1,
+     "أنجيه": -1
+    },
+    "events": []
+   }
   },
   "35|لانس|لو آفر": {
    "src": "official",
@@ -253,7 +438,19 @@
     }
    ],
    "commentator": "أحمد سوكو",
-   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "35",
+   "gid": 4735190,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "لانس": -1,
+     "لو آفر": -1
+    },
+    "events": []
+   }
   },
   "7|برينتفورد|مانشستر سيتي": {
    "src": "official",
@@ -275,7 +472,19 @@
     }
    ],
    "commentator": "خليل البلوشي",
-   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "7",
+   "gid": 4741969,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "برينتفورد": -1,
+     "مانشستر سيتي": -1
+    },
+    "events": []
+   }
   },
   "11|برشلونة|سيلتا فيجو": {
    "src": "official",
@@ -297,7 +506,19 @@
     }
    ],
    "commentator": "أحمد البلوشي",
-   "commentator_src": "kooora.com — جدول مباريات اليوم 5/12/2026"
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "11",
+   "gid": 4750768,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "برشلونة": -1,
+     "سيلتا فيجو": -1
+    },
+    "events": []
+   }
   }
  }
 }
