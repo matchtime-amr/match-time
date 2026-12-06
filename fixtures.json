@@ -26,7 +26,7 @@
    "live": {
     "status": "live",
     "statusText": "الشوط الثاني",
-    "minute": "53'",
+    "minute": "61'",
     "score": {
      "أوساسونا": 2,
      "إلتشي": 0
@@ -71,6 +71,22 @@
       "team": "أوساسونا",
       "player": "انتي بوديمير",
       "detail": "2-0 · ركلة جزاء"
+     },
+     {
+      "minute": "59'",
+      "min": 59.0,
+      "type": "other",
+      "team": "إلتشي",
+      "player": "جرادي ديانغانا",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "59'",
+      "min": 59.0,
+      "type": "other",
+      "team": "إلتشي",
+      "player": "ثوماس ليمار",
+      "detail": "Substitution"
      }
     ]
    }
@@ -93,16 +109,16 @@
    "home": "بشكتاش",
    "away": "سامسون سبور",
    "score_home": 1,
-   "score_away": 0,
+   "score_away": 1,
    "status": "live",
    "gid": 4764333,
    "live": {
     "status": "live",
     "statusText": "الشوط الثاني",
-    "minute": "52'",
+    "minute": "59'",
     "score": {
      "بشكتاش": 1,
-     "سامسون سبور": 0
+     "سامسون سبور": 1
     },
     "events": [
      {
@@ -184,6 +200,14 @@
       "team": "بشكتاش",
       "player": "لياندرو تروسارد",
       "detail": "Woodwork"
+     },
+     {
+      "minute": "53'",
+      "min": 53.0,
+      "type": "goal",
+      "team": "سامسون سبور",
+      "player": "محمد بايو",
+      "detail": "2-1 · هدف ميداني · صناعة تانغوي كوليبالي"
      }
     ]
    }
@@ -219,7 +243,7 @@
    "live": {
     "status": "live",
     "statusText": "الشوط الأول",
-    "minute": "11'",
+    "minute": "19'",
     "score": {
      "نيوكاسل يونايتد": 0,
      "سندرلاند": 0
@@ -251,7 +275,7 @@
    "live": {
     "status": "live",
     "statusText": "الشوط الأول",
-    "minute": "10'",
+    "minute": "18'",
     "score": {
      "إيفرتون": 0,
      "فولهام": 0
@@ -264,6 +288,14 @@
       "team": "فولهام",
       "player": "كالفين باسي",
       "detail": null
+     },
+     {
+      "minute": "14'",
+      "min": 14.0,
+      "type": "other",
+      "team": "فولهام",
+      "player": "كيفين",
+      "detail": "Substitution"
      }
     ]
    }
@@ -573,7 +605,7 @@
       "min": 46.0,
       "type": "other",
       "team": "تورينو",
-      "player": "أرديان إسمايلي",
+      "player": "رفيق بلغالي",
       "detail": "Substitution"
      },
      {
@@ -581,7 +613,7 @@
       "min": 46.0,
       "type": "other",
       "team": "تورينو",
-      "player": "رفيق بلغالي",
+      "player": "أرديان إسمايلي",
       "detail": "Substitution"
      },
      {
@@ -601,7 +633,7 @@
       "detail": "2-1 · هدف ميداني · صناعة حامد تروري"
      },
      {
-      "minute": "66'",
+      "minute": "65'",
       "min": 66.0,
       "type": "other",
       "team": "تورينو",
@@ -699,12 +731,21 @@
    "live": {
     "status": "live",
     "statusText": "الشوط الأول",
-    "minute": "9'",
+    "minute": "17'",
     "score": {
      "لاتسيو": 0,
      "أتالانتا": 0
     },
-    "events": []
+    "events": [
+     {
+      "minute": "15'",
+      "min": 15.0,
+      "type": "yellow",
+      "team": "أتالانتا",
+      "player": "فرانك كيسي",
+      "detail": null
+     }
+    ]
    }
   },
   "17|يوفنتوس|أودينيزي": {
@@ -795,7 +836,7 @@
    "live": {
     "status": "live",
     "statusText": "الشوط الأول",
-    "minute": "11'",
+    "minute": "19'",
     "score": {
      "تروا": 0,
      "أولمبيك ليون": 0
@@ -804,5 +845,5 @@
    }
   }
  },
- "updated": "2026-12-06T14:10:28Z"
+ "updated": "2026-12-06T14:18:13Z"
 }
