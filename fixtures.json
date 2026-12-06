@@ -1,0 +1,808 @@
+{
+ "generated": "2026-12-06T13:19:10.284Z",
+ "day": "2026-12-06",
+ "fixtures": {
+  "11|أوساسونا|إلتشي": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 4",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11054 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 11390 رأسي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": "محمد نضال",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "11",
+   "home": "أوساسونا",
+   "away": "إلتشي",
+   "score_home": 2,
+   "score_away": 0,
+   "status": "live",
+   "gid": 4750766,
+   "live": {
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": "53'",
+    "score": {
+     "أوساسونا": 2,
+     "إلتشي": 0
+    },
+    "events": [
+     {
+      "minute": "3'",
+      "min": 3.0,
+      "type": "goal",
+      "team": "أوساسونا",
+      "player": "إيمار أوروز",
+      "detail": "1-0 · هدف ميداني · صناعة راؤول مورو"
+     },
+     {
+      "minute": "20'",
+      "min": 20.0,
+      "type": "yellow",
+      "team": "إلتشي",
+      "player": "خافي موريلو",
+      "detail": null
+     },
+     {
+      "minute": "33'",
+      "min": 33.0,
+      "type": "yellow",
+      "team": "أوساسونا",
+      "player": "لوكاس تورو",
+      "detail": null
+     },
+     {
+      "minute": "45+1'",
+      "min": 46.0,
+      "type": "other",
+      "team": "أوساسونا",
+      "player": "إيكير مونوز",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "50'",
+      "min": 50.0,
+      "type": "goal",
+      "team": "أوساسونا",
+      "player": "انتي بوديمير",
+      "detail": "2-0 · ركلة جزاء"
+     }
+    ]
+   }
+  },
+  "78|بشكتاش|سامسون سبور": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 6",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11054 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 11390 رأسي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": null,
+   "commentator_src": null,
+   "comp": "78",
+   "home": "بشكتاش",
+   "away": "سامسون سبور",
+   "score_home": 1,
+   "score_away": 0,
+   "status": "live",
+   "gid": 4764333,
+   "live": {
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": "52'",
+    "score": {
+     "بشكتاش": 1,
+     "سامسون سبور": 0
+    },
+    "events": [
+     {
+      "minute": "19'",
+      "min": 19.0,
+      "type": "goal",
+      "team": "بشكتاش",
+      "player": "دوشان فلاهوفيتش",
+      "detail": "1-0 · هدف ميداني · صناعة لياندرو تروسارد"
+     },
+     {
+      "minute": "20'",
+      "min": 20.0,
+      "type": "yellow",
+      "team": "سامسون سبور",
+      "player": "نيناد بيليتشا",
+      "detail": null
+     },
+     {
+      "minute": "36'",
+      "min": 36.0,
+      "type": "other",
+      "team": "بشكتاش",
+      "player": "دوشان فلاهوفيتش",
+      "detail": "Woodwork"
+     },
+     {
+      "minute": "38'",
+      "min": 38.0,
+      "type": "goal",
+      "team": "بشكتاش",
+      "player": "كاسوم واتارا",
+      "detail": "2-0 · Var"
+     },
+     {
+      "minute": "45'",
+      "min": 45.0,
+      "type": "red",
+      "team": "سامسون سبور",
+      "player": "جو مينديز",
+      "detail": null
+     },
+     {
+      "minute": "45'",
+      "min": 45.0,
+      "type": "yellow",
+      "team": "سامسون سبور",
+      "player": "أنتو سيكونغو",
+      "detail": null
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "بشكتاش",
+      "player": "أوه هيون جيو",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "سامسون سبور",
+      "player": "مصطفى تان",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "سامسون سبور",
+      "player": "أوسكار أولينشليغر",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "49'",
+      "min": 49.0,
+      "type": "other",
+      "team": "بشكتاش",
+      "player": "لياندرو تروسارد",
+      "detail": "Woodwork"
+     }
+    ]
+   }
+  },
+  "7|نيوكاسل يونايتد|سندرلاند": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11013 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    },
+    {
+     "n": "beIN SPORTS EN 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "سهيل سات 26 شرق · 10850 رأسي · 27500 · 2/3",
+     "unv": true
+    }
+   ],
+   "commentator": "عامر الخوذيري",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "7",
+   "home": "نيوكاسل يونايتد",
+   "away": "سندرلاند",
+   "score_home": 0,
+   "score_away": 0,
+   "status": "live",
+   "gid": 4741964,
+   "live": {
+    "status": "live",
+    "statusText": "الشوط الأول",
+    "minute": "11'",
+    "score": {
+     "نيوكاسل يونايتد": 0,
+     "سندرلاند": 0
+    },
+    "events": []
+   }
+  },
+  "7|إيفرتون|فولهام": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 5",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 12245 رأسي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": "محمد السعدي",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "7",
+   "home": "إيفرتون",
+   "away": "فولهام",
+   "score_home": 0,
+   "score_away": 0,
+   "status": "live",
+   "gid": 4741967,
+   "live": {
+    "status": "live",
+    "statusText": "الشوط الأول",
+    "minute": "10'",
+    "score": {
+     "إيفرتون": 0,
+     "فولهام": 0
+    },
+    "events": [
+     {
+      "minute": "10'",
+      "min": 10.0,
+      "type": "yellow",
+      "team": "فولهام",
+      "player": "كالفين باسي",
+      "detail": null
+     }
+    ]
+   }
+  },
+  "11|أتلتيك بلباو|ريال مدريد": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 3",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11013 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": "حفيظ دراجي",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "11",
+   "home": "أتلتيك بلباو",
+   "away": "ريال مدريد",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4750770,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "أتلتيك بلباو": -1,
+     "ريال مدريد": -1
+    },
+    "events": []
+   }
+  },
+  "78|طرابزون سبور|كورام بيليديسبور": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 6",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11054 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 11390 رأسي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": null,
+   "commentator_src": null,
+   "comp": "78",
+   "home": "طرابزون سبور",
+   "away": "كورام بيليديسبور",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4763731,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "طرابزون سبور": -1,
+     "كورام بيليديسبور": -1
+    },
+    "events": []
+   }
+  },
+  "35|ستاد رين|بريست": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 5",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 12245 رأسي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": "محمد نضال",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "35",
+   "home": "ستاد رين",
+   "away": "بريست",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4735185,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "ستاد رين": -1,
+     "بريست": -1
+    },
+    "events": []
+   }
+  },
+  "7|توتنهام هوتسبر|أرسنال": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN 4K",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 12604 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 11310 أفقي · 27500 · 2/3",
+     "unv": true
+    },
+    {
+     "n": "beIN SPORTS 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11013 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    },
+    {
+     "n": "beIN SPORTS EN 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "سهيل سات 26 شرق · 10850 رأسي · 27500 · 2/3",
+     "unv": true
+    }
+   ],
+   "commentator": "حسن العيدروس",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "7",
+   "home": "توتنهام هوتسبر",
+   "away": "أرسنال",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4741962,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "توتنهام هوتسبر": -1,
+     "أرسنال": -1
+    },
+    "events": []
+   }
+  },
+  "11|خيتافي|فالنسيا": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 4",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11054 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 11390 رأسي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": "محمد المبروكي",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "11",
+   "home": "خيتافي",
+   "away": "فالنسيا",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4750767,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "خيتافي": -1,
+     "فالنسيا": -1
+    },
+    "events": []
+   }
+  },
+  "35|أولمبيك مارسيليا|نيس": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS FR 2",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "سهيل سات 26 شرق · 10850 رأسي · 27500 · 2/3",
+     "unv": true
+    }
+   ],
+   "commentator": "نوفل باشي",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "35",
+   "home": "أولمبيك مارسيليا",
+   "away": "نيس",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4735188,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "أولمبيك مارسيليا": -1,
+     "نيس": -1
+    },
+    "events": []
+   }
+  },
+  "11|أتلتيكو مدريد|ريال بيتيس": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11013 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": "أحمد البلوشي",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "11",
+   "home": "أتلتيكو مدريد",
+   "away": "ريال بيتيس",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4750769,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "أتلتيكو مدريد": -1,
+     "ريال بيتيس": -1
+    },
+    "events": []
+   }
+  },
+  "17|جنوى|تورينو": {
+   "src": "kooora",
+   "from": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "chs": [
+    {
+     "n": "stc tv",
+     "enc": null,
+     "lbl": null,
+     "sat": null,
+     "unv": false
+    }
+   ],
+   "commentator": "فيصل الهندي",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "17",
+   "home": "جنوى",
+   "away": "تورينو",
+   "score_home": 2,
+   "score_away": 2,
+   "status": "finished",
+   "gid": 4732607,
+   "live": {
+    "status": "finished",
+    "statusText": "انتهت",
+    "minute": null,
+    "score": {
+     "جنوى": 2,
+     "تورينو": 2
+    },
+    "events": [
+     {
+      "minute": "13'",
+      "min": 13.0,
+      "type": "goal",
+      "team": "تورينو",
+      "player": "تشيزاري كاسادي",
+      "detail": "0-1 · هدف ميداني · صناعة بيترو كوموزو"
+     },
+     {
+      "minute": "18'",
+      "min": 18.0,
+      "type": "yellow",
+      "team": "تورينو",
+      "player": "رولاندو ماندراجورا",
+      "detail": null
+     },
+     {
+      "minute": "34'",
+      "min": 34.0,
+      "type": "yellow",
+      "team": "تورينو",
+      "player": "جفيداس جينيتيس",
+      "detail": null
+     },
+     {
+      "minute": "35'",
+      "min": 35.0,
+      "type": "goal",
+      "team": "جنوى",
+      "player": "حامد تروري",
+      "detail": "1-1 · هدف ميداني"
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "تورينو",
+      "player": "أرديان إسمايلي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "تورينو",
+      "player": "رفيق بلغالي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "57'",
+      "min": 57.0,
+      "type": "other",
+      "team": "جنوى",
+      "player": "جون فاسكيز",
+      "detail": "Woodwork"
+     },
+     {
+      "minute": "61'",
+      "min": 61.0,
+      "type": "goal",
+      "team": "جنوى",
+      "player": "جونيور ميسياس",
+      "detail": "2-1 · هدف ميداني · صناعة حامد تروري"
+     },
+     {
+      "minute": "66'",
+      "min": 66.0,
+      "type": "other",
+      "team": "تورينو",
+      "player": "دوفان زاباتا\t",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "66'",
+      "min": 66.0,
+      "type": "other",
+      "team": "تورينو",
+      "player": "غايتانو أوريستانيو",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "68'",
+      "min": 68.0,
+      "type": "yellow",
+      "team": "تورينو",
+      "player": "غايتانو أوريستانيو",
+      "detail": null
+     },
+     {
+      "minute": "72'",
+      "min": 72.0,
+      "type": "other",
+      "team": "جنوى",
+      "player": "سامويل ويافي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "75'",
+      "min": 75.0,
+      "type": "other",
+      "team": "جنوى",
+      "player": "فيتينيا",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "77'",
+      "min": 77.0,
+      "type": "other",
+      "team": "تورينو",
+      "player": "بيترو بيلجري",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "85'",
+      "min": 85.0,
+      "type": "other",
+      "team": "جنوى",
+      "player": "لورينزو فينتورينو",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "89'",
+      "min": 89.0,
+      "type": "goal",
+      "team": "تورينو",
+      "player": "بيترو بيلجري",
+      "detail": "2-2 · هدف ميداني"
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "yellow",
+      "team": "جنوى",
+      "player": "لورينزو فينتورينو",
+      "detail": null
+     }
+    ]
+   }
+  },
+  "17|لاتسيو|أتالانتا": {
+   "src": "kooora",
+   "from": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "chs": [
+    {
+     "n": "stc tv",
+     "enc": null,
+     "lbl": null,
+     "sat": null,
+     "unv": false
+    }
+   ],
+   "commentator": "عامر عبدالله",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "17",
+   "home": "لاتسيو",
+   "away": "أتالانتا",
+   "score_home": 0,
+   "score_away": 0,
+   "status": "live",
+   "gid": 4732605,
+   "live": {
+    "status": "live",
+    "statusText": "الشوط الأول",
+    "minute": "9'",
+    "score": {
+     "لاتسيو": 0,
+     "أتالانتا": 0
+    },
+    "events": []
+   }
+  },
+  "17|يوفنتوس|أودينيزي": {
+   "src": "kooora",
+   "from": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "chs": [
+    {
+     "n": "stc tv",
+     "enc": null,
+     "lbl": null,
+     "sat": null,
+     "unv": false
+    }
+   ],
+   "commentator": "عبدالله السعدي",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "17",
+   "home": "يوفنتوس",
+   "away": "أودينيزي",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4732606,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "يوفنتوس": -1,
+     "أودينيزي": -1
+    },
+    "events": []
+   }
+  },
+  "17|ميلان|بارما": {
+   "src": "kooora",
+   "from": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "chs": [
+    {
+     "n": "stc tv",
+     "enc": null,
+     "lbl": null,
+     "sat": null,
+     "unv": false
+    }
+   ],
+   "commentator": "فارس عوض",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "17",
+   "home": "ميلان",
+   "away": "بارما",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4732603,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "ميلان": -1,
+     "بارما": -1
+    },
+    "events": []
+   }
+  },
+  "35|تروا|أولمبيك ليون": {
+   "src": "kooora",
+   "from": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "chs": [
+    {
+     "n": "beIN Xtra 1",
+     "enc": null,
+     "lbl": null,
+     "sat": null,
+     "unv": false
+    }
+   ],
+   "commentator": "جواد بدة",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "35",
+   "home": "تروا",
+   "away": "أولمبيك ليون",
+   "score_home": 0,
+   "score_away": 0,
+   "status": "live",
+   "gid": 4735182,
+   "live": {
+    "status": "live",
+    "statusText": "الشوط الأول",
+    "minute": "11'",
+    "score": {
+     "تروا": 0,
+     "أولمبيك ليون": 0
+    },
+    "events": []
+   }
+  }
+ },
+ "updated": "2026-12-06T14:10:28Z"
+}
