@@ -1,0 +1,380 @@
+{
+ "generated": "2026-12-06T04:15:26.587Z",
+ "day": "2026-12-06",
+ "fixtures": {
+  "11|أوساسونا|إلتشي": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 4",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11054 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 11390 رأسي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": "محمد نضال",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "11",
+   "home": "أوساسونا",
+   "away": "إلتشي",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4750766,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "أوساسونا": -1,
+     "إلتشي": -1
+    },
+    "events": []
+   }
+  },
+  "78|بشكتاش|سامسون سبور": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 6",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11054 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 11390 رأسي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": null,
+   "commentator_src": null,
+   "comp": "78",
+   "home": "بشكتاش",
+   "away": "سامسون سبور",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4764333,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "بشكتاش": -1,
+     "سامسون سبور": -1
+    },
+    "events": []
+   }
+  },
+  "7|نيوكاسل يونايتد|سندرلاند": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11013 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    },
+    {
+     "n": "beIN SPORTS EN 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "سهيل سات 26 شرق · 10850 رأسي · 27500 · 2/3",
+     "unv": true
+    }
+   ],
+   "commentator": "عامر الخوذيري",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "7",
+   "home": "نيوكاسل يونايتد",
+   "away": "سندرلاند",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4741964,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "نيوكاسل يونايتد": -1,
+     "سندرلاند": -1
+    },
+    "events": []
+   }
+  },
+  "7|إيفرتون|فولهام": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 5",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 12245 رأسي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": "محمد السعدي",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "7",
+   "home": "إيفرتون",
+   "away": "فولهام",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4741967,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "إيفرتون": -1,
+     "فولهام": -1
+    },
+    "events": []
+   }
+  },
+  "11|أتلتيك بلباو|ريال مدريد": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 3",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11013 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": "حفيظ دراجي",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "11",
+   "home": "أتلتيك بلباو",
+   "away": "ريال مدريد",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4750770,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "أتلتيك بلباو": -1,
+     "ريال مدريد": -1
+    },
+    "events": []
+   }
+  },
+  "78|طرابزون سبور|كورام بيليديسبور": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 6",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11054 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 11390 رأسي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": null,
+   "commentator_src": null,
+   "comp": "78",
+   "home": "طرابزون سبور",
+   "away": "كورام بيليديسبور",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4763731,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "طرابزون سبور": -1,
+     "كورام بيليديسبور": -1
+    },
+    "events": []
+   }
+  },
+  "35|ستاد رين|بريست": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 5",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 12245 رأسي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": "محمد نضال",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "35",
+   "home": "ستاد رين",
+   "away": "بريست",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4735185,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "ستاد رين": -1,
+     "بريست": -1
+    },
+    "events": []
+   }
+  },
+  "7|توتنهام هوتسبر|أرسنال": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN 4K",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 12604 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 11310 أفقي · 27500 · 2/3",
+     "unv": true
+    },
+    {
+     "n": "beIN SPORTS 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11013 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    },
+    {
+     "n": "beIN SPORTS EN 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "سهيل سات 26 شرق · 10850 رأسي · 27500 · 2/3",
+     "unv": true
+    }
+   ],
+   "commentator": "حسن العيدروس",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "7",
+   "home": "توتنهام هوتسبر",
+   "away": "أرسنال",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4741962,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "توتنهام هوتسبر": -1,
+     "أرسنال": -1
+    },
+    "events": []
+   }
+  },
+  "11|خيتافي|فالنسيا": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 4",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11054 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 11390 رأسي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": "محمد المبروكي",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "11",
+   "home": "خيتافي",
+   "away": "فالنسيا",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4750767,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "خيتافي": -1,
+     "فالنسيا": -1
+    },
+    "events": []
+   }
+  },
+  "35|أولمبيك مارسيليا|نيس": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS FR 2",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "سهيل سات 26 شرق · 10850 رأسي · 27500 · 2/3",
+     "unv": true
+    }
+   ],
+   "commentator": "نوفل باشي",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "35",
+   "home": "أولمبيك مارسيليا",
+   "away": "نيس",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4735188,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "أولمبيك مارسيليا": -1,
+     "نيس": -1
+    },
+    "events": []
+   }
+  },
+  "11|أتلتيكو مدريد|ريال بيتيس": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11013 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "commentator": "أحمد البلوشي",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "11",
+   "home": "أتلتيكو مدريد",
+   "away": "ريال بيتيس",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4750769,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "أتلتيكو مدريد": -1,
+     "ريال بيتيس": -1
+    },
+    "events": []
+   }
+  }
+ },
+ "updated": "2026-12-06T04:15:30Z"
+}
