@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:15:26.587Z",
+ "generated": "2026-12-06T04:38:01.242Z",
  "day": "2026-12-06",
  "fixtures": {
   "11|أوساسونا|إلتشي": {
@@ -374,7 +374,167 @@
     },
     "events": []
    }
+  },
+  "17|جنوى|تورينو": {
+   "src": "kooora",
+   "from": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "chs": [
+    {
+     "n": "stc tv",
+     "enc": null,
+     "lbl": null,
+     "sat": null,
+     "unv": false
+    }
+   ],
+   "commentator": "فيصل الهندي",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "17",
+   "home": "جنوى",
+   "away": "تورينو",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4732607,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "جنوى": -1,
+     "تورينو": -1
+    },
+    "events": []
+   }
+  },
+  "17|لاتسيو|أتالانتا": {
+   "src": "kooora",
+   "from": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "chs": [
+    {
+     "n": "stc tv",
+     "enc": null,
+     "lbl": null,
+     "sat": null,
+     "unv": false
+    }
+   ],
+   "commentator": "عامر عبدالله",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "17",
+   "home": "لاتسيو",
+   "away": "أتالانتا",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4732605,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "لاتسيو": -1,
+     "أتالانتا": -1
+    },
+    "events": []
+   }
+  },
+  "17|يوفنتوس|أودينيزي": {
+   "src": "kooora",
+   "from": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "chs": [
+    {
+     "n": "stc tv",
+     "enc": null,
+     "lbl": null,
+     "sat": null,
+     "unv": false
+    }
+   ],
+   "commentator": "عبدالله السعدي",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "17",
+   "home": "يوفنتوس",
+   "away": "أودينيزي",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4732606,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "يوفنتوس": -1,
+     "أودينيزي": -1
+    },
+    "events": []
+   }
+  },
+  "17|ميلان|بارما": {
+   "src": "kooora",
+   "from": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "chs": [
+    {
+     "n": "stc tv",
+     "enc": null,
+     "lbl": null,
+     "sat": null,
+     "unv": false
+    }
+   ],
+   "commentator": "فارس عوض",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "17",
+   "home": "ميلان",
+   "away": "بارما",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4732603,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "ميلان": -1,
+     "بارما": -1
+    },
+    "events": []
+   }
+  },
+  "35|تروا|أولمبيك ليون": {
+   "src": "kooora",
+   "from": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "chs": [
+    {
+     "n": "beIN Xtra 1",
+     "enc": null,
+     "lbl": null,
+     "sat": null,
+     "unv": false
+    }
+   ],
+   "commentator": "جواد بدة",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "35",
+   "home": "تروا",
+   "away": "أولمبيك ليون",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4735182,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "تروا": -1,
+     "أولمبيك ليون": -1
+    },
+    "events": []
+   }
   }
  },
- "updated": "2026-12-06T04:15:30Z"
+ "updated": "2026-12-06T04:38:03Z"
 }
