@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T13:19:10.284Z",
+ "generated": "2026-12-06T14:19:33Z",
  "day": "2026-12-06",
  "fixtures": {
   "11|أوساسونا|إلتشي": {
@@ -26,7 +26,7 @@
    "live": {
     "status": "live",
     "statusText": "الشوط الثاني",
-    "minute": "61'",
+    "minute": "62'",
     "score": {
      "أوساسونا": 2,
      "إلتشي": 0
@@ -115,7 +115,7 @@
    "live": {
     "status": "live",
     "statusText": "الشوط الثاني",
-    "minute": "59'",
+    "minute": "61'",
     "score": {
      "بشكتاش": 1,
      "سامسون سبور": 1
@@ -243,7 +243,7 @@
    "live": {
     "status": "live",
     "statusText": "الشوط الأول",
-    "minute": "19'",
+    "minute": "20'",
     "score": {
      "نيوكاسل يونايتد": 0,
      "سندرلاند": 0
@@ -268,16 +268,16 @@
    "comp": "7",
    "home": "إيفرتون",
    "away": "فولهام",
-   "score_home": 0,
+   "score_home": 1,
    "score_away": 0,
    "status": "live",
    "gid": 4741967,
    "live": {
     "status": "live",
     "statusText": "الشوط الأول",
-    "minute": "18'",
+    "minute": "19'",
     "score": {
-     "إيفرتون": 0,
+     "إيفرتون": 1,
      "فولهام": 0
     },
     "events": [
@@ -731,7 +731,7 @@
    "live": {
     "status": "live",
     "statusText": "الشوط الأول",
-    "minute": "17'",
+    "minute": "18'",
     "score": {
      "لاتسيو": 0,
      "أتالانتا": 0
@@ -836,7 +836,7 @@
    "live": {
     "status": "live",
     "statusText": "الشوط الأول",
-    "minute": "19'",
+    "minute": "20'",
     "score": {
      "تروا": 0,
      "أولمبيك ليون": 0
@@ -845,5 +845,5 @@
    }
   }
  },
- "updated": "2026-12-06T14:18:13Z"
+ "updated": "2026-12-06T14:19:30Z"
 }
