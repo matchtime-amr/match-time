@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T13:13:02Z",
+ "generated": "2026-12-07T16:16:45Z",
  "day": "2026-12-07",
  "fixtures": {
   "11|إشبيلية|مالقا": {
@@ -51,19 +51,132 @@
    "comp": "649",
    "home": "أبها",
    "away": "الخلود",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 1,
+   "score_away": 1,
+   "status": "finished",
    "gid": 4881765,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
+    "status": "finished",
+    "statusText": "انتهت",
     "minute": null,
     "score": {
-     "أبها": -1,
-     "الخلود": -1
+     "أبها": 1,
+     "الخلود": 1
     },
-    "events": []
+    "events": [
+     {
+      "minute": "38'",
+      "min": 38.0,
+      "type": "yellow",
+      "team": "أبها",
+      "player": "جورج نكودو",
+      "detail": null
+     },
+     {
+      "minute": "55'",
+      "min": 55.0,
+      "type": "other",
+      "team": "أبها",
+      "player": "ميشي باتشواي",
+      "detail": "Woodwork"
+     },
+     {
+      "minute": "66'",
+      "min": 66.0,
+      "type": "other",
+      "team": "الخلود",
+      "player": "أنطوان إيسومبا",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "68'",
+      "min": 68.0,
+      "type": "other",
+      "team": "أبها",
+      "player": "عبدالكريم دارسي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "70'",
+      "min": 70.0,
+      "type": "goal",
+      "team": "أبها",
+      "player": "ميشي باتشواي",
+      "detail": "1-0 · هدف ميداني · صناعة لورينتز روزييه"
+     },
+     {
+      "minute": "77'",
+      "min": 77.0,
+      "type": "other",
+      "team": "الخلود",
+      "player": "عبدالرحمن الدوسري",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "80'",
+      "min": 80.0,
+      "type": "other",
+      "team": "أبها",
+      "player": "فراس الغامدي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "80'",
+      "min": 80.0,
+      "type": "other",
+      "team": "أبها",
+      "player": "عمار اليهيبي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "81'",
+      "min": 81.0,
+      "type": "yellow",
+      "team": "الخلود",
+      "player": "كوبا دا كوستا",
+      "detail": null
+     },
+     {
+      "minute": "82'",
+      "min": 82.0,
+      "type": "yellow",
+      "team": "أبها",
+      "player": "ماتيو بوريل",
+      "detail": null
+     },
+     {
+      "minute": "85'",
+      "min": 85.0,
+      "type": "yellow",
+      "team": "الخلود",
+      "player": "جون باكلي",
+      "detail": null
+     },
+     {
+      "minute": "87'",
+      "min": 87.0,
+      "type": "goal",
+      "team": "الخلود",
+      "player": "جوليان دومينغيز",
+      "detail": "1-1 · هدف ميداني"
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "other",
+      "team": "أبها",
+      "player": "كشيم القحطاني",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "yellow",
+      "team": "أبها",
+      "player": "دونوفان ليون",
+      "detail": null
+     }
+    ]
    }
   },
   "17|فينيزيا|ساسولو": {
@@ -131,5 +244,5 @@
    }
   }
  },
- "updated": "2026-12-07T13:12:22Z"
+ "updated": "2026-12-07T16:15:04Z"
 }
