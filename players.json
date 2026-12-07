@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T13:13:02Z",
+ "generated": "2026-12-07T19:12:55Z",
  "players": {
   "62": {
    "n": "Luka Modrić",
@@ -2339,6 +2339,13 @@
    "src": "en.wikipedia.org/wiki/Saud_Abdulhamid",
    "at": "2026-12-05"
   },
+  "62537": {
+   "n": "Joaquín Muñoz",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-07"
+  },
   "64005": {
    "n": "Elia Caprile",
    "bd": "2001-08-25",
@@ -2885,6 +2892,13 @@
    "src": "en.wikipedia.org/wiki/Daniel_Maldini",
    "at": "2026-12-07"
   },
+  "72299": {
+   "n": "Marco Brescianini",
+   "bd": "2000-01-20",
+   "team": "إيطاليا",
+   "src": "en.wikipedia.org/wiki/Marco_Brescianini",
+   "at": "2026-12-07"
+  },
   "72322": {
    "n": "Keane Lewis-Potter",
    "bd": "2001-02-22",
@@ -3178,6 +3192,13 @@
    "team": "أوكرانيا",
    "src": "en.wikipedia.org/wiki/Yehor_Yarmolyuk",
    "at": "2026-12-05"
+  },
+  "78369": {
+   "n": "Giorgi Kochorashvili",
+   "bd": "1999-06-29",
+   "team": "جورجيا",
+   "src": "en.wikipedia.org/wiki/Giorgi_Kochorashvili",
+   "at": "2026-12-07"
   },
   "78408": {
    "n": "Sebastian Nanasi",
@@ -4509,6 +4530,13 @@
    "src": "en.wikipedia.org/wiki/Javi_Guerra_(footballer%2C_born_1982)",
    "at": "2026-12-06"
   },
+  "106305": {
+   "n": "Jacopo Fazzini",
+   "bd": "2003-03-16",
+   "team": "إيطاليا",
+   "src": "en.wikipedia.org/wiki/Jacopo_Fazzini",
+   "at": "2026-12-07"
+  },
   "106382": {
    "n": "Louis Mafouta",
    "bd": "1994-07-02",
@@ -5307,6 +5335,13 @@
    "src": "en.wikipedia.org/wiki/Noah_Cadiou",
    "at": "2026-12-05"
   },
+  "138224": {
+   "n": "Kieron Bowie",
+   "bd": "2002-09-21",
+   "team": "إسكتلندا",
+   "src": "en.wikipedia.org/wiki/Kieron_Bowie",
+   "at": "2026-12-07"
+  },
   "138293": {
    "n": "Dani Requena",
    "bd": "2004-02-12",
@@ -5487,6 +5522,13 @@
    "bd": "2007-08-14",
    "team": "الأرجنتين",
    "src": "en.wikipedia.org/wiki/Franco_Mastantuono",
+   "at": "2026-12-07"
+  },
+  "146154": {
+   "n": "Izan Merino",
+   "bd": "2006-04-15",
+   "team": "إسبانيا",
+   "src": "en.wikipedia.org/wiki/Izan_Merino",
    "at": "2026-12-07"
   },
   "148013": {
@@ -5748,6 +5790,13 @@
    "src": null,
    "at": "2026-12-06"
   },
+  "178667": {
+   "n": "Christ Inao Oulaï",
+   "bd": "2006-04-06",
+   "team": "ساحل العاج",
+   "src": "en.wikipedia.org/wiki/Christ_Inao_Oula%C3%AF",
+   "at": "2026-12-07"
+  },
   "178759": {
    "n": "Diego Murillo",
    "bd": "2001-03-14",
@@ -5825,6 +5874,13 @@
    "src": "en.wikipedia.org/wiki/Coba_da_Costa",
    "at": "2026-12-07"
   },
+  "183009": {
+   "n": "Darryl Bakola",
+   "bd": "2007-11-30",
+   "team": "فرنسا",
+   "src": "en.wikipedia.org/wiki/Darryl_Bakola",
+   "at": "2026-12-07"
+  },
   "187814": {
    "n": "Mateo Borrell",
    "bd": null,
@@ -5894,6 +5950,13 @@
    "team": "السويد",
    "src": "en.wikipedia.org/wiki/Genesis_Antwi",
    "at": "2026-12-05"
+  },
+  "200449": {
+   "n": "Víctor Valdepeñas",
+   "bd": "2006-10-20",
+   "team": "إسبانيا",
+   "src": "en.wikipedia.org/wiki/V%C3%ADctor_Valdepe%C3%B1as",
+   "at": "2026-12-07"
   },
   "201651": {
    "n": "Yan Diomande",
@@ -6176,5 +6239,5 @@
    "at": "2026-12-06"
   }
  },
- "count": 882
+ "count": 891
 }
