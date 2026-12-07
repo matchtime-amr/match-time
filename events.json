@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T16:16:45Z",
+ "generated": "2026-12-07T19:12:55Z",
  "day": "2026-12-07",
  "src": "365scores.com",
  "api": {
@@ -160,16 +160,145 @@
    "comp": "17",
    "home": "فينيزيا",
    "away": "ساسولو",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 2,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": "81'",
    "score": {
-    "فينيزيا": -1,
-    "ساسولو": -1
+    "فينيزيا": 2,
+    "ساسولو": 1
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "11'",
+     "min": 11.0,
+     "type": "goal",
+     "team": "ساسولو",
+     "player": "كيرون بوي",
+     "detail": "0-1 · هدف ميداني · صناعة دومينيكو بيراردي"
+    },
+    {
+     "minute": "18'",
+     "min": 18.0,
+     "type": "red",
+     "team": "ساسولو",
+     "player": "كيرون بوي",
+     "detail": null
+    },
+    {
+     "minute": "22'",
+     "min": 22.0,
+     "type": "yellow",
+     "team": "فينيزيا",
+     "player": "سيمون سوم",
+     "detail": null
+    },
+    {
+     "minute": "45'",
+     "min": 45.0,
+     "type": "yellow",
+     "team": "فينيزيا",
+     "player": "ماتياس مورينو",
+     "detail": null
+    },
+    {
+     "minute": "45+1'",
+     "min": 46.0,
+     "type": "other",
+     "team": "فينيزيا",
+     "player": "أندريا أدورانتي",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "45+1'",
+     "min": 46.0,
+     "type": "other",
+     "team": "فينيزيا",
+     "player": "ماتيو داغاسو",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "other",
+     "team": "ساسولو",
+     "player": "إيجناس فان دير بريمبت",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "48'",
+     "min": 48.0,
+     "type": "goal",
+     "team": "فينيزيا",
+     "player": "أندريا أدورانتي",
+     "detail": "1-1 · هدف ميداني · صناعة أنطوان هينو"
+    },
+    {
+     "minute": "49'",
+     "min": 49.0,
+     "type": "yellow",
+     "team": "فينيزيا",
+     "player": "كيكي بيريز",
+     "detail": null
+    },
+    {
+     "minute": "53'",
+     "min": 53.0,
+     "type": "other",
+     "team": "فينيزيا",
+     "player": "توما بيسك",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "64'",
+     "min": 64.0,
+     "type": "yellow",
+     "team": "ساسولو",
+     "player": "أرماند لورينتي",
+     "detail": null
+    },
+    {
+     "minute": "66'",
+     "min": 66.0,
+     "type": "yellow",
+     "team": "فينيزيا",
+     "player": "جيانلوكا بوسيو",
+     "detail": null
+    },
+    {
+     "minute": "70'",
+     "min": 70.0,
+     "type": "other",
+     "team": "فينيزيا",
+     "player": "توني فيرنانديز",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "71'",
+     "min": 71.0,
+     "type": "other",
+     "team": "ساسولو",
+     "player": "إبراهيم سليمانا",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "73'",
+     "min": 73.0,
+     "type": "goal",
+     "team": "فينيزيا",
+     "player": "أندريا أدورانتي",
+     "detail": "2-1 · هدف ميداني"
+    },
+    {
+     "minute": "79'",
+     "min": 79.0,
+     "type": "yellow",
+     "team": "ساسولو",
+     "player": "دويي كاليتا كار",
+     "detail": null
+    }
+   ],
+   "as": 1,
    "start": "2026-12-07T19:30:00+02:00",
    "stats": null
   },
