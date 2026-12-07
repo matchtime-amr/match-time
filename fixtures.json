@@ -1,35 +1,35 @@
 {
- "generated": "2026-12-06T22:41:26Z",
+ "generated": "2026-12-07T04:13:46Z",
  "day": "2026-12-07",
  "fixtures": {
-  "17|فيورنتينا|كالياري": {
-   "src": "kooora",
-   "from": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+  "11|إشبيلية|مالقا": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
    "chs": [
     {
-     "n": "stc tv",
-     "enc": null,
-     "lbl": null,
-     "sat": null,
+     "n": "beIN SPORTS 4",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11054 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 11390 رأسي · 27500 · 2/3",
      "unv": false
     }
    ],
-   "commentator": "أحمد الخير",
+   "commentator": "أحمد فؤاد",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
-   "comp": "17",
-   "home": "فيورنتينا",
-   "away": "كالياري",
+   "comp": "11",
+   "home": "إشبيلية",
+   "away": "مالقا",
    "score_home": -1,
    "score_away": -1,
    "status": "upcoming",
-   "gid": 4732609,
+   "gid": 4750763,
    "live": {
     "status": "upcoming",
     "statusText": "لم تبدأ",
     "minute": null,
     "score": {
-     "فيورنتينا": -1,
-     "كالياري": -1
+     "إشبيلية": -1,
+     "مالقا": -1
     },
     "events": []
    }
@@ -66,38 +66,6 @@
     "events": []
    }
   },
-  "11|إشبيلية|مالقا": {
-   "src": "kooora",
-   "from": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
-   "chs": [
-    {
-     "n": "beIN SPORTS 4",
-     "enc": null,
-     "lbl": null,
-     "sat": null,
-     "unv": false
-    }
-   ],
-   "commentator": "أحمد فؤاد",
-   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
-   "comp": "11",
-   "home": "إشبيلية",
-   "away": "مالقا",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
-   "gid": 4750763,
-   "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
-    "score": {
-     "إشبيلية": -1,
-     "مالقا": -1
-    },
-    "events": []
-   }
-  },
   "17|فينيزيا|ساسولو": {
    "src": "kooora",
    "from": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
@@ -129,7 +97,39 @@
     },
     "events": []
    }
+  },
+  "17|فيورنتينا|كالياري": {
+   "src": "kooora",
+   "from": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "chs": [
+    {
+     "n": "stc tv",
+     "enc": null,
+     "lbl": null,
+     "sat": null,
+     "unv": false
+    }
+   ],
+   "commentator": "أحمد الخير",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "17",
+   "home": "فيورنتينا",
+   "away": "كالياري",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4732609,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "فيورنتينا": -1,
+     "كالياري": -1
+    },
+    "events": []
+   }
   }
  },
- "updated": "2026-12-06T22:41:24Z"
+ "updated": "2026-12-07T04:11:53Z"
 }
