@@ -1,17 +1,25 @@
-// Pick: verify YouTube search results against each finished match, add best official/verified video to highlights.json
+// Pick v2: verify search results against finished matches (bilingual team match, official channel, score, duration, date)
 import fs from 'fs';
 const plan = JSON.parse(fs.readFileSync('plan.json', 'utf8'));
 const results = JSON.parse(fs.readFileSync(process.argv[2] || 'results.json', 'utf8'));
 const hlFile = process.argv[3] || 'highlights.json';
 const hl = JSON.parse(fs.readFileSync(hlFile, 'utf8'));
-const xh = e => String(e || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
-const AL = { man: 'manchester', utd: 'united', spurs: 'tottenham', munchen: 'munich', internazionale: 'inter', koln: 'cologne' };
-const toks = e => xh(e).split(' ').filter(Boolean).map(t => AL[t] || t);
-const GEN = new Set(['fc','cf','ac','as','sc','afc','sv','de','la','el','the','club','city','united','town','real','athletic','sporting','al','ud','rc','us','ss','ssc','sad','calcio','riyadh','jeddah','07','04','05']);
-const dist = n => { const t = toks(n).filter(x => x.length >= 2 && !/^\d+$/.test(x)); const d = t.filter(x => !GEN.has(x)); return d.length ? d : t; };
-const teamIn = (n, title) => { const set = new Set(toks(title)); return dist(n).every(x => set.has(x)); };
-const BAD = /classic|best of|top \d|top goals|preview|press conference|\blive\b|training|inside|fantasy|fpl|reaction|interview|trailer|promo|build-?up|lineups?|behind the scenes|mic'?d|fifa|efootball|ea fc|simulation|prediction|watch ?along|full match|post-?match|analysis|مؤتمر|تحليل|توقعات|بث مباشر|ردة فعل|primavera|\bu-?(1\d|2[0-3])\b|youth|women|femenin|femminile|academy|reserves|\b(19|20)(0\d|1\d|2[0-5])\b|\d\d\/\d\d\/(19|20)(0\d|1\d|2[0-5])/i;
-const OFFICIAL = /beIN|Sky Sports|TNT Sports|DAZN|ESPN|CBS Sports|Canal\+|RMC Sport|SSC|Thmanyah|ثمانية|الدوري|رابطة|Premier League|LALIGA|Serie A|Bundesliga|Ligue 1|Saudi Pro League|SPL|Süper Lig|UEFA|Amazon|Optus|NBC|Paramount|Telecinco|Movistar|Sport TV|S Sport|TFF|Match of the Day|BBC/i;
+hl.matches = hl.matches || {}; hl.items = hl.items || [];
+
+const LAT = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim().split(' ').filter(Boolean);
+const ARN = s => String(s || '').replace(/[\u064B-\u0652\u0670\u0640]/g, '').replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[^\u0600-\u06FF0-9]+/g, ' ').trim().split(' ').filter(Boolean);
+const ALIAS = { man: 'manchester', manchester: 'manchester', utd: 'united', united: 'united', spurs: 'tottenham', tottenham: 'tottenham', munchen: 'munchen', munich: 'munchen', psg: 'paris', paris: 'paris', internazionale: 'inter', inter: 'inter', koln: 'koln', cologne: 'koln', gladbach: 'gladbach', monchengladbach: 'gladbach', sociedad: 'sociedad', madrid: 'madrid' };
+const GEN = new Set(['fc', 'cf', 'ac', 'as', 'sc', 'afc', 'sv', 'fsv', 'vfl', 'vfb', 'de', 'la', 'el', 'the', 'club', 'calcio', 'sad', 'ud', 'rc', 'us', 'ss', 'ssc', 'sporting', 'atletico', 'sport', 'sports', 'team', 'official', 'channel', 'tv', 'hd']);
+const ARSTOP = new Set(['نادي', 'فريق', 'مباراه', 'ملخص', 'اهداف', 'هدف', 'كاس', 'الدوري', 'الجوله', 'ضد', 'و', 'في', 'علي', 'من', 'رسمي', 'الرسمي', 'قناه', 'بث', 'مباشر']);
+const prim = s => { const t = LAT(s).flatMap(x => [ALIAS[x] || x]).filter(x => x.length >= 3 && !GEN.has(x) && !/^\d+$/.test(x)); return [...new Set(t)]; };
+const primAr = s => [...new Set(ARN(s).map(x => x.replace(/^ال/, '')).filter(x => x.length >= 3 && !ARSTOP.has(x)))];
+const titleToks = t => new Set([...LAT(t).flatMap(x => [ALIAS[x] || x]), ...ARN(t).map(x => x.replace(/^ال/, ''))]);
+const teamHit = (m, set) => { const p = [...prim(m.he), ...primAr(m.ha || '')]; return p.some(x => set.has(x)); };
+const teamHitA = (m, set) => { const p = [...prim(m.ae), ...primAr(m.aa || '')]; return p.some(x => set.has(x)); };
+
+const BAD = /classic|best of|top \d|top goals|preview|press conference|\blive\b|training|inside|fantasy|fpl|reaction|interview|trailer|promo|build-?up|lineups?|behind the scenes|mic'?d|fifa|efootball|ea fc|simulation|prediction|watch ?along|full match|post-?match|analysis|مؤتمر|تحليل|توقعات|بث مباشر|رده فعل|رد فعل|ردود فعل|primavera|\bu-?(1\d|2[0-3])\b|youth|women|femenin|femminile|academy|reserves|\b(19|20)(0\d|1\d|2[0-5])\b|\d\d\/\d\d\/(19|20)(0\d|1\d|2[0-5])/i;
+const OFFICIAL = /beIN|Sky Sport|DAZN|ESPN|CBS|Canal\+|RMC|SSC|Thmanyah|ثمانية|الدوري|رابطة|Premier League|LALIGA|La Liga|Serie A|Bundesliga|Ligue 1|Saudi Pro League|SPL|Süper Lig|UEFA|Amazon|Optus|NBC|Paramount|Movistar|Sport TV|S Sport|TFF|BBC|DFB|FIFA|TNT Sports|Fox Sports|Telemundo|TF1|M6|ARD|ZDF|Sport1|الكأس|قنوات|MBC|شاهد|Abu Dhabi Sports|Dubai Sports|Sharjah Sports|Al Kass/i;
+const AGG = /highlights? (hd|zone|hub|tv|channel|world|city)|goals? (zone|tv|hub|show)|football (highlights|zone|tv|world|mania|daily)|sport ?hd|sports? (zone|hub|tv|world)|best ?goals|كل الاهداف|ملخصات|كوره (عربيه|مصر)|re-?upload|archive|fans?|army|compilation/i;
 const ageMs = s => { s = s || ''; const n = (re) => { const m = s.match(re); return m ? parseInt(m[1], 10) : null; };
   if (/year|month|week|سنة|سنوات|شهر|أشهر|اسابيع|أسابيع|أسبوع/.test(s)) return 1e12;
   if (/ثانية|second/.test(s)) return 60e3;
@@ -20,71 +28,72 @@ const ageMs = s => { s = s || ''; const n = (re) => { const m = s.match(re); ret
   if (/يوم|يومين|أيام|day/.test(s)) return (n(/(\d+)/) || (/يومين/.test(s) ? 2 : 1)) * 86400e3;
   return 1e12; };
 const dsec = d => { const p = (d || '').split(':').map(Number); if (p.some(isNaN)) return 0; return p.reduce((a, b) => a * 60 + b, 0); };
-const GOALS = /\b(all|every|the)\s+(the\s+)?goals?\b|goals? (compilation|only)|كل الأهداف|جميع الأهداف|كل أهداف|أهداف|todos los goles|tous les buts|\bgoals\b|\bgoles\b/i;
-const HLRE = /highlights?|resumen|résumé|resume|summary|özet|ملخص|extended/i;
-const now = Date.now(); hl.matches = hl.matches || {}; const added = []; const used = new Set(); const miss = [];
+const GOALS = /\b(all|every|the)\s+(the\s+)?goals?\b|goals? (compilation|only)|كل الأهداف|جميع الأهداف|كل أهداف|todos los goles|tous les buts|\bgoles\b/i;
+const HLRE = /highlights?|resumen|résumé|resume|summary|özet|ملخص|extended|buts/i;
 const isGoalsTitle = t => GOALS.test(t) && !HLRE.test(t);
+const now = Date.now();
+
 function candidates(m, kind) {
-  const cands = [];
-  for (const r of results.filter(r => r.id === m.id)) for (const v of (r.res || [])) {
-    if (cands.some(c => c.v === v.v)) continue;
-    if (BAD.test(v.t)) continue;
-    const g = isGoalsTitle(v.t);
-    if (kind === 'goals' ? !g : g) continue;
-    if (!(teamIn(m.he, v.t) && teamIn(m.ae, v.t))) continue;
-    const sc = v.t.match(/(\d+)\s*[-–:]\s*(\d+)/);
-    let scoreOk = 0;
-    if (sc) { const a = +sc[1], b = +sc[2]; if (!((a === m.hs && b === m.as) || (a === m.as && b === m.hs))) continue; scoreOk = 2; }
-    const d = dsec(v.dur); if (d < (kind === 'goals' ? 45 : 90) || d > 1800) continue;
+  const out = [];
+  for (const r of results.filter(r => String(r.id) === String(m.id))) for (const v of (r.res || [])) {
+    if (!v || !v.v || out.some(c => c.v === v.v)) continue;
+    if (BAD.test(v.t || '')) continue;
+    if (kind === 'highlights' && isGoalsTitle(v.t || '')) continue;
+    const set = titleToks(v.t || '');
+    if (!(teamHit(m, set) && teamHitA(m, set))) continue;
+    // Guard: if the two sides share a token (e.g. "Madrid"), require a distinctive non-shared token from each side.
+    {
+      const hp = prim(m.he).filter(x => !GEN.has(x)), ap = prim(m.ae).filter(x => !GEN.has(x));
+      const shared = hp.filter(x => ap.includes(x));
+      if (shared.length) {
+        const hOnly = hp.filter(x => !shared.includes(x)), aOnly = ap.filter(x => !shared.includes(x));
+        const hExtra = hOnly.length ? hOnly.some(x => set.has(x)) : primAr(m.ha || '').some(x => set.has(x));
+        const aExtra = aOnly.length ? aOnly.some(x => set.has(x)) : primAr(m.aa || '').some(x => set.has(x));
+        if (!(hExtra && aExtra)) continue;
+      }
+    }
+    // STRICT: score must be in the title and must match this match (either order).
+    const sc = (v.t || '').match(/(\d+)\s*[-–:]\s*(\d+)/);
+    if (!sc) continue;
+    { const a = +sc[1], b = +sc[2]; if (!((a === m.hs && b === m.as) || (a === m.as && b === m.hs))) continue; }
+    const scoreOk = 2;
+    const d = dsec(v.dur); if (d < 45 || d > 1800) continue;
     const pubAt = now - ageMs(v.pub); if (pubAt < m.t - 12 * 3600e3) continue;
-    const TT = new Set([...toks(m.he), ...toks(m.ae), 'official', 'football', 'club', 'fc', 'tv', 'the', 'afc', 'sc', 'channel', 'hotspur', 'de', 'cf']);
-    const ct = toks(v.ch);
-    const clubOwn = ct.length && ct.every(x => TT.has(x) || /^\d+$/.test(x));
-    const clubVer = v.ver && ct.some(x => dist(m.he).includes(x) || dist(m.ae).includes(x));
-    const official = OFFICIAL.test(v.ch) || clubOwn || clubVer;
-    if (!official) continue;
-    const s = scoreOk + (OFFICIAL.test(v.ch) ? 2 : 0) + (v.ver ? 1 : 0) + (/extended|highlights|resumen|résumé|özet|ملخص/i.test(v.t) ? 1 : 0) + (d >= 180 && d <= 720 ? 1 : 0);
-    cands.push({ ...v, s, pubAt });
+    const ct = LAT(v.ch || '').flatMap(x => [ALIAS[x] || x]);
+    const ctAr = ARN(v.ch || '').map(x => x.replace(/^ال/, ''));
+    const chanSet = new Set([...ct, ...ctAr]);
+    const teamChan = [...prim(m.he), ...prim(m.ae), ...primAr(m.ha || ''), ...primAr(m.aa || '')].some(x => chanSet.has(x));
+    const named = OFFICIAL.test(v.ch || '');
+    const looksClub = teamChan && (v.ver || /official|club|fc|نادي|الرسمي|channel|tv/i.test(v.ch || ''));
+    if (AGG.test(v.ch || '') && !named) continue;
+    if (!(named || looksClub)) continue;
+    const s = scoreOk + (named ? 2 : 0) + (v.ver ? 1 : 0) + (/extended|highlights|resumen|résumé|özet|ملخص/i.test(v.t || '') ? 1 : 0) + (d >= 180 && d <= 720 ? 1 : 0);
+    out.push({ ...v, s, pubAt, official: named ? 'broadcaster/league' : 'club' });
   }
-  cands.sort((a, b) => b.s - a.s);
-  return cands;
+  out.sort((a, b) => b.s - a.s);
+  return out;
 }
+
+const added = []; const miss = [];
 for (const m of plan) {
   const label = `${m.he} ${m.hs}-${m.as} ${m.ae}`;
   const ent = hl.matches[m.id] = { ...(hl.matches[m.id] || {}), he: m.he, ae: m.ae, hs: m.hs, as: m.as, t: m.t };
   if (m.hv && !ent.highlights_video) ent.highlights_video = m.hv;
-  {
-    const all = candidates(m, 'highlights');
-    const long = all.filter(c => dsec(c.dur) >= 300), short = all.filter(c => dsec(c.dur) < 300 && dsec(c.dur) >= 60);
-    const best = long[0] || all[0];
-    if (best) {
-      ent.highlights_video = best.v;
-      const sv = short.find(c => c.v !== best.v);
-      if (sv) ent.short_video = sv.v;
-      if (!hl.items.some(i => i.v === best.v && i.m)) hl.items.push({ v: best.v, t: `${m.he} ${m.hs}-${m.as} ${m.ae} highlights`, p: new Date(Math.max(best.pubAt, m.t + 2 * 3600e3)).toISOString(), ch: best.ch, o: best.t, m: 1 });
-      added.push(label + ' [highlights ' + best.dur + '] <- ' + best.ch + ' | ' + best.t + ' | https://youtu.be/' + best.v + (sv ? ' [short ' + sv.dur + '] https://youtu.be/' + sv.v + ' ' + sv.ch : ''));
-    } else if (!ent.highlights_video) miss.push(label);
-  }
-  if (m.needG && !ent.goals_video) {
-    const best = candidates(m, 'goals').find(c => c.v !== ent.highlights_video);
-    if (best) { ent.goals_video = best.v; added.push(label + ' [GOALS] <- ' + best.ch + ' | ' + best.t + ' | https://youtu.be/' + best.v); }
-  }
-}
-// Second pass: league-official channels that name only one team (Saudi Pro League highlights)
-const LEAGUE = /Saudi Pro League|الدوري السعودي/i;
-const still = [];
-for (const name of miss) still.push(name);
-for (const m of plan) {
-  const label = `${m.he} ${m.hs}-${m.as} ${m.ae}`;
-  if (!miss.includes(label)) continue;
-  const c = hl.items.filter(i => !i.m && LEAGUE.test(i.ch || '') && !used.has(i.v) && !BAD.test(i.t)).filter(i => {
-    const p = new Date(i.p).getTime(); if (!(p >= m.t && p <= m.t + 2 * 86400e3)) return false;
-    const set = new Set(toks(i.t)); const h = dist(m.he).every(x => set.has(x)), a = dist(m.ae).every(x => set.has(x));
-    if (!(h || a)) return false;
-    const sc = i.t.match(/(\d+)\s*[-–:]\s*(\d+)/); if (sc && !((+sc[1] === m.hs && +sc[2] === m.as) || (+sc[1] === m.as && +sc[2] === m.hs))) return false;
-    return true; });
-  if (c.length === 1) { used.add(c[0].v); hl.items.push({ v: c[0].v, t: `${m.he} ${m.hs}-${m.as} ${m.ae} highlights`, p: c[0].p, ch: c[0].ch, o: c[0].t, m: 1 }); added.push(label + ' <- (league channel, one team named) ' + c[0].t + ' https://youtu.be/' + c[0].v); miss.splice(miss.indexOf(label), 1); hl.matches[m.id].highlights_video = c[0].v; }
+  const all = candidates(m, 'highlights');
+  const long = all.filter(c => dsec(c.dur) >= 240), short = all.filter(c => dsec(c.dur) < 240 && dsec(c.dur) >= 45);
+  const best = long[0] || all[0];
+  if (best) {
+    const prev = ent.highlights_video;
+    ent.highlights_video = best.v;
+    const sv = short.find(c => c.v !== best.v) || all.find(c => c.v !== best.v && dsec(c.dur) < dsec(best.dur));
+    if (sv && sv.v !== best.v) ent.short_video = sv.v;
+    if (ent.short_video === ent.highlights_video) delete ent.short_video;
+    if (!hl.items.some(i => i.v === best.v)) hl.items.push({ v: best.v, t: `${m.he} ${m.hs}-${m.as} ${m.ae} highlights`, p: new Date(Math.max(best.pubAt, m.t + 2 * 3600e3)).toISOString(), ch: best.ch, o: best.t, m: 1 });
+    if (prev !== best.v) added.push(`${label} [${best.dur} ${best.official}] <- ${best.ch} | ${best.t} | https://youtu.be/${best.v}` + (ent.short_video ? ` | short ${ent.short_video}` : ''));
+  } else if (!ent.highlights_video) miss.push(label);
 }
 hl.items.sort((a, b) => new Date(b.p) - new Date(a.p));
 fs.writeFileSync(hlFile, JSON.stringify(hl));
-console.log('added', added.length, 'missing', miss.length); console.log(added.join('\n')); console.log('MISSING:\n' + miss.join('\n'));
+console.log('added', added.length, 'missing', miss.length);
+console.log(added.join('\n'));
+console.log('MISSING:\n' + miss.join('\n'));
