@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-07T16:16:45Z",
+ "generated": "2026-12-08T04:19:15Z",
  "items": [
+  {
+   "v": "qRFehlGWU0I",
+   "t": "Fiorentina 3-1 Cagliari highlights",
+   "p": "2026-12-07T22:19:13.287Z",
+   "ch": "ACF Fiorentina",
+   "o": "Highlights: Fiorentina - Cagliari  3 - 1",
+   "m": 1
+  },
+  {
+   "v": "c4ziVOyzkeU",
+   "t": "Sevilla 6-1 Malaga highlights",
+   "p": "2026-12-07T22:19:13.287Z",
+   "ch": "LALIGA EA SPORTS",
+   "o": "SEVILLA FC 6 - 1 MÁLAGA CF | HIGHLIGHTS LALIGA EA SPORTS",
+   "m": 1
+  },
+  {
+   "v": "cJySffl1KPM",
+   "t": "Abha Club 1-1 Al-Kholood highlights",
+   "p": "2026-12-07T16:19:13.287Z",
+   "ch": "رياضة ثمانية",
+   "o": "ملخص المباراة: أبها ضد الخلود 1-1 | الجولة 10 من دوري روشن السعودي",
+   "m": 1
+  },
   {
    "v": "kIeXoJlHHGY",
    "t": "SV 07 Elversberg 5-2 Stuttgart highlights",
@@ -1685,6 +1709,13 @@
   }
  ],
  "matches": {
+  "4732601": {
+   "he": "Venezia",
+   "ae": "Sassuolo",
+   "hs": 2,
+   "as": 1,
+   "t": 1796664600000
+  },
   "4732602": {
    "he": "Napoli",
    "ae": "Lecce",
@@ -1744,6 +1775,15 @@
    "t": 1796490000000,
    "highlights_video": "Hrl57TA1yh0",
    "short_video": "GaV9B0TDtwc"
+  },
+  "4732609": {
+   "he": "Fiorentina",
+   "ae": "Cagliari",
+   "hs": 3,
+   "as": 1,
+   "t": 1796672700000,
+   "highlights_video": "qRFehlGWU0I",
+   "short_video": "v40Llh_RziQ"
   },
   "4732610": {
    "he": "Bologna",
@@ -2023,6 +2063,15 @@
    "t": 1796491800000,
    "highlights_video": "WeOwVQOG8Os"
   },
+  "4750763": {
+   "he": "Sevilla",
+   "ae": "Malaga",
+   "hs": 6,
+   "as": 1,
+   "t": 1796673600000,
+   "highlights_video": "c4ziVOyzkeU",
+   "short_video": "PldoJDlblSk"
+  },
   "4750764": {
    "he": "Rayo Vallecano",
    "ae": "Levante",
@@ -2211,6 +2260,13 @@
    "t": 1796475600000,
    "highlights_video": "EElUVvEds9k"
   },
+  "4763730": {
+   "he": "Kasimpasa",
+   "ae": "Goztepe",
+   "hs": 1,
+   "as": 1,
+   "t": 1796662800000
+  },
   "4763731": {
    "he": "Trabzonspor",
    "ae": "Corum FK",
@@ -2315,7 +2371,9 @@
    "ae": "Al-Kholood",
    "hs": 1,
    "as": 1,
-   "t": 1796650800000
+   "t": 1796650800000,
+   "highlights_video": "cJySffl1KPM",
+   "short_video": "FgnqRN2SWtQ"
   }
  }
 }
