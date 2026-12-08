@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-08T04:19:15Z",
+ "generated": "2026-12-08T19:20:31Z",
  "items": [
+  {
+   "v": "c2KPImd7R1I",
+   "t": "Venezia 2-1 Sassuolo highlights",
+   "p": "2026-12-08T00:20:29.417Z",
+   "ch": "Venezia FC Central",
+   "o": "VENEZIA 2-1 Sassuolo: The Turning Point Match",
+   "m": 1
+  },
   {
    "v": "qRFehlGWU0I",
    "t": "Fiorentina 3-1 Cagliari highlights",
@@ -1714,7 +1722,9 @@
    "ae": "Sassuolo",
    "hs": 2,
    "as": 1,
-   "t": 1796664600000
+   "t": 1796664600000,
+   "highlights_video": "c2KPImd7R1I",
+   "short_video": "ZlN4jOtF-hk"
   },
   "4732602": {
    "he": "Napoli",
@@ -2365,6 +2375,20 @@
    "t": 1796319000000,
    "highlights_video": "tXFIYHskNqU",
    "short_video": "uHcjGVUgVMc"
+  },
+  "4804766": {
+   "he": "National Bank Of Egypt",
+   "ae": "El Gounah",
+   "hs": 3,
+   "as": 0,
+   "t": 1796742000000
+  },
+  "4804767": {
+   "he": "El Geish",
+   "ae": "Wadi Degla",
+   "hs": 1,
+   "as": 1,
+   "t": 1796742000000
   },
   "4881765": {
    "he": "Abha Club",
