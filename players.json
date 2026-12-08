@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T19:20:31Z",
+ "generated": "2026-12-08T22:53:03Z",
  "players": {
   "62": {
    "n": "Luka Modrić",
@@ -2255,6 +2255,13 @@
    "src": null,
    "at": "2026-12-08"
   },
+  "51529": {
+   "n": "Omar El Wahsh",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
   "51540": {
    "n": "Abdelaziz El Balouty",
    "bd": null,
@@ -2365,6 +2372,13 @@
    "bd": null,
    "team": null,
    "src": null,
+   "at": "2026-12-08"
+  },
+  "52955": {
+   "n": "Islam Gaber",
+   "bd": "1996-05-01",
+   "team": null,
+   "src": "en.wikipedia.org/wiki/Islam_Gaber",
    "at": "2026-12-08"
   },
   "52964": {
@@ -2785,6 +2799,13 @@
    "bd": "1997-12-02",
    "team": "كولومبيا",
    "src": "en.wikipedia.org/wiki/Luis_Su%C3%A1rez_(Colombian_footballer)",
+   "at": "2026-12-08"
+  },
+  "60459": {
+   "n": "Mostafa Gamal",
+   "bd": null,
+   "team": null,
+   "src": null,
    "at": "2026-12-08"
   },
   "60483": {
@@ -5657,6 +5678,13 @@
    "src": "en.wikipedia.org/wiki/C%C3%A9sar_T%C3%A1rrega",
    "at": "2026-12-06"
   },
+  "105005": {
+   "n": "Mohamed Hamed",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
   "105019": {
    "n": "Igor Drapiński",
    "bd": null,
@@ -5670,6 +5698,13 @@
    "team": "جمهورية التشيك",
    "src": "en.wikipedia.org/wiki/Luk%C3%A1%C5%A1_Horn%C3%AD%C4%8Dek",
    "at": "2026-12-06"
+  },
+  "105178": {
+   "n": "Idrissa Thiam",
+   "bd": "2000-09-02",
+   "team": "موريتانيا",
+   "src": "en.wikipedia.org/wiki/Idrissa_Thiam",
+   "at": "2026-12-08"
   },
   "105206": {
    "n": "Yassine Titraoui",
@@ -6315,6 +6350,13 @@
    "src": null,
    "at": "2026-12-08"
   },
+  "122009": {
+   "n": "Mohamed Fawzi (footballer)",
+   "bd": "1990-02-22",
+   "team": "الإمارات العربية المتحدة",
+   "src": "en.wikipedia.org/wiki/Mohamed_Fawzi_(footballer)",
+   "at": "2026-12-08"
+  },
   "122012": {
    "n": "Islam Abdallah",
    "bd": null,
@@ -6875,6 +6917,13 @@
    "src": "en.wikipedia.org/wiki/V%C3%ADctor_Mu%C3%B1oz_(footballer%2C_born_2003)",
    "at": "2026-12-05"
   },
+  "138776": {
+   "n": "Dokou Dodo",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
   "139644": {
    "n": "Islam Reisha",
    "bd": null,
@@ -7078,6 +7127,13 @@
    "src": "en.wikipedia.org/wiki/Izan_Merino",
    "at": "2026-12-07"
   },
+  "147962": {
+   "n": "Ahmed Magdy Kahraba",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
   "148013": {
    "n": "David Otorbi",
    "bd": "2007-10-06",
@@ -7176,6 +7232,13 @@
    "src": null,
    "at": "2026-12-08"
   },
+  "152218": {
+   "n": "Joackiam Ojera",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
   "152287": {
    "n": "Yassir Zabiri",
    "bd": "2005-02-23",
@@ -7189,6 +7252,13 @@
    "team": null,
    "src": null,
    "at": "2026-12-07"
+  },
+  "152390": {
+   "n": "Nejc Gradišar",
+   "bd": "2002-08-06",
+   "team": "سلوفينيا",
+   "src": "en.wikipedia.org/wiki/Nejc_Gradi%C5%A1ar",
+   "at": "2026-12-08"
   },
   "152392": {
    "n": "Pavel Kačor",
@@ -7554,6 +7624,13 @@
    "src": "en.wikipedia.org/wiki/Darryl_Bakola",
    "at": "2026-12-07"
   },
+  "187751": {
+   "n": "Nader Hesham",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
   "187814": {
    "n": "Mateo Borrell",
    "bd": null,
@@ -7787,6 +7864,13 @@
   },
   "217834": {
    "n": "Youssef Oya",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
+  "218064": {
+   "n": "Hassan Hussein",
    "bd": null,
    "team": null,
    "src": null,
@@ -8094,5 +8178,5 @@
    "at": "2026-12-06"
   }
  },
- "count": 1156
+ "count": 1168
 }
