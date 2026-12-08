@@ -1,324 +1,232 @@
 {
- "generated": "2026-12-07T19:12:55Z",
- "day": "2026-12-07",
+ "generated": "2026-12-08T02:39:27Z",
+ "day": "2026-12-08",
  "src": "365scores.com",
  "api": {
   "game": "https://webws.365scores.com/web/game/?appTypeId=5&langId=27&timezoneName=Egypt+Standard+Time&userCountryId=59&gameId=<gid>",
   "cors": "access-control-allow-origin: *"
  },
  "matches": {
-  "11|إشبيلية|مالقا": {
-   "gid": 4750763,
-   "comp": "11",
-   "home": "إشبيلية",
-   "away": "مالقا",
+  "572|فايكينج|فاينورد": {
+   "gid": 4828411,
+   "comp": "572",
+   "home": "فايكينج",
+   "away": "فاينورد",
    "hs": -1,
    "status": "upcoming",
    "statusText": "لم تبدأ",
    "minute": null,
    "score": {
-    "إشبيلية": -1,
-    "مالقا": -1
+    "فايكينج": -1,
+    "فاينورد": -1
    },
    "events": [],
    "as": -1,
-   "start": "2026-12-07T22:00:00+02:00",
-   "stats": null
+   "start": "2026-12-08T19:45:00+02:00"
   },
-  "649|أبها|الخلود": {
-   "gid": 4881765,
-   "comp": "649",
-   "home": "أبها",
-   "away": "الخلود",
-   "hs": 1,
-   "status": "finished",
-   "statusText": "انتهت",
-   "minute": null,
-   "score": {
-    "أبها": 1,
-    "الخلود": 1
-   },
-   "events": [
-    {
-     "minute": "38'",
-     "min": 38.0,
-     "type": "yellow",
-     "team": "أبها",
-     "player": "جورج نكودو",
-     "detail": null
-    },
-    {
-     "minute": "55'",
-     "min": 55.0,
-     "type": "other",
-     "team": "أبها",
-     "player": "ميشي باتشواي",
-     "detail": "Woodwork"
-    },
-    {
-     "minute": "66'",
-     "min": 66.0,
-     "type": "other",
-     "team": "الخلود",
-     "player": "أنطوان إيسومبا",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "68'",
-     "min": 68.0,
-     "type": "other",
-     "team": "أبها",
-     "player": "عبدالكريم دارسي",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "70'",
-     "min": 70.0,
-     "type": "goal",
-     "team": "أبها",
-     "player": "ميشي باتشواي",
-     "detail": "1-0 · هدف ميداني · صناعة لورينتز روزييه"
-    },
-    {
-     "minute": "77'",
-     "min": 77.0,
-     "type": "other",
-     "team": "الخلود",
-     "player": "عبدالرحمن الدوسري",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "80'",
-     "min": 80.0,
-     "type": "other",
-     "team": "أبها",
-     "player": "فراس الغامدي",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "80'",
-     "min": 80.0,
-     "type": "other",
-     "team": "أبها",
-     "player": "عمار اليهيبي",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "81'",
-     "min": 81.0,
-     "type": "yellow",
-     "team": "الخلود",
-     "player": "كوبا دا كوستا",
-     "detail": null
-    },
-    {
-     "minute": "82'",
-     "min": 82.0,
-     "type": "yellow",
-     "team": "أبها",
-     "player": "ماتيو بوريل",
-     "detail": null
-    },
-    {
-     "minute": "85'",
-     "min": 85.0,
-     "type": "yellow",
-     "team": "الخلود",
-     "player": "جون باكلي",
-     "detail": null
-    },
-    {
-     "minute": "87'",
-     "min": 87.0,
-     "type": "goal",
-     "team": "الخلود",
-     "player": "جوليان دومينغيز",
-     "detail": "1-1 · هدف ميداني"
-    },
-    {
-     "minute": "90'",
-     "min": 90.0,
-     "type": "other",
-     "team": "أبها",
-     "player": "كشيم القحطاني",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "90'",
-     "min": 90.0,
-     "type": "yellow",
-     "team": "أبها",
-     "player": "دونوفان ليون",
-     "detail": null
-    }
-   ],
-   "as": 1,
-   "start": "2026-12-07T15:40:00+02:00"
-  },
-  "17|فينيزيا|ساسولو": {
-   "gid": 4732601,
-   "comp": "17",
-   "home": "فينيزيا",
-   "away": "ساسولو",
-   "hs": 2,
-   "status": "live",
-   "statusText": "الشوط الثاني",
-   "minute": "81'",
-   "score": {
-    "فينيزيا": 2,
-    "ساسولو": 1
-   },
-   "events": [
-    {
-     "minute": "11'",
-     "min": 11.0,
-     "type": "goal",
-     "team": "ساسولو",
-     "player": "كيرون بوي",
-     "detail": "0-1 · هدف ميداني · صناعة دومينيكو بيراردي"
-    },
-    {
-     "minute": "18'",
-     "min": 18.0,
-     "type": "red",
-     "team": "ساسولو",
-     "player": "كيرون بوي",
-     "detail": null
-    },
-    {
-     "minute": "22'",
-     "min": 22.0,
-     "type": "yellow",
-     "team": "فينيزيا",
-     "player": "سيمون سوم",
-     "detail": null
-    },
-    {
-     "minute": "45'",
-     "min": 45.0,
-     "type": "yellow",
-     "team": "فينيزيا",
-     "player": "ماتياس مورينو",
-     "detail": null
-    },
-    {
-     "minute": "45+1'",
-     "min": 46.0,
-     "type": "other",
-     "team": "فينيزيا",
-     "player": "أندريا أدورانتي",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "45+1'",
-     "min": 46.0,
-     "type": "other",
-     "team": "فينيزيا",
-     "player": "ماتيو داغاسو",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "46'",
-     "min": 46.0,
-     "type": "other",
-     "team": "ساسولو",
-     "player": "إيجناس فان دير بريمبت",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "48'",
-     "min": 48.0,
-     "type": "goal",
-     "team": "فينيزيا",
-     "player": "أندريا أدورانتي",
-     "detail": "1-1 · هدف ميداني · صناعة أنطوان هينو"
-    },
-    {
-     "minute": "49'",
-     "min": 49.0,
-     "type": "yellow",
-     "team": "فينيزيا",
-     "player": "كيكي بيريز",
-     "detail": null
-    },
-    {
-     "minute": "53'",
-     "min": 53.0,
-     "type": "other",
-     "team": "فينيزيا",
-     "player": "توما بيسك",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "64'",
-     "min": 64.0,
-     "type": "yellow",
-     "team": "ساسولو",
-     "player": "أرماند لورينتي",
-     "detail": null
-    },
-    {
-     "minute": "66'",
-     "min": 66.0,
-     "type": "yellow",
-     "team": "فينيزيا",
-     "player": "جيانلوكا بوسيو",
-     "detail": null
-    },
-    {
-     "minute": "70'",
-     "min": 70.0,
-     "type": "other",
-     "team": "فينيزيا",
-     "player": "توني فيرنانديز",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "71'",
-     "min": 71.0,
-     "type": "other",
-     "team": "ساسولو",
-     "player": "إبراهيم سليمانا",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "73'",
-     "min": 73.0,
-     "type": "goal",
-     "team": "فينيزيا",
-     "player": "أندريا أدورانتي",
-     "detail": "2-1 · هدف ميداني"
-    },
-    {
-     "minute": "79'",
-     "min": 79.0,
-     "type": "yellow",
-     "team": "ساسولو",
-     "player": "دويي كاليتا كار",
-     "detail": null
-    }
-   ],
-   "as": 1,
-   "start": "2026-12-07T19:30:00+02:00",
-   "stats": null
-  },
-  "17|فيورنتينا|كالياري": {
-   "gid": 4732609,
-   "comp": "17",
-   "home": "فيورنتينا",
-   "away": "كالياري",
+  "572|فياريال|صباح": {
+   "gid": 4828412,
+   "comp": "572",
+   "home": "فياريال",
+   "away": "صباح",
    "hs": -1,
    "status": "upcoming",
    "statusText": "لم تبدأ",
    "minute": null,
    "score": {
-    "فيورنتينا": -1,
-    "كالياري": -1
+    "فياريال": -1,
+    "صباح": -1
    },
    "events": [],
    "as": -1,
-   "start": "2026-12-07T21:45:00+02:00",
-   "stats": null
+   "start": "2026-12-08T19:45:00+02:00"
+  },
+  "572|بايرن ميونخ|سلافيا براغ": {
+   "gid": 4828404,
+   "comp": "572",
+   "home": "بايرن ميونخ",
+   "away": "سلافيا براغ",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "بايرن ميونخ": -1,
+    "سلافيا براغ": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-08T22:00:00+02:00"
+  },
+  "572|برشلونة|مانشستر سيتي": {
+   "gid": 4828405,
+   "comp": "572",
+   "home": "برشلونة",
+   "away": "مانشستر سيتي",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "برشلونة": -1,
+    "مانشستر سيتي": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-08T22:00:00+02:00"
+  },
+  "572|أستون فيلا|باريس سان جيرمان": {
+   "gid": 4828406,
+   "comp": "572",
+   "home": "أستون فيلا",
+   "away": "باريس سان جيرمان",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "أستون فيلا": -1,
+    "باريس سان جيرمان": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-08T22:00:00+02:00"
+  },
+  "572|نابولي|كلوب بروج": {
+   "gid": 4828407,
+   "comp": "572",
+   "home": "نابولي",
+   "away": "كلوب بروج",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "نابولي": -1,
+    "كلوب بروج": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-08T22:00:00+02:00"
+  },
+  "572|مانشستر يونايتد|لايبزيج": {
+   "gid": 4828408,
+   "comp": "572",
+   "home": "مانشستر يونايتد",
+   "away": "لايبزيج",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "مانشستر يونايتد": -1,
+    "لايبزيج": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-08T22:00:00+02:00"
+  },
+  "572|روما|سبورتنج لشبونة": {
+   "gid": 4828409,
+   "comp": "572",
+   "home": "روما",
+   "away": "سبورتنج لشبونة",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "روما": -1,
+    "سبورتنج لشبونة": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-08T22:00:00+02:00"
+  },
+  "572|أيك أثينا|جلطة سراي": {
+   "gid": 4828410,
+   "comp": "572",
+   "home": "أيك أثينا",
+   "away": "جلطة سراي",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "أيك أثينا": -1,
+    "جلطة سراي": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-08T22:00:00+02:00"
+  },
+  "552|طلائع الجيش|وادي دجلة": {
+   "gid": 4804767,
+   "comp": "552",
+   "home": "طلائع الجيش",
+   "away": "وادي دجلة",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "طلائع الجيش": -1,
+    "وادي دجلة": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-08T17:00:00+02:00"
+  },
+  "552|البنك الاهلي|الجونة": {
+   "gid": 4804766,
+   "comp": "552",
+   "home": "البنك الاهلي",
+   "away": "الجونة",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "البنك الاهلي": -1,
+    "الجونة": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-08T17:00:00+02:00"
+  },
+  "552|الاتحاد السكندري|الشرقية إنبي": {
+   "gid": 4804768,
+   "comp": "552",
+   "home": "الاتحاد السكندري",
+   "away": "الشرقية إنبي",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "الاتحاد السكندري": -1,
+    "الشرقية إنبي": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-08T20:00:00+02:00"
+  },
+  "552|سيراميكا كليوباترا|المقاولون العرب": {
+   "gid": 4804769,
+   "comp": "552",
+   "home": "سيراميكا كليوباترا",
+   "away": "المقاولون العرب",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "سيراميكا كليوباترا": -1,
+    "المقاولون العرب": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-08T20:00:00+02:00"
   }
  }
 }
