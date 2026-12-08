@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T02:39:27Z",
+ "generated": "2026-12-08T16:13:52Z",
  "day": "2026-12-08",
  "fixtures": {
   "572|فايكينج|فاينورد": {
@@ -335,19 +335,60 @@
    "comp": "552",
    "home": "طلائع الجيش",
    "away": "وادي دجلة",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 1,
+   "score_away": 1,
+   "status": "live",
    "gid": 4804767,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": "50'",
     "score": {
-     "طلائع الجيش": -1,
-     "وادي دجلة": -1
+     "طلائع الجيش": 1,
+     "وادي دجلة": 1
     },
-    "events": []
+    "events": [
+     {
+      "minute": "4'",
+      "min": 4.0,
+      "type": "yellow",
+      "team": "طلائع الجيش",
+      "player": "يحيى مصطفى",
+      "detail": null
+     },
+     {
+      "minute": "11'",
+      "min": 11.0,
+      "type": "goal",
+      "team": "وادي دجلة",
+      "player": "محمد سعيد جهينة",
+      "detail": "0-1 · هدف ميداني · صناعة يوسف أويا"
+     },
+     {
+      "minute": "15'",
+      "min": 15.0,
+      "type": "yellow",
+      "team": "وادي دجلة",
+      "player": "محمد عبدالعاطي",
+      "detail": null
+     },
+     {
+      "minute": "45'",
+      "min": 45.0,
+      "type": "goal",
+      "team": "طلائع الجيش",
+      "player": "إسلام محارب",
+      "detail": "1-1 · هدف ميداني · صناعة عمرو طارق"
+     },
+     {
+      "minute": "45+1'",
+      "min": 46.0,
+      "type": "other",
+      "team": "طلائع الجيش",
+      "player": "كريم طارق",
+      "detail": "Substitution"
+     }
+    ]
    }
   },
   "552|البنك الاهلي|الجونة": {
@@ -367,19 +408,52 @@
    "comp": "552",
    "home": "البنك الاهلي",
    "away": "الجونة",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 2,
+   "score_away": 0,
+   "status": "live",
    "gid": 4804766,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": "50'",
     "score": {
-     "البنك الاهلي": -1,
-     "الجونة": -1
+     "البنك الاهلي": 2,
+     "الجونة": 0
     },
-    "events": []
+    "events": [
+     {
+      "minute": "21'",
+      "min": 21.0,
+      "type": "other",
+      "team": "الجونة",
+      "player": "مايكل إيغبيما",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "26'",
+      "min": 26.0,
+      "type": "yellow",
+      "team": "الجونة",
+      "player": "إسلام عماد",
+      "detail": null
+     },
+     {
+      "minute": "27'",
+      "min": 27.0,
+      "type": "goal",
+      "team": "البنك الاهلي",
+      "player": "احمد ياسر ريان",
+      "detail": "1-0 · ركلة جزاء"
+     },
+     {
+      "minute": "45'",
+      "min": 45.0,
+      "type": "goal",
+      "team": "البنك الاهلي",
+      "player": "احمد ياسر ريان",
+      "detail": "2-0 · هدف ميداني · صناعة أندرسون سيارا"
+     }
+    ]
    }
   },
   "552|الاتحاد السكندري|الشرقية إنبي": {
@@ -447,5 +521,5 @@
    }
   }
  },
- "updated": "2026-12-08T02:39:12Z"
+ "updated": "2026-12-08T16:13:06Z"
 }
