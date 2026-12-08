@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T16:13:52Z",
+ "generated": "2026-12-08T19:20:31Z",
  "players": {
   "62": {
    "n": "Luka Modrić",
@@ -98,6 +98,13 @@
    "team": "بلجيكا",
    "src": "en.wikipedia.org/wiki/Axel_Witsel",
    "at": "2026-12-06"
+  },
+  "843": {
+   "n": "Kevin De Bruyne",
+   "bd": "1991-06-28",
+   "team": "بلجيكا",
+   "src": "en.wikipedia.org/wiki/Kevin_De_Bruyne",
+   "at": "2026-12-08"
   },
   "1050": {
    "n": "Héctor Bellerín",
@@ -203,6 +210,13 @@
    "team": "فرنسا",
    "src": "en.wikipedia.org/wiki/N'Golo_Kant%C3%A9",
    "at": "2026-12-05"
+  },
+  "2024": {
+   "n": "Mario Lemina",
+   "bd": "1993-09-01",
+   "team": "فرنسا",
+   "src": "en.wikipedia.org/wiki/Mario_Lemina",
+   "at": "2026-12-08"
   },
   "2063": {
    "n": "Fabinho (footballer, born 1993)",
@@ -428,6 +442,13 @@
    "src": "en.wikipedia.org/wiki/Abdullah_Al-Fahad",
    "at": "2026-12-07"
   },
+  "5459": {
+   "n": "Leon Goretzka",
+   "bd": "1995-02-06",
+   "team": "ألمانيا",
+   "src": "en.wikipedia.org/wiki/Leon_Goretzka",
+   "at": "2026-12-08"
+  },
   "5539": {
    "n": "Sven Ulreich",
    "bd": "1988-08-03",
@@ -490,6 +511,13 @@
    "team": "إسبانيا",
    "src": "en.wikipedia.org/wiki/Unai_L%C3%B3pez",
    "at": "2026-12-05"
+  },
+  "5820": {
+   "n": "Gerard Moreno",
+   "bd": "1992-04-07",
+   "team": "إسبانيا",
+   "src": "en.wikipedia.org/wiki/Gerard_Moreno",
+   "at": "2026-12-08"
   },
   "5892": {
    "n": "Álvaro García (footballer, born 1992)",
@@ -687,6 +715,13 @@
    "src": "en.wikipedia.org/wiki/Vedat_Muriqi",
    "at": "2026-12-05"
   },
+  "9971": {
+   "n": "Joy-Lance Mickels",
+   "bd": "1994-03-29",
+   "team": "رواندا",
+   "src": "en.wikipedia.org/wiki/Joy-Lance_Mickels",
+   "at": "2026-12-08"
+  },
   "10002": {
    "n": "Yvon Mvogo",
    "bd": "1994-06-06",
@@ -735,6 +770,20 @@
    "team": null,
    "src": null,
    "at": "2026-12-06"
+  },
+  "10675": {
+   "n": "Hossam Hassan",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
+  "10688": {
+   "n": "Rui Silva",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
   },
   "10896": {
    "n": "Alisson Becker",
@@ -1078,6 +1127,13 @@
    "team": "رومانيا",
    "src": "en.wikipedia.org/wiki/Ionu%C8%9B_Radu",
    "at": "2026-12-05"
+  },
+  "38403": {
+   "n": "Dani Olmo",
+   "bd": "1998-05-07",
+   "team": "إسبانيا",
+   "src": "en.wikipedia.org/wiki/Dani_Olmo",
+   "at": "2026-12-08"
   },
   "38477": {
    "n": "Frank Anguissa",
@@ -1499,12 +1555,26 @@
    "src": "en.wikipedia.org/wiki/Amine_Harit",
    "at": "2026-12-06"
   },
+  "44477": {
+   "n": "Nicolas Pépé",
+   "bd": "1995-05-29",
+   "team": "ساحل العاج",
+   "src": "en.wikipedia.org/wiki/Nicolas_P%C3%A9p%C3%A9",
+   "at": "2026-12-08"
+  },
   "44491": {
    "n": "Gauthier Hein",
    "bd": "1996-08-07",
    "team": "فرنسا",
    "src": "en.wikipedia.org/wiki/Gauthier_Hein",
    "at": "2026-12-06"
+  },
+  "44708": {
+   "n": "Roland Sallai",
+   "bd": "1997-05-22",
+   "team": "المجر",
+   "src": "en.wikipedia.org/wiki/Roland_Sallai",
+   "at": "2026-12-08"
   },
   "44731": {
    "n": "Sergio Herrera (footballer, born 1993)",
@@ -1534,6 +1604,13 @@
    "src": "en.wikipedia.org/wiki/Arnaut_Danjuma",
    "at": "2026-12-06"
   },
+  "44964": {
+   "n": "Santi Comesaña",
+   "bd": "1996-10-05",
+   "team": "إسبانيا",
+   "src": "en.wikipedia.org/wiki/Santi_Comesa%C3%B1a",
+   "at": "2026-12-08"
+  },
   "44992": {
    "n": "John McGinn",
    "bd": "1994-10-18",
@@ -1547,6 +1624,13 @@
    "team": "البرازيل",
    "src": "en.wikipedia.org/wiki/Douglas_Luiz",
    "at": "2026-12-06"
+  },
+  "45046": {
+   "n": "Dayot Upamecano",
+   "bd": "1998-10-27",
+   "team": "فرنسا",
+   "src": "en.wikipedia.org/wiki/Dayot_Upamecano",
+   "at": "2026-12-08"
   },
   "45050": {
    "n": "Xaver Schlager",
@@ -1975,6 +2059,13 @@
    "src": "en.wikipedia.org/wiki/Andreas_Skov_Olsen",
    "at": "2026-12-05"
   },
+  "49900": {
+   "n": "Ahmed Ramadan",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
   "49938": {
    "n": "Rubén Vargas",
    "bd": "1998-08-05",
@@ -1995,6 +2086,13 @@
    "team": "تونس",
    "src": "en.wikipedia.org/wiki/Montassar_Talbi",
    "at": "2026-12-05"
+  },
+  "50179": {
+   "n": "Hussein El-Sayed",
+   "bd": "1964-12-11",
+   "team": "مصر",
+   "src": "en.wikipedia.org/wiki/Hussein_El-Sayed",
+   "at": "2026-12-08"
   },
   "50180": {
    "n": "Islam Mohareb",
@@ -2023,6 +2121,13 @@
    "team": "إنجلترا",
    "src": "en.wikipedia.org/wiki/Mason_Mount",
    "at": "2026-12-05"
+  },
+  "50420": {
+   "n": "Reiss Nelson",
+   "bd": "1999-12-10",
+   "team": "إنجلترا",
+   "src": "en.wikipedia.org/wiki/Reiss_Nelson",
+   "at": "2026-12-08"
   },
   "50421": {
    "n": "Joe Willock",
@@ -2136,8 +2241,36 @@
    "src": "en.wikipedia.org/wiki/Amadou_Haidara",
    "at": "2026-12-05"
   },
+  "51391": {
+   "n": "Arild Østbø",
+   "bd": "1991-04-19",
+   "team": "النرويج",
+   "src": "en.wikipedia.org/wiki/Arild_%C3%98stb%C3%B8",
+   "at": "2026-12-08"
+  },
+  "51522": {
+   "n": "Ahmed Hany",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
   "51540": {
    "n": "Abdelaziz El Balouty",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
+  "51635": {
+   "n": "Mohamed Bassam",
+   "bd": "1990-12-25",
+   "team": "مصر",
+   "src": "en.wikipedia.org/wiki/Mohamed_Bassam",
+   "at": "2026-12-08"
+  },
+  "51688": {
+   "n": "Mohamed Reda Bobo",
    "bd": null,
    "team": null,
    "src": null,
@@ -2222,6 +2355,13 @@
   },
   "52852": {
    "n": "Ahmed Yasser Rayan",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
+  "52859": {
+   "n": "Ahmed Hamdi",
    "bd": null,
    "team": null,
    "src": null,
@@ -2395,6 +2535,20 @@
    "src": "en.wikipedia.org/wiki/Ronald_Ara%C3%BAjo",
    "at": "2026-12-05"
   },
+  "56675": {
+   "n": "Mahmoud Emad",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
+  "56676": {
+   "n": "Ahmed Kalousha",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
   "56855": {
    "n": "Oumar Solet",
    "bd": "2000-02-07",
@@ -2521,6 +2675,20 @@
    "src": "en.wikipedia.org/wiki/Antonee_Robinson",
    "at": "2026-12-06"
   },
+  "60047": {
+   "n": "Henrik Bjordal",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
+  "60050": {
+   "n": "Joshua Zirkzee",
+   "bd": "2001-05-22",
+   "team": "هولندا",
+   "src": "en.wikipedia.org/wiki/Joshua_Zirkzee",
+   "at": "2026-12-08"
+  },
   "60070": {
    "n": "Yunus Akgün",
    "bd": "2000-07-07",
@@ -2597,6 +2765,13 @@
    "team": "فرنسا",
    "src": "en.wikipedia.org/wiki/Ludovic_Ajorque",
    "at": "2026-12-06"
+  },
+  "60369": {
+   "n": "Veljko Simić",
+   "bd": "1995-02-17",
+   "team": "صربيا",
+   "src": "en.wikipedia.org/wiki/Veljko_Simi%C4%87",
+   "at": "2026-12-08"
   },
   "60392": {
    "n": "Gonzalo Villar (footballer)",
@@ -2759,12 +2934,26 @@
    "src": "en.wikipedia.org/wiki/John_Yeboah",
    "at": "2026-12-07"
   },
+  "61963": {
+   "n": "Michal Sadílek",
+   "bd": "1999-05-31",
+   "team": "جمهورية التشيك",
+   "src": "en.wikipedia.org/wiki/Michal_Sad%C3%ADlek",
+   "at": "2026-12-08"
+  },
   "61973": {
    "n": "Julián Alvarez",
    "bd": "2000-01-31",
    "team": "الأرجنتين",
    "src": "en.wikipedia.org/wiki/Juli%C3%A1n_Alvarez",
    "at": "2026-12-06"
+  },
+  "61974": {
+   "n": "Benoît Badiashile",
+   "bd": "2001-03-26",
+   "team": "فرنسا",
+   "src": "en.wikipedia.org/wiki/Beno%C3%AEt_Badiashile",
+   "at": "2026-12-08"
   },
   "62002": {
    "n": "Pablo Ramón",
@@ -3067,6 +3256,13 @@
    "src": "en.wikipedia.org/wiki/Nicola_Zalewski",
    "at": "2026-12-06"
   },
+  "67201": {
+   "n": "Christoph Baumgartner",
+   "bd": "1999-08-01",
+   "team": "النمسا",
+   "src": "en.wikipedia.org/wiki/Christoph_Baumgartner",
+   "at": "2026-12-08"
+  },
   "67203": {
    "n": "Ridvan Yilmaz",
    "bd": null,
@@ -3347,6 +3543,13 @@
    "src": "en.wikipedia.org/wiki/Marc_Gu%C3%A9hi",
    "at": "2026-12-05"
   },
+  "70661": {
+   "n": "Peter Gwargis",
+   "bd": "2000-09-04",
+   "team": "العراق",
+   "src": "en.wikipedia.org/wiki/Peter_Gwargis",
+   "at": "2026-12-08"
+  },
   "70705": {
    "n": "Pathé Ciss",
    "bd": "1994-03-16",
@@ -3528,6 +3731,13 @@
    "team": "ألمانيا",
    "src": "en.wikipedia.org/wiki/Nick_Woltemade",
    "at": "2026-12-06"
+  },
+  "72951": {
+   "n": "Ziad Kamal",
+   "bd": "2001-01-01",
+   "team": "مصر",
+   "src": "en.wikipedia.org/wiki/Ziad_Kamal",
+   "at": "2026-12-08"
   },
   "73000": {
    "n": "Jude Bellingham",
@@ -3970,6 +4180,13 @@
    "src": null,
    "at": "2026-12-06"
   },
+  "79521": {
+   "n": "Mohamed Fakhri",
+   "bd": "1999-03-04",
+   "team": "مصر",
+   "src": "en.wikipedia.org/wiki/Mohamed_Fakhri",
+   "at": "2026-12-08"
+  },
   "79526": {
    "n": "Anderson Ceará",
    "bd": "1999-05-21",
@@ -4032,6 +4249,13 @@
    "team": "بلجيكا",
    "src": "en.wikipedia.org/wiki/Senne_Lammens",
    "at": "2026-12-05"
+  },
+  "80015": {
+   "n": "Ilya Zabarnyi",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
   },
   "80026": {
    "n": "Nicolas Kocik",
@@ -4446,6 +4670,13 @@
    "src": "en.wikipedia.org/wiki/James_Trafford",
    "at": "2026-12-05"
   },
+  "83180": {
+   "n": "Hossam Ghanem",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
   "83246": {
    "n": "Tatsuhiro Sakamoto",
    "bd": "1996-10-22",
@@ -4642,6 +4873,20 @@
    "src": null,
    "at": "2026-12-08"
   },
+  "85918": {
+   "n": "Mido Mostafa",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
+  "85997": {
+   "n": "Sobhi Soliman",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
   "86016": {
    "n": "Mohamed Camacho",
    "bd": null,
@@ -4683,6 +4928,13 @@
    "team": "إسبانيا",
    "src": "en.wikipedia.org/wiki/Nico_Williams",
    "at": "2026-12-06"
+  },
+  "86852": {
+   "n": "Mostafa Ibrahim",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
   },
   "86862": {
    "n": "Serdar Saatçı",
@@ -4844,6 +5096,13 @@
    "team": "إسبانيا",
    "src": "en.wikipedia.org/wiki/Jon_Ander_Olasagasti",
    "at": "2026-12-05"
+  },
+  "91538": {
+   "n": "Han-beom Lee",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
   },
   "91699": {
    "n": "Tarik Muharemović",
@@ -5132,6 +5391,13 @@
    "src": null,
    "at": "2026-12-06"
   },
+  "100838": {
+   "n": "Sam Beukema",
+   "bd": "1998-11-17",
+   "team": "هولندا",
+   "src": "en.wikipedia.org/wiki/Sam_Beukema",
+   "at": "2026-12-08"
+  },
   "100857": {
    "n": "Robin Roefs",
    "bd": "2003-01-17",
@@ -5314,6 +5580,13 @@
    "src": null,
    "at": "2026-12-08"
   },
+  "104249": {
+   "n": "Maghnes Akliouche",
+   "bd": "2002-02-25",
+   "team": "فرنسا",
+   "src": "en.wikipedia.org/wiki/Maghnes_Akliouche",
+   "at": "2026-12-08"
+  },
   "104297": {
    "n": "Saber El Shimi",
    "bd": null,
@@ -5327,6 +5600,13 @@
    "team": "فرنسا",
    "src": "en.wikipedia.org/wiki/Logan_Costa",
    "at": "2026-12-05"
+  },
+  "104545": {
+   "n": "Abdelrahman Samir",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
   },
   "104609": {
    "n": "Adam Obert",
@@ -5524,6 +5804,20 @@
    "src": null,
    "at": "2026-12-08"
   },
+  "106592": {
+   "n": "Mohamed El Maghraby",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
+  "106625": {
+   "n": "Emad Mayhoub",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
   "106796": {
    "n": "Adam Wharton",
    "bd": "2004-02-06",
@@ -5572,6 +5866,13 @@
    "team": "فرنسا",
    "src": "en.wikipedia.org/wiki/Jeanu%C3%ABl_Belocian",
    "at": "2026-12-05"
+  },
+  "110026": {
+   "n": "Tom Bischof",
+   "bd": "2005-06-28",
+   "team": "ألمانيا",
+   "src": "en.wikipedia.org/wiki/Tom_Bischof",
+   "at": "2026-12-08"
   },
   "110111": {
    "n": "Trai Hume",
@@ -5643,6 +5944,13 @@
    "src": "en.wikipedia.org/wiki/Cher_Ndour",
    "at": "2026-12-07"
   },
+  "110963": {
+   "n": "Mohamed El Nahas",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
   "111051": {
    "n": "Junior Olaitan",
    "bd": "2002-05-09",
@@ -5691,6 +5999,13 @@
    "team": "إيطاليا",
    "src": "en.wikipedia.org/wiki/Giovanni_Fabbian",
    "at": "2026-12-06"
+  },
+  "113369": {
+   "n": "Marwan Otaka",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
   },
   "113414": {
    "n": "Brooke Norton-Cuffy",
@@ -5895,6 +6210,13 @@
    "src": "en.wikipedia.org/wiki/Reda_Belahyane",
    "at": "2026-12-06"
   },
+  "117582": {
+   "n": "Ahmed Nader Hawash",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
   "117602": {
    "n": "Dembo Sylla",
    "bd": "2002-11-10",
@@ -5978,6 +6300,34 @@
    "team": "الدنمارك",
    "src": "en.wikipedia.org/wiki/Sebastian_Otoa",
    "at": "2026-12-06"
+  },
+  "121492": {
+   "n": "Ahmed Belhadji",
+   "bd": "1997-11-16",
+   "team": "المغرب",
+   "src": "en.wikipedia.org/wiki/Ahmed_Belhadji",
+   "at": "2026-12-08"
+  },
+  "121801": {
+   "n": "Amr Kalawa",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
+  "122012": {
+   "n": "Islam Abdallah",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
+  "122472": {
+   "n": "Mohamed Hamdi Ibrahim",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
   },
   "123218": {
    "n": "Kaique Pereira",
@@ -6125,6 +6475,13 @@
    "team": "الولايات المتحدة",
    "src": "en.wikipedia.org/wiki/Benjamin_Cremaschi",
    "at": "2026-12-06"
+  },
+  "125698": {
+   "n": "Seif Elkhashab",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
   },
   "125807": {
    "n": "Kassoum Ouattara",
@@ -6525,6 +6882,13 @@
    "src": null,
    "at": "2026-12-08"
   },
+  "140052": {
+   "n": "Youssry Wahid",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
   "140669": {
    "n": "Nobel Mendy",
    "bd": "2004-09-03",
@@ -6805,6 +7169,13 @@
    "src": "en.wikipedia.org/wiki/Esteban_Lepaul",
    "at": "2026-12-06"
   },
+  "151696": {
+   "n": "Nour Alaa",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
   "152287": {
    "n": "Yassir Zabiri",
    "bd": "2005-02-23",
@@ -6832,6 +7203,13 @@
    "team": "الدنمارك",
    "src": "en.wikipedia.org/wiki/Noah_Nartey",
    "at": "2026-12-06"
+  },
+  "152811": {
+   "n": "Cheveyo Tsawa",
+   "bd": "2006-12-09",
+   "team": "سويسرا",
+   "src": "en.wikipedia.org/wiki/Cheveyo_Tsawa",
+   "at": "2026-12-08"
   },
   "153703": {
    "n": "Alex Freeman",
@@ -7036,6 +7414,13 @@
    "src": null,
    "at": "2026-12-06"
   },
+  "177975": {
+   "n": "Ibrahim Mbaye",
+   "bd": "2008-01-24",
+   "team": "فرنسا",
+   "src": "en.wikipedia.org/wiki/Ibrahim_Mbaye",
+   "at": "2026-12-08"
+  },
   "178013": {
    "n": "Peio Canales",
    "bd": "2005-01-17",
@@ -7218,6 +7603,13 @@
    "src": "en.wikipedia.org/wiki/Saba_Kharebashvili",
    "at": "2026-12-05"
   },
+  "194685": {
+   "n": "Eduardo Felicíssimo",
+   "bd": "2007-01-08",
+   "team": "البرتغال",
+   "src": "en.wikipedia.org/wiki/Eduardo_Felic%C3%ADssimo",
+   "at": "2026-12-08"
+  },
   "195500": {
    "n": "Alessandro Romano",
    "bd": null,
@@ -7323,6 +7715,13 @@
    "src": "en.wikipedia.org/wiki/Prosper_Peter",
    "at": "2026-12-05"
   },
+  "203914": {
+   "n": "Hamed Abdallah",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
   "203973": {
    "n": "Ángel Recio",
    "bd": "2003-01-05",
@@ -7388,6 +7787,13 @@
   },
   "217834": {
    "n": "Youssef Oya",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
+  "218244": {
+   "n": "Mohamed Abdelbasir Sharkia",
    "bd": null,
    "team": null,
    "src": null,
@@ -7575,6 +7981,13 @@
    "src": null,
    "at": "2026-12-06"
   },
+  "232442": {
+   "n": "Oskar Kubiak",
+   "bd": "2006-09-25",
+   "team": "بولندا",
+   "src": "en.wikipedia.org/wiki/Oskar_Kubiak",
+   "at": "2026-12-08"
+  },
   "232571": {
    "n": "Mubarak Suleiman",
    "bd": "2007-04-13",
@@ -7638,6 +8051,13 @@
    "src": "en.wikipedia.org/wiki/Gnangoro_Bouare",
    "at": "2026-12-05"
   },
+  "244753": {
+   "n": "Mazen Osama",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-08"
+  },
   "244795": {
    "n": "Mezian Mesloub",
    "bd": "2009-11-08",
@@ -7674,5 +8094,5 @@
    "at": "2026-12-06"
   }
  },
- "count": 1096
+ "count": 1156
 }
