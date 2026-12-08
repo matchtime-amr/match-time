@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T04:19:15Z",
+ "generated": "2026-12-08T10:12:42Z",
  "players": {
   "62": {
    "n": "Luka Modrić",
@@ -2738,6 +2738,13 @@
    "src": "en.wikipedia.org/wiki/Elia_Caprile",
    "at": "2026-12-07"
   },
+  "64027": {
+   "n": "Rodrigo Zalazar",
+   "bd": "1999-08-12",
+   "team": "الأوروغواي",
+   "src": "en.wikipedia.org/wiki/Rodrigo_Zalazar",
+   "at": "2026-12-08"
+  },
   "64235": {
    "n": "Ryan Giles",
    "bd": "2000-01-26",
@@ -5216,6 +5223,13 @@
    "src": null,
    "at": "2026-12-06"
   },
+  "105315": {
+   "n": "Gonçalo Borges",
+   "bd": "2001-03-29",
+   "team": "البرتغال",
+   "src": "en.wikipedia.org/wiki/Gon%C3%A7alo_Borges",
+   "at": "2026-12-08"
+  },
   "105356": {
    "n": "Freddie Potts",
    "bd": "2003-09-12",
@@ -6329,6 +6343,13 @@
    "src": "en.wikipedia.org/wiki/Patrick_Beach",
    "at": "2026-12-06"
   },
+  "140976": {
+   "n": "Nacho Ferri",
+   "bd": "2004-10-05",
+   "team": "إسبانيا",
+   "src": "en.wikipedia.org/wiki/Nacho_Ferri",
+   "at": "2026-12-08"
+  },
   "141023": {
    "n": "Noah Edjouma",
    "bd": "2005-10-04",
@@ -6642,6 +6663,13 @@
    "bd": "2005-03-28",
    "team": "بلجيكا",
    "src": "en.wikipedia.org/wiki/Joaquin_Seys",
+   "at": "2026-12-08"
+  },
+  "156832": {
+   "n": "Ibrahima Ba (footballer, born 1984)",
+   "bd": "1984-11-23",
+   "team": "السنغال",
+   "src": "en.wikipedia.org/wiki/Ibrahima_Ba_(footballer%2C_born_1984)",
    "at": "2026-12-08"
   },
   "156924": {
@@ -7120,6 +7148,13 @@
    "src": "en.wikipedia.org/wiki/Nacho_P%C3%A9rez",
    "at": "2026-12-05"
   },
+  "219199": {
+   "n": "Flávio Gonçalves",
+   "bd": "2007-05-30",
+   "team": "البرتغال",
+   "src": "en.wikipedia.org/wiki/Fl%C3%A1vio_Gon%C3%A7alves",
+   "at": "2026-12-08"
+  },
   "221868": {
    "n": "Noah Saviolo",
    "bd": "2004-03-07",
@@ -7324,5 +7359,5 @@
    "at": "2026-12-06"
   }
  },
- "count": 1046
+ "count": 1051
 }
