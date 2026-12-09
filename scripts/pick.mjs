@@ -24,6 +24,8 @@ const teamHitA = (m, set) => { const p = [...prim(m.ae), ...primAr(m.aa || '')];
 
 const BAD = /classic|best of|top \d|top goals|preview|press conference|\blive\b|training|inside|fantasy|fpl|reaction|interview|trailer|promo|build-?up|lineups?|behind the scenes|mic'?d|fifa|efootball|ea fc|simulation|prediction|watch ?along|full match|post-?match|analysis|مؤتمر|تحليل|توقعات|بث مباشر|رده فعل|رد فعل|ردود فعل|primavera|\bu-?(1\d|2[0-3])\b|youth|women|femenin|femminile|academy|reserves|\b(19|20)(0\d|1\d|2[0-5])\b|\d\d\/\d\d\/(19|20)(0\d|1\d|2[0-5])/i;
 const OFFICIAL = /ON Sport|ON TV|Premier League|LALIGA|La Liga|Serie A|Bundesliga|Ligue 1|Saudi Pro League|\bSPL\b|S\u00fcper Lig|UEFA|TFF|DFB|FIFA|Eredivisie|Liga Portugal|MLS|CONMEBOL|CONCACAF|CAF|AFC|الدوري|رابطة|الكأس|Egyptian Pro League|\bORA\b/i;
+// Permanently blocked channels: geo-blocked in Egypt or reported as not playing. A channel that blocks ONCE goes here for good.
+const BLOCKED = /beIN/i;
 const AGG = /highlights? (hd|zone|hub|tv|channel|world|city)|goals? (zone|tv|hub|show)|football (highlights|zone|tv|world|mania|daily)|sport ?hd|sports? (zone|hub|tv|world)|best ?goals|كل الاهداف|ملخصات|كوره (عربيه|مصر)|re-?upload|archive|fans?|army|compilation/i;
 const ageMs = s => { s = s || ''; const n = (re) => { const m = s.match(re); return m ? parseInt(m[1], 10) : null; };
   if (/year|month|week|سنة|سنوات|شهر|أشهر|اسابيع|أسابيع|أسبوع/.test(s)) return 1e12;
@@ -42,6 +44,7 @@ function candidates(m, kind) {
   const out = [];
   for (const r of results.filter(r => String(r.id) === String(m.id))) for (const v of (r.res || [])) {
     if (!v || !v.v || out.some(c => c.v === v.v)) continue;
+    if (BLOCKED.test(v.ch || '')) continue;
     if (BAD.test(v.t || '')) continue;
     if (kind === 'highlights' && isGoalsTitle(v.t || '')) continue;
     const set = titleToks(v.t || '');
