@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T04:21:11Z",
+ "generated": "2026-12-09T04:45:19Z",
  "items": [
   {
    "v": "gonVMUkJx6c",
@@ -64,6 +64,30 @@
    "ch": "LALIGA"
   },
   {
+   "v": "8aGlHRVV4eM",
+   "t": "Ceramica Cleopatra 0-0 Al Mokawloon Al Arab highlights",
+   "p": "2026-12-08T22:44:35.573Z",
+   "ch": "kora plus",
+   "o": "ملخص مباراة | سيراميكا كليوباترا 0-0 المقاولون العرب | الجولة الـ 10 | الدوري المصري 2026/2027",
+   "m": 1
+  },
+  {
+   "v": "eT48jd1om2s",
+   "t": "FC Barcelona 2-1 Manchester City highlights",
+   "p": "2026-12-08T22:44:35.573Z",
+   "ch": "Kora 3ala el mashy",
+   "o": "ملخص وأهداف مباراة برشلونة ضد مانشستر سيتي 2-1 | دوري أبطال أوروبا",
+   "m": 1
+  },
+  {
+   "v": "u91Cbbo5U8I",
+   "t": "El Geish 1-1 Wadi Degla highlights",
+   "p": "2026-12-08T21:44:35.573Z",
+   "ch": "kora plus",
+   "o": "ملخص مباراة | طلائع الجيش 1-1 وادي دجلة | الجولة الـ 10 | الدوري المصري 2026/2027",
+   "m": 1
+  },
+  {
    "v": "YvbZVTc8vqI",
    "t": "Al Ittehad 2-2 ENPPI highlights",
    "p": "2026-12-08T21:21:08.817Z",
@@ -84,6 +108,14 @@
    "t": "Mucho aura de LAMINE YAMAL",
    "p": "2026-12-08T21:00:24+00:00",
    "ch": "LALIGA"
+  },
+  {
+   "v": "ZpH78DCtCug",
+   "t": "National Bank Of Egypt 3-0 El Gounah highlights",
+   "p": "2026-12-08T20:44:35.573Z",
+   "ch": "kora plus",
+   "o": "ملخص مباراة | البنك الأهلي 3-0 الجونة | الجولة الـ 10 | الدوري المصري 2026/2027",
+   "m": 1
   },
   {
    "v": "6G3rkB_kUQE",
@@ -2345,8 +2377,7 @@
    "ae": "PSG",
    "hs": 0,
    "as": 2,
-   "t": 1796413500000,
-   "highlights_video": "mad4IYsKwwM"
+   "t": 1796413500000
   },
   "4735184": {
    "he": "Strasbourg",
@@ -2437,7 +2468,6 @@
    "hs": 3,
    "as": 1,
    "t": 1796488500000,
-   "highlights_video": "pPt306fIssc",
    "short_video": "iQ2QuljtRi8"
   },
   "4741966": {
@@ -2464,7 +2494,6 @@
    "hs": 3,
    "as": 0,
    "t": 1796473800000,
-   "highlights_video": "5FDZHrlV1FE",
    "short_video": "rnMOttMTmdw"
   },
   "4741969": {
@@ -2473,7 +2502,6 @@
    "hs": 1,
    "as": 1,
    "t": 1796500800000,
-   "highlights_video": "_QTeijzAHZY",
    "short_video": "94TqYRh3eEU"
   },
   "4741970": {
@@ -2491,7 +2519,6 @@
    "hs": 0,
    "as": 2,
    "t": 1796482800000,
-   "highlights_video": "yHvynnuTHvM",
    "short_video": "AxuvzuP3k_E"
   },
   "4741972": {
@@ -2500,7 +2527,6 @@
    "hs": 1,
    "as": 1,
    "t": 1796328000000,
-   "highlights_video": "UgZQ4M-8Hzs",
    "short_video": "OCzxxniQ1Zw"
   },
   "4741973": {
@@ -2509,7 +2535,6 @@
    "hs": 2,
    "as": 1,
    "t": 1796242500000,
-   "highlights_video": "zMOBtZR2how",
    "short_video": "_9duuMzxpaU"
   },
   "4741974": {
@@ -2554,7 +2579,6 @@
    "hs": 1,
    "as": 1,
    "t": 1796242500000,
-   "highlights_video": "GF39z8PEKdI",
    "short_video": "mdFdSCTAmGM"
   },
   "4741980": {
@@ -2581,7 +2605,6 @@
    "hs": 2,
    "as": 1,
    "t": 1796243400000,
-   "highlights_video": "X0Uklv5mSIc",
    "short_video": "lajmOdxotDQ"
   },
   "4750685": {
@@ -2643,7 +2666,6 @@
    "hs": 4,
    "as": 1,
    "t": 1796500800000,
-   "highlights_video": "WL_V9Y7U3z0",
    "short_video": "xNidC3u8yLw"
   },
   "4750769": {
@@ -2688,7 +2710,6 @@
    "hs": 5,
    "as": 2,
    "t": 1796574600000,
-   "highlights_video": "kIeXoJlHHGY",
    "short_video": "6uzznwsFAYw"
   },
   "4755320": {
@@ -2754,7 +2775,6 @@
    "hs": 2,
    "as": 2,
    "t": 1796553000000,
-   "highlights_video": "Pvf6pOPplDQ",
    "short_video": "2KtKYwFo9iw"
   },
   "4763725": {
@@ -2762,24 +2782,21 @@
    "ae": "Rizespor",
    "hs": 3,
    "as": 2,
-   "t": 1796403600000,
-   "highlights_video": "BVZtPvpMP6c"
+   "t": 1796403600000
   },
   "4763726": {
    "he": "Konyaspor",
    "ae": "Gaziantep FK",
    "hs": 2,
    "as": 0,
-   "t": 1796466600000,
-   "highlights_video": "C-exYOdT6uQ"
+   "t": 1796466600000
   },
   "4763727": {
    "he": "Genclerbirligi",
    "ae": "Eyupspor",
    "hs": 0,
    "as": 0,
-   "t": 1796562000000,
-   "highlights_video": "jYkWEB5J5to"
+   "t": 1796562000000
   },
   "4763728": {
    "he": "Başakşehir",
@@ -2787,7 +2804,6 @@
    "hs": 2,
    "as": 2,
    "t": 1796486400000,
-   "highlights_video": "nlL_O7eHbew",
    "short_video": "pcCvnxV3WoM"
   },
   "4763729": {
@@ -2795,16 +2811,14 @@
    "ae": "Alanyaspor",
    "hs": 1,
    "as": 1,
-   "t": 1796475600000,
-   "highlights_video": "EElUVvEds9k"
+   "t": 1796475600000
   },
   "4763730": {
    "he": "Kasimpasa",
    "ae": "Goztepe",
    "hs": 1,
    "as": 1,
-   "t": 1796662800000,
-   "highlights_video": "nNI6V7pZblY"
+   "t": 1796662800000
   },
   "4763731": {
    "he": "Trabzonspor",
@@ -2812,7 +2826,6 @@
    "hs": 3,
    "as": 0,
    "t": 1796572800000,
-   "highlights_video": "MTO6g_N4Z3o",
    "short_video": "dE0mb0usYDA"
   },
   "4764333": {
@@ -2821,7 +2834,6 @@
    "hs": 6,
    "as": 2,
    "t": 1796562000000,
-   "highlights_video": "uVHW1erWf5E",
    "short_video": "zTLB98vdA44"
   },
   "4789411": {
@@ -2941,56 +2953,49 @@
    "ae": "Slavia Praha",
    "hs": 3,
    "as": 5,
-   "t": 1796760000000,
-   "highlights_video": "3ByI9o8ULz8"
+   "t": 1796760000000
   },
   "4828405": {
    "he": "FC Barcelona",
    "ae": "Manchester City",
    "hs": 2,
    "as": 1,
-   "t": 1796760000000,
-   "highlights_video": "QJHNzikauPg"
+   "t": 1796760000000
   },
   "4828406": {
    "he": "Aston Villa",
    "ae": "PSG",
    "hs": 1,
    "as": 1,
-   "t": 1796760000000,
-   "highlights_video": "kCkyhrfN3LA"
+   "t": 1796760000000
   },
   "4828407": {
    "he": "Napoli",
    "ae": "Club Brugge",
    "hs": 2,
    "as": 1,
-   "t": 1796760000000,
-   "highlights_video": "PzGYyH_6sBA"
+   "t": 1796760000000
   },
   "4828408": {
    "he": "Manchester United",
    "ae": "RB Leipzig",
    "hs": 1,
    "as": 1,
-   "t": 1796760000000,
-   "highlights_video": "gonVMUkJx6c"
+   "t": 1796760000000
   },
   "4828409": {
    "he": "AS Roma",
    "ae": "Sporting CP",
    "hs": 0,
    "as": 0,
-   "t": 1796760000000,
-   "highlights_video": "MLTe1DD4QRM"
+   "t": 1796760000000
   },
   "4828410": {
    "he": "AEK Athens",
    "ae": "Galatasaray",
    "hs": 3,
    "as": 3,
-   "t": 1796760000000,
-   "highlights_video": "koeQ7BeRvy8"
+   "t": 1796760000000
   },
   "4828411": {
    "he": "Viking",
@@ -3004,8 +3009,7 @@
    "ae": "Sabah",
    "hs": 4,
    "as": 2,
-   "t": 1796751900000,
-   "highlights_video": "YsoSkot94rU"
+   "t": 1796751900000
   },
   "4881765": {
    "he": "Abha Club",
