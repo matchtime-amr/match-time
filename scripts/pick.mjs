@@ -23,7 +23,7 @@ const teamHit = (m, set) => { const p = [...prim(m.he), ...primAr(m.ha || '')]; 
 const teamHitA = (m, set) => { const p = [...prim(m.ae), ...primAr(m.aa || '')]; return p.some(x => near(x, set)); };
 
 const BAD = /classic|best of|top \d|top goals|preview|press conference|\blive\b|training|inside|fantasy|fpl|reaction|interview|trailer|promo|build-?up|lineups?|behind the scenes|mic'?d|fifa|efootball|ea fc|simulation|prediction|watch ?along|full match|post-?match|analysis|مؤتمر|تحليل|توقعات|بث مباشر|رده فعل|رد فعل|ردود فعل|primavera|\bu-?(1\d|2[0-3])\b|youth|women|femenin|femminile|academy|reserves|\b(19|20)(0\d|1\d|2[0-5])\b|\d\d\/\d\d\/(19|20)(0\d|1\d|2[0-5])/i;
-const OFFICIAL = /beIN|ON Sport|ON TV|Sky Sport|DAZN|ESPN|CBS|Canal\+|RMC|SSC|Thmanyah|ثمانية|الدوري|رابطة|Premier League|LALIGA|La Liga|Serie A|Bundesliga|Ligue 1|Saudi Pro League|SPL|Süper Lig|UEFA|Amazon|Optus|NBC|Paramount|Movistar|Sport TV|S Sport|TFF|BBC|DFB|FIFA|TNT Sports|Fox Sports|Telemundo|TF1|M6|ARD|ZDF|Sport1|الكأس|قنوات|MBC|شاهد|Abu Dhabi Sports|Dubai Sports|Sharjah Sports|Al Kass/i;
+const OFFICIAL = /ON Sport|ON TV|Premier League|LALIGA|La Liga|Serie A|Bundesliga|Ligue 1|Saudi Pro League|\bSPL\b|S\u00fcper Lig|UEFA|TFF|DFB|FIFA|Eredivisie|Liga Portugal|MLS|CONMEBOL|CONCACAF|CAF|AFC|الدوري|رابطة|الكأس|Egyptian Pro League|\bORA\b/i;
 const AGG = /highlights? (hd|zone|hub|tv|channel|world|city)|goals? (zone|tv|hub|show)|football (highlights|zone|tv|world|mania|daily)|sport ?hd|sports? (zone|hub|tv|world)|best ?goals|كل الاهداف|ملخصات|كوره (عربيه|مصر)|re-?upload|archive|fans?|army|compilation/i;
 const ageMs = s => { s = s || ''; const n = (re) => { const m = s.match(re); return m ? parseInt(m[1], 10) : null; };
   if (/year|month|week|سنة|سنوات|شهر|أشهر|اسابيع|أسابيع|أسبوع/.test(s)) return 1e12;
@@ -57,12 +57,11 @@ function candidates(m, kind) {
         if (!(hExtra && aExtra)) continue;
       }
     }
-    // Score in the title must match when present. When absent, only an official beIN SPORTS video is allowed
-    // (beIN's Arabic highlight titles never carry the score); the +/-12h publish window below is then the guard.
+    // STRICT: the score must be in the title and must match this match (either order).
     const sc = (v.t || '').match(/(?<!\d)(\d{1,2})\s*[-–:\/]\s*(\d{1,2})(?!\d)/);
-    if (sc) { const a = +sc[1], b = +sc[2]; if (!((a === m.hs && b === m.as) || (a === m.as && b === m.hs))) continue; }
-    else if (!/beIN/i.test(v.ch || '')) continue;
-    const scoreOk = sc ? 2 : 0;
+    if (!sc) continue;
+    { const a = +sc[1], b = +sc[2]; if (!((a === m.hs && b === m.as) || (a === m.as && b === m.hs))) continue; }
+    const scoreOk = 2;
     const d = dsec(v.dur); if (d < 45 || d > 1800) continue;
     const pubAt = now - ageMs(v.pub); if (pubAt < m.t - 12 * 3600e3 || pubAt > m.t + 12 * 3600e3) continue;
     const ct = LAT(v.ch || '').flatMap(x => [ALIAS[x] || x]);
