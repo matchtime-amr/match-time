@@ -17,7 +17,6 @@ const TABLE = [
   [ES, '10850 أفقي', ['', 'XTRA 2', 'XTRA 5', 'XTRA 6', 'XTRA 8', 'MAX 3', 'MAX 4', 'MAX 5']],
   [ES, '11310 أفقي', ['4K']],
 ];
-const BANNED_CH = /beIN/i; // beIN SPORTS محجوب في مصر وممنوع نهائياً - قنواته بتتشال قبل النشر
 const key = (name) => name.replace(/^beIN\s*(SPORTS)?\s*/i, '').trim().toUpperCase().replace(/^(EN|FR)\s*(\d)$/, '$2 $1');
 function satFor(name) {
   const k = key(name);
@@ -67,13 +66,11 @@ for (const g of ar) {
   const e = enById.get(g.id); if (!e) continue;
   for (const v of byMatch.values()) {
     if (same(e.homeCompetitor.name, v.home) && same(e.awayCompetitor.name, v.away)) {
-      const chs = [...v.chans].filter(n => !BANNED_CH.test(n)).map(n => ({
+      const chs = [...v.chans].map(n => ({
         n, enc: 'enc', lbl: 'مشفرة · Irdeto', sat: satFor(n),
         unv: /4K|EN|FR/i.test(n) && !/^beIN SPORTS \d$/.test(n),
       }));
-      fixtures[`${g.competitionId}|${g.homeCompetitor.name}|${g.awayCompetitor.name}`] = chs.length
-        ? { src: 'official', from: 'جدول beIN الرسمي', chs }
-        : { src: null, from: null, chs: [] };
+      fixtures[`${g.competitionId}|${g.homeCompetitor.name}|${g.awayCompetitor.name}`] = { src: 'official', from: 'جدول beIN الرسمي', chs };
     }
   }
 }
