@@ -6,16 +6,21 @@ const hlFile = process.argv[3] || 'highlights.json';
 const hl = JSON.parse(fs.readFileSync(hlFile, 'utf8'));
 hl.matches = hl.matches || {}; hl.items = hl.items || [];
 
-const LAT = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim().split(' ').filter(Boolean);
-const ARN = s => String(s || '').replace(/[\u064B-\u0652\u0670\u0640]/g, '').replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[^\u0600-\u06FF0-9]+/g, ' ').trim().split(' ').filter(Boolean);
+const TRMAP = { '\u0131': 'i', '\u0130': 'i', '\u015f': 's', '\u011f': 'g', '\u00e7': 'c', '\u00f6': 'o', '\u00fc': 'u' };
+const LAT = s => String(s || '').toLowerCase().replace(/[\u0131\u0130\u015f\u011f\u00e7\u00f6\u00fc]/g, c => TRMAP[c]).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim().split(' ').filter(Boolean);
+const ARN = s => String(s || '').replace(/[\u064B-\u0652\u0670\u0640]/g, '').replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[^\u0600-\u06FF0-9]+/g, ' ').trim().split(' ').filter(Boolean).map(x => (x.length > 3 && x[0] === '\u0648' && x !== '\u0648\u0627\u062f\u064a') ? x.slice(1) : x).map(x => ARALIAS[x] || x);
 const ALIAS = { man: 'manchester', manchester: 'manchester', utd: 'united', united: 'united', spurs: 'tottenham', tottenham: 'tottenham', munchen: 'munchen', munich: 'munchen', psg: 'paris', paris: 'paris', internazionale: 'inter', inter: 'inter', koln: 'koln', cologne: 'koln', gladbach: 'gladbach', monchengladbach: 'gladbach', sociedad: 'sociedad', madrid: 'madrid' };
+const ARALIAS = { 'لايبتسيغ': 'لايبزيج', 'لايبزج': 'لايبزيج', 'لايبزغ': 'لايبزيج', 'بروخ': 'بروج', 'ميونيخ': 'ميونخ', 'سبورتينغ': 'سبورتنج', 'غلطه': 'جلطه', 'غلطة': 'جلطة', 'ايندهوفن': 'آيندهوفن', 'بورتو': 'بورتو', 'سلافيا': 'سلافيا', 'براج': 'براغ', 'براغ': 'براغ' };
 const GEN = new Set(['fc', 'cf', 'ac', 'as', 'sc', 'afc', 'sv', 'fsv', 'vfl', 'vfb', 'de', 'la', 'el', 'the', 'club', 'calcio', 'sad', 'ud', 'rc', 'us', 'ss', 'ssc', 'sporting', 'atletico', 'sport', 'sports', 'team', 'official', 'channel', 'tv', 'hd']);
 const ARSTOP = new Set(['نادي', 'فريق', 'مباراه', 'ملخص', 'اهداف', 'هدف', 'كاس', 'الدوري', 'الجوله', 'ضد', 'و', 'في', 'علي', 'من', 'رسمي', 'الرسمي', 'قناه', 'بث', 'مباشر']);
 const prim = s => { const t = LAT(s).flatMap(x => [ALIAS[x] || x]).filter(x => x.length >= 3 && !GEN.has(x) && !/^\d+$/.test(x)); return [...new Set(t)]; };
 const primAr = s => [...new Set(ARN(s).map(x => x.replace(/^ال/, '')).filter(x => x.length >= 3 && !ARSTOP.has(x)))];
 const titleToks = t => new Set([...LAT(t).flatMap(x => [ALIAS[x] || x]), ...ARN(t).map(x => x.replace(/^ال/, ''))]);
-const teamHit = (m, set) => { const p = [...prim(m.he), ...primAr(m.ha || '')]; return p.some(x => set.has(x)); };
-const teamHitA = (m, set) => { const p = [...prim(m.ae), ...primAr(m.aa || '')]; return p.some(x => set.has(x)); };
+const lev = (a, b) => { const dp = Array.from({length: a.length + 1}, (_, i) => [i, ...Array(b.length).fill(0)]); for (let j = 0; j <= b.length; j++) dp[0][j] = j; for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) dp[i][j] = Math.min(dp[i-1][j] + 1, dp[i][j-1] + 1, dp[i-1][j-1] + (a[i-1] === b[j-1] ? 0 : 1)); return dp[a.length][b.length]; };
+// A token counts as present when it is in the title, or differs from a title token by one character (Gounah/Gouna, Brugge/Bruges...).
+const near = (tok, set) => set.has(tok) || [...set].some(x => tok.length >= 5 && x.length >= 5 && lev(x, tok) <= 1);
+const teamHit = (m, set) => { const p = [...prim(m.he), ...primAr(m.ha || '')]; return p.some(x => near(x, set)); };
+const teamHitA = (m, set) => { const p = [...prim(m.ae), ...primAr(m.aa || '')]; return p.some(x => near(x, set)); };
 
 const BAD = /classic|best of|top \d|top goals|preview|press conference|\blive\b|training|inside|fantasy|fpl|reaction|interview|trailer|promo|build-?up|lineups?|behind the scenes|mic'?d|fifa|efootball|ea fc|simulation|prediction|watch ?along|full match|post-?match|analysis|مؤتمر|تحليل|توقعات|بث مباشر|رده فعل|رد فعل|ردود فعل|primavera|\bu-?(1\d|2[0-3])\b|youth|women|femenin|femminile|academy|reserves|\b(19|20)(0\d|1\d|2[0-5])\b|\d\d\/\d\d\/(19|20)(0\d|1\d|2[0-5])/i;
 const OFFICIAL = /beIN|Sky Sport|DAZN|ESPN|CBS|Canal\+|RMC|SSC|Thmanyah|ثمانية|الدوري|رابطة|Premier League|LALIGA|La Liga|Serie A|Bundesliga|Ligue 1|Saudi Pro League|SPL|Süper Lig|UEFA|Amazon|Optus|NBC|Paramount|Movistar|Sport TV|S Sport|TFF|BBC|DFB|FIFA|TNT Sports|Fox Sports|Telemundo|TF1|M6|ARD|ZDF|Sport1|الكأس|قنوات|MBC|شاهد|Abu Dhabi Sports|Dubai Sports|Sharjah Sports|Al Kass/i;
@@ -52,13 +57,14 @@ function candidates(m, kind) {
         if (!(hExtra && aExtra)) continue;
       }
     }
-    // STRICT: score must be in the title and must match this match (either order).
-    const sc = (v.t || '').match(/(\d+)\s*[-–:]\s*(\d+)/);
-    if (!sc) continue;
-    { const a = +sc[1], b = +sc[2]; if (!((a === m.hs && b === m.as) || (a === m.as && b === m.hs))) continue; }
-    const scoreOk = 2;
+    // Score in the title must match when present. When absent, only an official beIN SPORTS video is allowed
+    // (beIN's Arabic highlight titles never carry the score); the +/-12h publish window below is then the guard.
+    const sc = (v.t || '').match(/(?<!\d)(\d{1,2})\s*[-–:\/]\s*(\d{1,2})(?!\d)/);
+    if (sc) { const a = +sc[1], b = +sc[2]; if (!((a === m.hs && b === m.as) || (a === m.as && b === m.hs))) continue; }
+    else if (!/beIN/i.test(v.ch || '')) continue;
+    const scoreOk = sc ? 2 : 0;
     const d = dsec(v.dur); if (d < 45 || d > 1800) continue;
-    const pubAt = now - ageMs(v.pub); if (pubAt < m.t - 12 * 3600e3) continue;
+    const pubAt = now - ageMs(v.pub); if (pubAt < m.t - 12 * 3600e3 || pubAt > m.t + 12 * 3600e3) continue;
     const ct = LAT(v.ch || '').flatMap(x => [ALIAS[x] || x]);
     const ctAr = ARN(v.ch || '').map(x => x.replace(/^ال/, ''));
     const chanSet = new Set([...ct, ...ctAr]);
