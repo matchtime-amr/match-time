@@ -3,9 +3,24 @@
  "day": "2026-12-09",
  "fixtures": {
   "572|سلوفان براتيسلافا|شاختار دونيتسك": {
-   "src": null,
-   "from": null,
-   "chs": [],
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 5",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 12245 رأسي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    },
+    {
+     "n": "beIN SPORTS EN 2",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "سهيل سات 26 شرق · 11390 رأسي · 27500 · 2/3",
+     "unv": true
+    }
+   ],
    "commentator": "نوفل باشي",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "572",
@@ -27,9 +42,24 @@
    }
   },
   "572|ريال بيتيس|كومو": {
-   "src": null,
-   "from": null,
-   "chs": [],
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 4",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11054 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 11390 رأسي · 27500 · 2/3",
+     "unv": false
+    },
+    {
+     "n": "beIN SPORTS EN 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "سهيل سات 26 شرق · 10850 رأسي · 27500 · 2/3",
+     "unv": true
+    }
+   ],
    "commentator": "علي محمد علي",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "572",
@@ -51,9 +81,17 @@
    }
   },
   "572|شتوتجارت|ليل": {
-   "src": null,
-   "from": null,
-   "chs": [],
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 6",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11054 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 11390 رأسي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
    "commentator": "جواد بدة",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "572",
@@ -75,9 +113,17 @@
    }
   },
   "572|آيندهوفن|أتلتيكو مدريد": {
-   "src": null,
-   "from": null,
-   "chs": [],
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 5",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 12245 رأسي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
    "commentator": "محمد بركات",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "572",
@@ -99,9 +145,31 @@
    }
   },
   "572|أرسنال|ريال مدريد": {
-   "src": null,
-   "from": null,
-   "chs": [],
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11013 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    },
+    {
+     "n": "beIN SPORTS EN 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "سهيل سات 26 شرق · 10850 رأسي · 27500 · 2/3",
+     "unv": true
+    },
+    {
+     "n": "beIN SPORTS FR 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "سهيل سات 26 شرق · 11390 رأسي · 27500 · 2/3",
+     "unv": true
+    }
+   ],
    "commentator": "عصام الشوالي",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "572",
@@ -123,9 +191,17 @@
    }
   },
   "572|بوروسيا دورتموند|إنتر ميلان": {
-   "src": null,
-   "from": null,
-   "chs": [],
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 4",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11054 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 11390 رأسي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
    "commentator": "خليل البلوشي",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "572",
@@ -147,9 +223,24 @@
    }
   },
   "572|ليفربول|بورتو": {
-   "src": null,
-   "from": null,
-   "chs": [],
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 3",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11013 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    },
+    {
+     "n": "beIN SPORTS FR 2",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "سهيل سات 26 شرق · 10850 رأسي · 27500 · 2/3",
+     "unv": true
+    }
+   ],
    "commentator": "حسن العيدروس",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "572",
@@ -171,9 +262,17 @@
    }
   },
   "572|لاسك لينز|فنربخشة": {
-   "src": null,
-   "from": null,
-   "chs": [],
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 7",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 12245 رأسي · 27500 · 2/3 | سهيل سات 26 شرق · 10850 رأسي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
    "commentator": "أحمد فؤاد",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "572",
@@ -195,9 +294,17 @@
    }
   },
   "572|لانس|بودو جليمت": {
-   "src": null,
-   "from": null,
-   "chs": [],
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 8",
+     "enc": null,
+     "lbl": null,
+     "sat": null,
+     "unv": false
+    }
+   ],
    "commentator": "أحمد عبده",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "572",
@@ -219,9 +326,17 @@
    }
   },
   "11|رايو فاييكانو|أتلتيك بلباو": {
-   "src": null,
-   "from": null,
-   "chs": [],
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 9",
+     "enc": null,
+     "lbl": null,
+     "sat": null,
+     "unv": false
+    }
+   ],
    "commentator": null,
    "commentator_src": null,
    "comp": "11",
@@ -307,5 +422,5 @@
    }
   }
  },
- "updated": "2026-12-09T17:10:00Z"
+ "updated": "2026-12-09T18:05:00Z"
 }
