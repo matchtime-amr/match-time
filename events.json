@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T16:16:02Z",
+ "generated": "2026-12-10T19:13:16Z",
  "day": "2026-12-10",
  "src": "365scores.com",
  "api": {
@@ -12,16 +12,73 @@
    "comp": "573",
    "home": "تسيليى",
    "away": "أولمبياكوس",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 1,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": "72'",
    "score": {
-    "تسيليى": -1,
-    "أولمبياكوس": -1
+    "تسيليى": 1,
+    "أولمبياكوس": 1
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "20'",
+     "min": 20.0,
+     "type": "yellow",
+     "team": "أولمبياكوس",
+     "player": "لورينزو بيرولا",
+     "detail": null
+    },
+    {
+     "minute": "25'",
+     "min": 25.0,
+     "type": "goal",
+     "team": "تسيليى",
+     "player": "بينجامين فيربيك",
+     "detail": "1-0 · هدف ميداني · صناعة سفيت سيشلار"
+    },
+    {
+     "minute": "43'",
+     "min": 43.0,
+     "type": "yellow",
+     "team": "أولمبياكوس",
+     "player": "جيلسون مارتينز",
+     "detail": null
+    },
+    {
+     "minute": "48'",
+     "min": 48.0,
+     "type": "goal",
+     "team": "أولمبياكوس",
+     "player": "جوتا سيلفا",
+     "detail": "1-1 · هدف ميداني · صناعة رومان ياريمتشوك"
+    },
+    {
+     "minute": "58'",
+     "min": 58.0,
+     "type": "other",
+     "team": "تسيليى",
+     "player": "يايا دوكولي",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "62'",
+     "min": 62.0,
+     "type": "yellow",
+     "team": "تسيليى",
+     "player": "لوكاس بيجر",
+     "detail": null
+    },
+    {
+     "minute": "70'",
+     "min": 70.0,
+     "type": "other",
+     "team": "تسيليى",
+     "player": "بلاز كرامر",
+     "detail": "Substitution"
+    }
+   ],
+   "as": 1,
    "start": "2026-12-10T19:45:00+02:00"
   },
   "573|ألكمار|شتورم غراتس": {
@@ -29,16 +86,89 @@
    "comp": "573",
    "home": "ألكمار",
    "away": "شتورم غراتس",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 0,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": "71'",
    "score": {
-    "ألكمار": -1,
-    "شتورم غراتس": -1
+    "ألكمار": 0,
+    "شتورم غراتس": 0
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "26'",
+     "min": 26.0,
+     "type": "yellow",
+     "team": "ألكمار",
+     "player": "رو-زانجلو دال",
+     "detail": null
+    },
+    {
+     "minute": "29'",
+     "min": 29.0,
+     "type": "yellow",
+     "team": "ألكمار",
+     "player": "فالديمار أندرياسن",
+     "detail": null
+    },
+    {
+     "minute": "31'",
+     "min": 31.0,
+     "type": "yellow",
+     "team": "ألكمار",
+     "player": "بير كوبمينرز",
+     "detail": null
+    },
+    {
+     "minute": "33'",
+     "min": 33.0,
+     "type": "yellow",
+     "team": "شتورم غراتس",
+     "player": "جون ستانكوفيتش",
+     "detail": null
+    },
+    {
+     "minute": "45+1'",
+     "min": 46.0,
+     "type": "other",
+     "team": "شتورم غراتس",
+     "player": "سيدي ياتا",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "51'",
+     "min": 51.0,
+     "type": "red",
+     "team": "ألكمار",
+     "player": "رو-زانجلو دال",
+     "detail": null
+    },
+    {
+     "minute": "65'",
+     "min": 65.0,
+     "type": "other",
+     "team": "ألكمار",
+     "player": "ماتييو شافيز",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "65'",
+     "min": 65.0,
+     "type": "other",
+     "team": "ألكمار",
+     "player": "إيليا ديكسترا",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "65'",
+     "min": 65.0,
+     "type": "other",
+     "team": "شتورم غراتس",
+     "player": "أوتار كيتيشفيلي",
+     "detail": "Substitution"
+    }
+   ],
+   "as": 0,
    "start": "2026-12-10T19:45:00+02:00"
   },
   "573|أولمبيك مارسيليا|سيلتا فيجو": {
@@ -46,16 +176,73 @@
    "comp": "573",
    "home": "أولمبيك مارسيليا",
    "away": "سيلتا فيجو",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 0,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": "70'",
    "score": {
-    "أولمبيك مارسيليا": -1,
-    "سيلتا فيجو": -1
+    "أولمبيك مارسيليا": 0,
+    "سيلتا فيجو": 0
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "29'",
+     "min": 29.0,
+     "type": "other",
+     "team": "سيلتا فيجو",
+     "player": "بورخا ايجليسياس",
+     "detail": "إضاعة الضّربات الجّزائيّة"
+    },
+    {
+     "minute": "45+1'",
+     "min": 46.0,
+     "type": "other",
+     "team": "سيلتا فيجو",
+     "player": "فيران جوتجلا",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "other",
+     "team": "سيلتا فيجو",
+     "player": "هوغو ألفاريز",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "52'",
+     "min": 52.0,
+     "type": "yellow",
+     "team": "أولمبيك مارسيليا",
+     "player": "توتشوكو ناندي",
+     "detail": null
+    },
+    {
+     "minute": "67'",
+     "min": 67.0,
+     "type": "other",
+     "team": "أولمبيك مارسيليا",
+     "player": "إيغور بايكساو",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "67'",
+     "min": 67.0,
+     "type": "other",
+     "team": "أولمبيك مارسيليا",
+     "player": "نيل ماوباي",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "67'",
+     "min": 67.0,
+     "type": "other",
+     "team": "أولمبيك مارسيليا",
+     "player": "أبدول ميتي",
+     "detail": "Substitution"
+    }
+   ],
+   "as": 0,
    "start": "2026-12-10T19:45:00+02:00"
   },
   "573|ستاد رين|دينامو زغرب": {
@@ -63,16 +250,113 @@
    "comp": "573",
    "home": "ستاد رين",
    "away": "دينامو زغرب",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 1,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": "70'",
    "score": {
-    "ستاد رين": -1,
-    "دينامو زغرب": -1
+    "ستاد رين": 1,
+    "دينامو زغرب": 1
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "15'",
+     "min": 15.0,
+     "type": "goal",
+     "team": "دينامو زغرب",
+     "player": "داني رودريجيز",
+     "detail": "0-1 · هدف ميداني"
+    },
+    {
+     "minute": "45'",
+     "min": 45.0,
+     "type": "other",
+     "team": "ستاد رين",
+     "player": "استيبان ليبول",
+     "detail": "إضاعة الضّربات الجّزائيّة"
+    },
+    {
+     "minute": "53'",
+     "min": 53.0,
+     "type": "other",
+     "team": "ستاد رين",
+     "player": "سيباستيان زيمانسكي",
+     "detail": "Woodwork"
+    },
+    {
+     "minute": "56'",
+     "min": 56.0,
+     "type": "yellow",
+     "team": "دينامو زغرب",
+     "player": "كيريل كرافتسوف",
+     "detail": null
+    },
+    {
+     "minute": "59'",
+     "min": 59.0,
+     "type": "other",
+     "team": "ستاد رين",
+     "player": "إيليزر ماييدا",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "59'",
+     "min": 59.0,
+     "type": "other",
+     "team": "ستاد رين",
+     "player": "إياس ليجندر",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "60'",
+     "min": 60.0,
+     "type": "goal",
+     "team": "ستاد رين",
+     "player": "سيباستيان زيمانسكي",
+     "detail": "1-1 · هدف ميداني · صناعة محمدو نجدة"
+    },
+    {
+     "minute": "61'",
+     "min": 61.0,
+     "type": "other",
+     "team": "دينامو زغرب",
+     "player": "سيرجي دومينغيز",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "62'",
+     "min": 61.0,
+     "type": "other",
+     "team": "دينامو زغرب",
+     "player": "جوسيب ميشيتش",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "61'",
+     "min": 62.0,
+     "type": "other",
+     "team": "دينامو زغرب",
+     "player": "برونو جودا",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "67'",
+     "min": 67.0,
+     "type": "goal",
+     "team": "ستاد رين",
+     "player": "بريان رينولدز",
+     "detail": "2-1 · Var"
+    },
+    {
+     "minute": "69'",
+     "min": 69.0,
+     "type": "yellow",
+     "team": "ستاد رين",
+     "player": "تشارلي كريسويل",
+     "detail": null
+    }
+   ],
+   "as": 1,
    "start": "2026-12-10T19:45:00+02:00"
   },
   "573|ياغييلونيا بياويستوك|كريستال بالاس": {
@@ -80,16 +364,97 @@
    "comp": "573",
    "home": "ياغييلونيا بياويستوك",
    "away": "كريستال بالاس",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 2,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": "66'",
    "score": {
-    "ياغييلونيا بياويستوك": -1,
-    "كريستال بالاس": -1
+    "ياغييلونيا بياويستوك": 2,
+    "كريستال بالاس": 2
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "16'",
+     "min": 16.0,
+     "type": "goal",
+     "team": "كريستال بالاس",
+     "player": "يورجن ستراند لارسن",
+     "detail": "0-1 · هدف ميداني · صناعة كوينتن مادورو"
+    },
+    {
+     "minute": "22'",
+     "min": 22.0,
+     "type": "goal",
+     "team": "ياغييلونيا بياويستوك",
+     "player": "عثمان سو",
+     "detail": "1-1 · هدف ميداني · صناعة كاميل جوزوياك"
+    },
+    {
+     "minute": "30'",
+     "min": 30.0,
+     "type": "yellow",
+     "team": "كريستال بالاس",
+     "player": "كوينتن مادورو",
+     "detail": null
+    },
+    {
+     "minute": "45'",
+     "min": 45.0,
+     "type": "goal",
+     "team": "ياغييلونيا بياويستوك",
+     "player": "كاجيتان سزميت",
+     "detail": "2-1 · ركلة جزاء"
+    },
+    {
+     "minute": "58'",
+     "min": 58.0,
+     "type": "other",
+     "team": "كريستال بالاس",
+     "player": "كريس ريتشاردز",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "58'",
+     "min": 58.0,
+     "type": "other",
+     "team": "كريستال بالاس",
+     "player": "دايتشي كامادا",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "58'",
+     "min": 58.0,
+     "type": "other",
+     "team": "كريستال بالاس",
+     "player": "جون فيليب ماتيتا",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "61'",
+     "min": 61.0,
+     "type": "other",
+     "team": "ياغييلونيا بياويستوك",
+     "player": "رودريغو كونسيساو",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "64'",
+     "min": 64.0,
+     "type": "goal",
+     "team": "كريستال بالاس",
+     "player": "إدوارد نيكيتاه",
+     "detail": "2-2 · هدف ميداني · صناعة جون فيليب ماتيتا"
+    },
+    {
+     "minute": "65'",
+     "min": 65.0,
+     "type": "yellow",
+     "team": "ياغييلونيا بياويستوك",
+     "player": "أبوستولوس كونستانتوبولوس",
+     "detail": null
+    }
+   ],
+   "as": 2,
    "start": "2026-12-10T19:45:00+02:00"
   },
   "573|أومونيا نيقوسيا|سيلتيك": {
@@ -97,16 +462,97 @@
    "comp": "573",
    "home": "أومونيا نيقوسيا",
    "away": "سيلتيك",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 2,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": "70'",
    "score": {
-    "أومونيا نيقوسيا": -1,
-    "سيلتيك": -1
+    "أومونيا نيقوسيا": 2,
+    "سيلتيك": 2
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "11'",
+     "min": 11.0,
+     "type": "goal",
+     "team": "أومونيا نيقوسيا",
+     "player": "معمر تانكوفيتش",
+     "detail": "1-0 · هدف ميداني"
+    },
+    {
+     "minute": "23'",
+     "min": 23.0,
+     "type": "goal",
+     "team": "سيلتيك",
+     "player": "كاميلو دوران",
+     "detail": "1-1 · هدف ميداني · صناعة بنيامين نيجرين"
+    },
+    {
+     "minute": "23'",
+     "min": 23.0,
+     "type": "yellow",
+     "team": "أومونيا نيقوسيا",
+     "player": "يوري بالكوفيتش",
+     "detail": null
+    },
+    {
+     "minute": "34'",
+     "min": 34.0,
+     "type": "goal",
+     "team": "أومونيا نيقوسيا",
+     "player": "ايواندرو فيليبي دي ليما كوستا",
+     "detail": "2-1 · هدف ميداني"
+    },
+    {
+     "minute": "39'",
+     "min": 39.0,
+     "type": "yellow",
+     "team": "سيلتيك",
+     "player": "كاميلو دوران",
+     "detail": null
+    },
+    {
+     "minute": "45'",
+     "min": 45.0,
+     "type": "other",
+     "team": "سيلتيك",
+     "player": "كيران تيرني",
+     "detail": "Woodwork"
+    },
+    {
+     "minute": "48'",
+     "min": 48.0,
+     "type": "goal",
+     "team": "سيلتيك",
+     "player": "يانغ هيون جون",
+     "detail": "2-2 · هدف ميداني · صناعة كيران تيرني"
+    },
+    {
+     "minute": "63'",
+     "min": 63.0,
+     "type": "other",
+     "team": "أومونيا نيقوسيا",
+     "player": "لويس ديوني",
+     "detail": "Woodwork"
+    },
+    {
+     "minute": "67'",
+     "min": 67.0,
+     "type": "other",
+     "team": "سيلتيك",
+     "player": "سيباستيان تونكتي",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "68'",
+     "min": 68.0,
+     "type": "other",
+     "team": "سيلتيك",
+     "player": "أوليفر سورينسن",
+     "detail": "Substitution"
+    }
+   ],
+   "as": 2,
    "start": "2026-12-10T19:45:00+02:00"
   },
   "573|هبوعيل بئر سبع|يوفنتوس": {
@@ -114,16 +560,105 @@
    "comp": "573",
    "home": "هبوعيل بئر سبع",
    "away": "يوفنتوس",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 0,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": "69'",
    "score": {
-    "هبوعيل بئر سبع": -1,
-    "يوفنتوس": -1
+    "هبوعيل بئر سبع": 0,
+    "يوفنتوس": 4
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "1'",
+     "min": 1.0,
+     "type": "goal",
+     "team": "يوفنتوس",
+     "player": "جيف إخيتور",
+     "detail": "0-1 · هدف ميداني · صناعة راندال كولو مواني"
+    },
+    {
+     "minute": "7'",
+     "min": 7.0,
+     "type": "goal",
+     "team": "يوفنتوس",
+     "player": "نيكولاس جونزاليس",
+     "detail": "0-2 · هدف ميداني"
+    },
+    {
+     "minute": "32'",
+     "min": 32.0,
+     "type": "goal",
+     "team": "يوفنتوس",
+     "player": "راندال كولو مواني",
+     "detail": "0-3 · هدف ميداني · صناعة جيف إخيتور"
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "other",
+     "team": "هبوعيل بئر سبع",
+     "player": "يوناس ماليدي",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "53'",
+     "min": 53.0,
+     "type": "goal",
+     "team": "يوفنتوس",
+     "player": "جيف إخيتور",
+     "detail": "0-4 · هدف ميداني · صناعة محمد زكي سيلك"
+    },
+    {
+     "minute": "57'",
+     "min": 57.0,
+     "type": "yellow",
+     "team": "هبوعيل بئر سبع",
+     "player": "ميغيل فيتور",
+     "detail": null
+    },
+    {
+     "minute": "60'",
+     "min": 60.0,
+     "type": "other",
+     "team": "هبوعيل بئر سبع",
+     "player": "ماتان بالتاكسا",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "60'",
+     "min": 60.0,
+     "type": "other",
+     "team": "هبوعيل بئر سبع",
+     "player": "ايست",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "60'",
+     "min": 60.0,
+     "type": "other",
+     "team": "هبوعيل بئر سبع",
+     "player": "جبريل ديوب",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "63'",
+     "min": 63.0,
+     "type": "other",
+     "team": "يوفنتوس",
+     "player": "جيريمي بوجا",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "63'",
+     "min": 63.0,
+     "type": "other",
+     "team": "يوفنتوس",
+     "player": "لويد كيلي",
+     "detail": "Substitution"
+    }
+   ],
+   "as": 4,
    "start": "2026-12-10T19:45:00+02:00"
   },
   "573|أرارات أرمينيا|نيميخين": {
@@ -131,16 +666,113 @@
    "comp": "573",
    "home": "أرارات أرمينيا",
    "away": "نيميخين",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 2,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": "70'",
    "score": {
-    "أرارات أرمينيا": -1,
-    "نيميخين": -1
+    "أرارات أرمينيا": 2,
+    "نيميخين": 1
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "6'",
+     "min": 6.0,
+     "type": "goal",
+     "team": "أرارات أرمينيا",
+     "player": "كارلوس فرانسا",
+     "detail": "1-0 · هدف ميداني · صناعة ساندرو ليما"
+    },
+    {
+     "minute": "32'",
+     "min": 32.0,
+     "type": "goal",
+     "team": "نيميخين",
+     "player": "نوي ليبرتون",
+     "detail": "1-1 · هدف ميداني · صناعة تشارون شيري"
+    },
+    {
+     "minute": "35'",
+     "min": 35.0,
+     "type": "goal",
+     "team": "أرارات أرمينيا",
+     "player": "كارلوس فرانسا",
+     "detail": "2-1 · هدف ميداني"
+    },
+    {
+     "minute": "39'",
+     "min": 39.0,
+     "type": "yellow",
+     "team": "أرارات أرمينيا",
+     "player": "برونو بيريرا",
+     "detail": null
+    },
+    {
+     "minute": "53'",
+     "min": 53.0,
+     "type": "other",
+     "team": "نيميخين",
+     "player": "كاي سيرهاوس",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "60'",
+     "min": 60.0,
+     "type": "other",
+     "team": "نيميخين",
+     "player": "ألموغيرا كابار",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "60'",
+     "min": 60.0,
+     "type": "other",
+     "team": "نيميخين",
+     "player": "كيفن كيرس",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "65'",
+     "min": 65.0,
+     "type": "other",
+     "team": "أرارات أرمينيا",
+     "player": "هوغو أوليفيرا",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "65'",
+     "min": 65.0,
+     "type": "other",
+     "team": "أرارات أرمينيا",
+     "player": "زيراير شاغنوي",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "65'",
+     "min": 65.0,
+     "type": "other",
+     "team": "أرارات أرمينيا",
+     "player": "إدغار غريغوريان",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "67'",
+     "min": 67.0,
+     "type": "other",
+     "team": "نيميخين",
+     "player": "دينيس جيجير",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "67'",
+     "min": 67.0,
+     "type": "other",
+     "team": "نيميخين",
+     "player": "ياسين مصلح",
+     "detail": "Substitution"
+    }
+   ],
+   "as": 1,
    "start": "2026-12-10T19:45:00+02:00"
   },
   "573|أندرلخت|هوفنهايم": {
@@ -148,16 +780,105 @@
    "comp": "573",
    "home": "أندرلخت",
    "away": "هوفنهايم",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 0,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": "72'",
    "score": {
-    "أندرلخت": -1,
-    "هوفنهايم": -1
+    "أندرلخت": 0,
+    "هوفنهايم": 4
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "1'",
+     "min": 1.0,
+     "type": "yellow",
+     "team": "هوفنهايم",
+     "player": "كوكي ماتشيدا",
+     "detail": null
+    },
+    {
+     "minute": "2'",
+     "min": 2.0,
+     "type": "other",
+     "team": "أندرلخت",
+     "player": "ثيلو أسغارد",
+     "detail": "Woodwork"
+    },
+    {
+     "minute": "10'",
+     "min": 10.0,
+     "type": "other",
+     "team": "هوفنهايم",
+     "player": "أليكساندر براس",
+     "detail": "Woodwork"
+    },
+    {
+     "minute": "22'",
+     "min": 22.0,
+     "type": "goal",
+     "team": "هوفنهايم",
+     "player": "ادم هلوتشيك",
+     "detail": "0-1 · هدف ميداني"
+    },
+    {
+     "minute": "29'",
+     "min": 29.0,
+     "type": "goal",
+     "team": "هوفنهايم",
+     "player": "فيسنيك أصلاني",
+     "detail": "0-2 · هدف ميداني · صناعة ادم هلوتشيك"
+    },
+    {
+     "minute": "43'",
+     "min": 43.0,
+     "type": "goal",
+     "team": "هوفنهايم",
+     "player": "فيسنيك أصلاني",
+     "detail": "0-3 · هدف ميداني · صناعة أليكساندر براس"
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "other",
+     "team": "أندرلخت",
+     "player": "إنريك لانسانا",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "55'",
+     "min": 55.0,
+     "type": "goal",
+     "team": "هوفنهايم",
+     "player": "فيسنيك أصلاني",
+     "detail": "0-4 · هدف ميداني · صناعة أليكساندر براس"
+    },
+    {
+     "minute": "62'",
+     "min": 62.0,
+     "type": "other",
+     "team": "أندرلخت",
+     "player": "جايدن أونيا سيكي",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "64'",
+     "min": 64.0,
+     "type": "other",
+     "team": "هوفنهايم",
+     "player": "باتريك ويمر",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "64'",
+     "min": 64.0,
+     "type": "other",
+     "team": "هوفنهايم",
+     "player": "تيم ليمبيرل",
+     "detail": "Substitution"
+    }
+   ],
+   "as": 4,
    "start": "2026-12-10T19:45:00+02:00"
   },
   "573|أولمبيك ليون|يونيون سانت جيلواز": {
@@ -448,12 +1169,12 @@
    "comp": "649",
    "home": "الفيصلي",
    "away": "الخليج",
-   "hs": 2,
-   "status": "live",
-   "statusText": "الشوط الثاني",
-   "minute": "71'",
+   "hs": 3,
+   "status": "finished",
+   "statusText": "انتهت",
+   "minute": null,
    "score": {
-    "الفيصلي": 2,
+    "الفيصلي": 3,
     "الخليج": 1
    },
    "events": [
@@ -482,12 +1203,100 @@
      "detail": null
     },
     {
+     "minute": "64'",
+     "min": 64.0,
+     "type": "other",
+     "team": "الخليج",
+     "player": "فواز الصقور",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "64'",
+     "min": 64.0,
+     "type": "other",
+     "team": "الخليج",
+     "player": "ثامر فتحي الخيبري",
+     "detail": "Substitution"
+    },
+    {
      "minute": "69'",
      "min": 69.0,
      "type": "goal",
      "team": "الخليج",
      "player": "أنجيلو فولجيني",
      "detail": "2-1 · هدف ميداني"
+    },
+    {
+     "minute": "73'",
+     "min": 73.0,
+     "type": "yellow",
+     "team": "الخليج",
+     "player": "عمر ماسكاريل",
+     "detail": null
+    },
+    {
+     "minute": "74'",
+     "min": 74.0,
+     "type": "goal",
+     "team": "الفيصلي",
+     "player": "أندري جيروتو",
+     "detail": "3-1 · هدف ميداني · صناعة خايمي سيواني"
+    },
+    {
+     "minute": "77'",
+     "min": 77.0,
+     "type": "other",
+     "team": "الفيصلي",
+     "player": "عبدالله المقرن",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "77'",
+     "min": 77.0,
+     "type": "other",
+     "team": "الفيصلي",
+     "player": "عيد المولد",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "84'",
+     "min": 84.0,
+     "type": "other",
+     "team": "الفيصلي",
+     "player": "عبدالله بن سبيت",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "84'",
+     "min": 84.0,
+     "type": "other",
+     "team": "الخليج",
+     "player": "ماجد كنبه",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "other",
+     "team": "الخليج",
+     "player": "صالح آل جمعان العمري",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "other",
+     "team": "الخليج",
+     "player": "حسين العيسى",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "other",
+     "team": "الفيصلي",
+     "player": "عبدالرحمن السفري",
+     "detail": "Substitution"
     }
    ],
    "as": 1,
@@ -498,16 +1307,73 @@
    "comp": "649",
    "home": "الدرعية",
    "away": "الفيحاء",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 1,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": "84'",
    "score": {
-    "الدرعية": -1,
-    "الفيحاء": -1
+    "الدرعية": 1,
+    "الفيحاء": 1
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "22'",
+     "min": 22.0,
+     "type": "yellow",
+     "team": "الفيحاء",
+     "player": "عمر كولي",
+     "detail": null
+    },
+    {
+     "minute": "25'",
+     "min": 25.0,
+     "type": "goal",
+     "team": "الفيحاء",
+     "player": "هوغو مورا",
+     "detail": "0-1 · هدف ميداني"
+    },
+    {
+     "minute": "44'",
+     "min": 44.0,
+     "type": "goal",
+     "team": "الدرعية",
+     "player": "داروين نونيز",
+     "detail": "1-1 · هدف ميداني"
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "other",
+     "team": "الدرعية",
+     "player": "اوسكار رودريغيز",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "77'",
+     "min": 77.0,
+     "type": "other",
+     "team": "الفيحاء",
+     "player": "نواف الحارثي",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "83'",
+     "min": 82.0,
+     "type": "other",
+     "team": "الدرعية",
+     "player": "حسين الصبياني",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "83'",
+     "min": 82.0,
+     "type": "other",
+     "team": "الدرعية",
+     "player": "مشاري النمر",
+     "detail": "Substitution"
+    }
+   ],
+   "as": 1,
    "start": "2026-12-10T19:30:00+02:00"
   },
   "552|منتخب السويس بتروجت|بيراميدز": {
@@ -516,9 +1382,9 @@
    "home": "منتخب السويس بتروجت",
    "away": "بيراميدز",
    "hs": 0,
-   "status": "live",
-   "statusText": "الشوط الثاني",
-   "minute": "52'",
+   "status": "finished",
+   "statusText": "انتهت",
+   "minute": null,
    "score": {
     "منتخب السويس بتروجت": 0,
     "بيراميدز": 2
@@ -562,7 +1428,7 @@
      "type": "goal",
      "team": "بيراميدز",
      "player": "يوسف أوباما",
-     "detail": "0-2 · هدف ميداني"
+     "detail": "0-2 · هدف ميداني · صناعة مصطفى فتحي"
     },
     {
      "minute": "46'",
@@ -587,6 +1453,62 @@
      "team": "منتخب السويس بتروجت",
      "player": "عبدالرحمن رمضان",
      "detail": "Substitution"
+    },
+    {
+     "minute": "53'",
+     "min": 53.0,
+     "type": "yellow",
+     "team": "بيراميدز",
+     "player": "إياد العسقلاني",
+     "detail": null
+    },
+    {
+     "minute": "58'",
+     "min": 57.0,
+     "type": "other",
+     "team": "بيراميدز",
+     "player": "ناصر ماهر",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "58'",
+     "min": 57.0,
+     "type": "other",
+     "team": "بيراميدز",
+     "player": "أحمد عبدالقادر",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "58'",
+     "min": 57.0,
+     "type": "other",
+     "team": "بيراميدز",
+     "player": "عاطف قطة",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "72'",
+     "min": 72.0,
+     "type": "other",
+     "team": "منتخب السويس بتروجت",
+     "player": "سمير محمد",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "74'",
+     "min": 74.0,
+     "type": "other",
+     "team": "بيراميدز",
+     "player": "دودو الجباس",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "80'",
+     "min": 79.0,
+     "type": "other",
+     "team": "منتخب السويس بتروجت",
+     "player": "مصطفى الجمال",
+     "detail": "Substitution"
     }
    ],
    "as": 2,
@@ -598,9 +1520,9 @@
    "home": "بترول اسيوط",
    "away": "زد",
    "hs": 0,
-   "status": "live",
-   "statusText": "الشوط الثاني",
-   "minute": "50'",
+   "status": "finished",
+   "statusText": "انتهت",
+   "minute": null,
    "score": {
     "بترول اسيوط": 0,
     "زد": 2
@@ -621,6 +1543,86 @@
      "team": "زد",
      "player": "أحمد الصغيري",
      "detail": "0-2 · ركلة جزاء"
+    },
+    {
+     "minute": "65'",
+     "min": 65.0,
+     "type": "other",
+     "team": "زد",
+     "player": "مصطفى سعد ميسي",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "67'",
+     "min": 67.0,
+     "type": "other",
+     "team": "بترول اسيوط",
+     "player": "محمد تايب هشه",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "67'",
+     "min": 67.0,
+     "type": "other",
+     "team": "بترول اسيوط",
+     "player": "محمد عيد",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "74'",
+     "min": 74.0,
+     "type": "other",
+     "team": "زد",
+     "player": "محمد عز",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "83'",
+     "min": 83.0,
+     "type": "other",
+     "team": "بترول اسيوط",
+     "player": "أحمد حمزاوي",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "83'",
+     "min": 83.0,
+     "type": "other",
+     "team": "بترول اسيوط",
+     "player": "أحمد عربي",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "86'",
+     "min": 86.0,
+     "type": "other",
+     "team": "بترول اسيوط",
+     "player": "فتحي جمال",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "88'",
+     "min": 88.0,
+     "type": "other",
+     "team": "زد",
+     "player": "محمد ابراهيم",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "88'",
+     "min": 88.0,
+     "type": "other",
+     "team": "زد",
+     "player": "رأفت خليل",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "88'",
+     "min": 88.0,
+     "type": "other",
+     "team": "زد",
+     "player": "عبد الرحمن البانوبي",
+     "detail": "Substitution"
     }
    ],
    "as": 2,
@@ -631,16 +1633,49 @@
    "comp": "552",
    "home": "ابو قير للاسمدة",
    "away": "سموحة",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 0,
+   "status": "live",
+   "statusText": "شوط",
+   "minute": "45'",
    "score": {
-    "ابو قير للاسمدة": -1,
-    "سموحة": -1
+    "ابو قير للاسمدة": 0,
+    "سموحة": 0
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "5'",
+     "min": 5.0,
+     "type": "yellow",
+     "team": "ابو قير للاسمدة",
+     "player": "رامز ميلاد",
+     "detail": null
+    },
+    {
+     "minute": "41'",
+     "min": 41.0,
+     "type": "yellow",
+     "team": "ابو قير للاسمدة",
+     "player": "عمر إبراهيم",
+     "detail": null
+    },
+    {
+     "minute": "45'",
+     "min": 45.0,
+     "type": "yellow",
+     "team": "ابو قير للاسمدة",
+     "player": "مصطفى عبدالرحيم شحاته",
+     "detail": null
+    },
+    {
+     "minute": "45+1'",
+     "min": 46.0,
+     "type": "other",
+     "team": "ابو قير للاسمدة",
+     "player": "أحمد خالد",
+     "detail": "Substitution"
+    }
+   ],
+   "as": 0,
    "start": "2026-12-10T20:00:00+02:00"
   },
   "552|غزل المحلة|الأهلي": {
@@ -648,16 +1683,49 @@
    "comp": "552",
    "home": "غزل المحلة",
    "away": "الأهلي",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 1,
+   "status": "live",
+   "statusText": "شوط",
+   "minute": "45'",
    "score": {
-    "غزل المحلة": -1,
-    "الأهلي": -1
+    "غزل المحلة": 1,
+    "الأهلي": 1
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "11'",
+     "min": 11.0,
+     "type": "goal",
+     "team": "غزل المحلة",
+     "player": "احمد شوشة",
+     "detail": "1-0 · هدف ميداني · صناعة رشاد عرفاوي"
+    },
+    {
+     "minute": "15'",
+     "min": 15.0,
+     "type": "goal",
+     "team": "الأهلي",
+     "player": "علي محمود",
+     "detail": "1-1 · هدف ميداني"
+    },
+    {
+     "minute": "34'",
+     "min": 34.0,
+     "type": "other",
+     "team": "غزل المحلة",
+     "player": "أحمد عتمان",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "45+1'",
+     "min": 46.0,
+     "type": "other",
+     "team": "غزل المحلة",
+     "player": "عبدالرحمن عماد",
+     "detail": "Substitution"
+    }
+   ],
+   "as": 1,
    "start": "2026-12-10T20:00:00+02:00"
   }
  }
