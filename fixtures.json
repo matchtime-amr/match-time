@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T22:20:37Z",
+ "generated": "2026-12-10T04:15:08Z",
  "day": "2026-12-10",
  "fixtures": {
   "573|تسيليى|أولمبياكوس": {
@@ -668,8 +668,8 @@
      "unv": false
     }
    ],
-   "commentator": "سمير اليعقوبي",
-   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "commentator": null,
+   "commentator_src": null,
    "comp": "573",
    "home": "أولمبيك ليون",
    "away": "يونيون سانت جيلواز",
@@ -700,8 +700,8 @@
      "unv": false
     }
    ],
-   "commentator": "محمد الكواليني",
-   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "commentator": null,
+   "commentator_src": null,
    "comp": "552",
    "home": "منتخب السويس بتروجت",
    "away": "بيراميدز",
@@ -817,5 +817,5 @@
    }
   }
  },
- "updated": "2026-12-09T22:07:55Z"
+ "updated": "2026-12-10T04:13:44Z"
 }
