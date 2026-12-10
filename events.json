@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T13:12:16Z",
+ "generated": "2026-12-10T16:16:02Z",
  "day": "2026-12-10",
  "src": "365scores.com",
  "api": {
@@ -319,9 +319,9 @@
    "home": "أبها",
    "away": "الرياض",
    "hs": 0,
-   "status": "live",
-   "statusText": "الشوط الأول",
-   "minute": "42'",
+   "status": "finished",
+   "statusText": "انتهت",
+   "minute": null,
    "score": {
     "أبها": 0,
     "الرياض": 0
@@ -334,6 +334,110 @@
      "team": "الرياض",
      "player": "فيكتور لكحل",
      "detail": null
+    },
+    {
+     "minute": "38'",
+     "min": 38.0,
+     "type": "other",
+     "team": "أبها",
+     "player": "فراس الغامدي",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "45'",
+     "min": 45.0,
+     "type": "red",
+     "team": "الرياض",
+     "player": "فيكتور لكحل",
+     "detail": null
+    },
+    {
+     "minute": "51'",
+     "min": 51.0,
+     "type": "yellow",
+     "team": "أبها",
+     "player": "فراس الغامدي",
+     "detail": null
+    },
+    {
+     "minute": "53'",
+     "min": 53.0,
+     "type": "other",
+     "team": "أبها",
+     "player": "صفوان الجهني",
+     "detail": "Woodwork"
+    },
+    {
+     "minute": "57'",
+     "min": 57.0,
+     "type": "other",
+     "team": "الرياض",
+     "player": "سلطان العيسى",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "62'",
+     "min": 62.0,
+     "type": "other",
+     "team": "أبها",
+     "player": "عبدالكريم دارسي",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "73'",
+     "min": 73.0,
+     "type": "other",
+     "team": "أبها",
+     "player": "كشيم القحطاني",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "79'",
+     "min": 79.0,
+     "type": "other",
+     "team": "الرياض",
+     "player": "فهد محمد الجيزاني",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "81'",
+     "min": 81.0,
+     "type": "yellow",
+     "team": "أبها",
+     "player": "صفوان الجهني",
+     "detail": null
+    },
+    {
+     "minute": "86'",
+     "min": 86.0,
+     "type": "other",
+     "team": "أبها",
+     "player": "ناصر الدعجاني",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "86'",
+     "min": 86.0,
+     "type": "other",
+     "team": "أبها",
+     "player": "عمار اليهيبي",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "yellow",
+     "team": "الرياض",
+     "player": "لياندرو أنتونيس",
+     "detail": null
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "other",
+     "team": "أبها",
+     "player": "كشيم القحطاني",
+     "detail": "إضاعة الضّربات الجّزائيّة"
     }
    ],
    "as": 0,
@@ -344,16 +448,49 @@
    "comp": "649",
    "home": "الفيصلي",
    "away": "الخليج",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 2,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": "71'",
    "score": {
-    "الفيصلي": -1,
-    "الخليج": -1
+    "الفيصلي": 2,
+    "الخليج": 1
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "36'",
+     "min": 36.0,
+     "type": "goal",
+     "team": "الفيصلي",
+     "player": "ألكسندر نويل ميندي",
+     "detail": "1-0 · هدف ميداني · صناعة عبدالعزيز البيشي"
+    },
+    {
+     "minute": "45'",
+     "min": 45.0,
+     "type": "goal",
+     "team": "الفيصلي",
+     "player": "ألكسندر نويل ميندي",
+     "detail": "2-0 · هدف ميداني · صناعة ثيو بونغوندا"
+    },
+    {
+     "minute": "59'",
+     "min": 59.0,
+     "type": "yellow",
+     "team": "الخليج",
+     "player": "ميجيل كرسبو",
+     "detail": null
+    },
+    {
+     "minute": "69'",
+     "min": 69.0,
+     "type": "goal",
+     "team": "الخليج",
+     "player": "أنجيلو فولجيني",
+     "detail": "2-1 · هدف ميداني"
+    }
+   ],
+   "as": 1,
    "start": "2026-12-10T16:45:00+02:00"
   },
   "649|الدرعية|الفيحاء": {
@@ -378,16 +515,81 @@
    "comp": "552",
    "home": "منتخب السويس بتروجت",
    "away": "بيراميدز",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 0,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": "52'",
    "score": {
-    "منتخب السويس بتروجت": -1,
-    "بيراميدز": -1
+    "منتخب السويس بتروجت": 0,
+    "بيراميدز": 2
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "6'",
+     "min": 6.0,
+     "type": "goal",
+     "team": "بيراميدز",
+     "player": "مصطفى فتحي",
+     "detail": "0-1 · هدف ميداني · صناعة عودة الفاخوري"
+    },
+    {
+     "minute": "12'",
+     "min": 12.0,
+     "type": "yellow",
+     "team": "منتخب السويس بتروجت",
+     "player": "يوسف عبدالتواب",
+     "detail": null
+    },
+    {
+     "minute": "18'",
+     "min": 18.0,
+     "type": "yellow",
+     "team": "بيراميدز",
+     "player": "يوسف أوباما",
+     "detail": null
+    },
+    {
+     "minute": "41'",
+     "min": 41.0,
+     "type": "other",
+     "team": "بيراميدز",
+     "player": "مصطفى زيكو",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "45'",
+     "min": 45.0,
+     "type": "goal",
+     "team": "بيراميدز",
+     "player": "يوسف أوباما",
+     "detail": "0-2 · هدف ميداني"
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "other",
+     "team": "منتخب السويس بتروجت",
+     "player": "احمد ياسين",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "other",
+     "team": "منتخب السويس بتروجت",
+     "player": "جودين شيكا",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "other",
+     "team": "منتخب السويس بتروجت",
+     "player": "عبدالرحمن رمضان",
+     "detail": "Substitution"
+    }
+   ],
+   "as": 2,
    "start": "2026-12-10T17:00:00+02:00"
   },
   "552|بترول اسيوط|زد": {
@@ -395,16 +597,33 @@
    "comp": "552",
    "home": "بترول اسيوط",
    "away": "زد",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 0,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": "50'",
    "score": {
-    "بترول اسيوط": -1,
-    "زد": -1
+    "بترول اسيوط": 0,
+    "زد": 2
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "17'",
+     "min": 17.0,
+     "type": "goal",
+     "team": "زد",
+     "player": "مروان حجيج",
+     "detail": "0-1 · هدف ميداني"
+    },
+    {
+     "minute": "49'",
+     "min": 49.0,
+     "type": "goal",
+     "team": "زد",
+     "player": "أحمد الصغيري",
+     "detail": "0-2 · ركلة جزاء"
+    }
+   ],
+   "as": 2,
    "start": "2026-12-10T17:00:00+02:00"
   },
   "552|ابو قير للاسمدة|سموحة": {
