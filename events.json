@@ -1,684 +1,453 @@
 {
- "generated": "2026-12-11T19:15:48.804Z",
- "day": "2026-12-11",
+ "generated": "2026-12-11T22:23:39.479Z",
+ "day": "2026-12-12",
  "src": "365scores.com",
  "api": {
   "game": "https://webws.365scores.com/web/game/?appTypeId=5&langId=27&timezoneName=Egypt+Standard+Time&userCountryId=59&gameId=<gid>",
   "cors": "access-control-allow-origin: *"
  },
  "matches": {
-  "78|كورام بيليديسبور|آمد سبور": {
-   "gid": 4763718,
-   "comp": "78",
-   "home": "كورام بيليديسبور",
-   "away": "آمد سبور",
-   "hs": 0,
-   "status": "finished",
-   "statusText": "انتهت",
-   "minute": null,
-   "score": {
-    "كورام بيليديسبور": 0,
-    "آمد سبور": 4
-   },
-   "events": [
-    {
-     "minute": "18'",
-     "min": 18.0,
-     "type": "goal",
-     "team": "آمد سبور",
-     "player": "كاجلار سويونكو",
-     "detail": "0-1 · هدف ذاتي"
-    },
-    {
-     "minute": "25'",
-     "min": 25.0,
-     "type": "yellow",
-     "team": "كورام بيليديسبور",
-     "player": "بوراك يلماز",
-     "detail": null
-    },
-    {
-     "minute": "32'",
-     "min": 32.0,
-     "type": "yellow",
-     "team": "كورام بيليديسبور",
-     "player": "يلبير رمضاني",
-     "detail": null
-    },
-    {
-     "minute": "39'",
-     "min": 39.0,
-     "type": "goal",
-     "team": "آمد سبور",
-     "player": "جيفت أوربان",
-     "detail": "0-2 · هدف ميداني · صناعة ييرا سور"
-    },
-    {
-     "minute": "45'",
-     "min": 45.0,
-     "type": "red",
-     "team": "كورام بيليديسبور",
-     "player": "خيسوس راميريز",
-     "detail": null
-    },
-    {
-     "minute": "46'",
-     "min": 46.0,
-     "type": "other",
-     "team": "كورام بيليديسبور",
-     "player": "غوكتان غوروبوز",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "49'",
-     "min": 49.0,
-     "type": "yellow",
-     "team": "آمد سبور",
-     "player": "ييرا سور",
-     "detail": null
-    },
-    {
-     "minute": "51'",
-     "min": 51.0,
-     "type": "goal",
-     "team": "آمد سبور",
-     "player": "جيفت أوربان",
-     "detail": "0-3 · هدف ميداني · صناعة ييرا سور"
-    },
-    {
-     "minute": "54'",
-     "min": 54.0,
-     "type": "other",
-     "team": "كورام بيليديسبور",
-     "player": "أحمد إيلديز",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "54'",
-     "min": 54.0,
-     "type": "other",
-     "team": "كورام بيليديسبور",
-     "player": "هرفوي سمولتشيتش",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "55'",
-     "min": 55.0,
-     "type": "yellow",
-     "team": "كورام بيليديسبور",
-     "player": "أحمد إيلديز",
-     "detail": null
-    },
-    {
-     "minute": "56'",
-     "min": 56.0,
-     "type": "yellow",
-     "team": "آمد سبور",
-     "player": "صموئيل بالي",
-     "detail": null
-    },
-    {
-     "minute": "63'",
-     "min": 63.0,
-     "type": "goal",
-     "team": "آمد سبور",
-     "player": "صموئيل بالي",
-     "detail": "0-4 · هدف ميداني"
-    },
-    {
-     "minute": "65'",
-     "min": 65.0,
-     "type": "other",
-     "team": "كورام بيليديسبور",
-     "player": "ماركوس كارلسباك",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "66'",
-     "min": 66.0,
-     "type": "other",
-     "team": "آمد سبور",
-     "player": "محمد خليل",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "78'",
-     "min": 78.0,
-     "type": "other",
-     "team": "آمد سبور",
-     "player": "غوخان غول",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "84'",
-     "min": 84.0,
-     "type": "other",
-     "team": "آمد سبور",
-     "player": "ديلهان دمير",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "84'",
-     "min": 84.0,
-     "type": "other",
-     "team": "آمد سبور",
-     "player": "إسماعيل دويو",
-     "detail": "Substitution"
-    }
-   ],
-   "as": 4,
-   "start": "2026-12-11T19:00:00+02:00",
-   "stats": {
-    "src": "espn.com",
-    "espn_id": "401888364",
-    "home": {
-     "fouls": "16",
-     "yellow": "2",
-     "red": "1",
-     "offsides": "2",
-     "corners": "7",
-     "saves": "3",
-     "possession": "55.9",
-     "shots": "16",
-     "shotsOnTarget": "7"
-    },
-    "away": {
-     "fouls": "15",
-     "yellow": "2",
-     "red": "0",
-     "offsides": "3",
-     "corners": "3",
-     "saves": "7",
-     "possession": "44.1",
-     "shots": "13",
-     "shotsOnTarget": "6"
-    }
-   }
-  },
-  "35|أوكسير|تولوز": {
-   "gid": 4735180,
-   "comp": "35",
-   "home": "أوكسير",
-   "away": "تولوز",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
-   "score": {
-    "أوكسير": -1,
-    "تولوز": -1
-   },
-   "events": [],
-   "as": -1,
-   "start": "2026-12-11T21:45:00+02:00",
-   "stats": null
-  },
-  "11|إلتشي|إشبيلية": {
-   "gid": 4750758,
+  "11|ليفانتي|ألافيس": {
+   "gid": 4750756,
    "comp": "11",
-   "home": "إلتشي",
-   "away": "إشبيلية",
+   "home": "ليفانتي",
+   "away": "ألافيس",
    "hs": -1,
    "status": "upcoming",
    "statusText": "لم تبدأ",
    "minute": null,
    "score": {
-    "إلتشي": -1,
-    "إشبيلية": -1
+    "ليفانتي": -1,
+    "ألافيس": -1
    },
    "events": [],
    "as": -1,
-   "start": "2026-12-11T22:00:00+02:00",
+   "start": "2026-12-12T15:00:00+02:00",
    "stats": null
   },
-  "649|القادسية|الفتح": {
-   "gid": 4789404,
-   "comp": "649",
-   "home": "القادسية",
-   "away": "الفتح",
-   "hs": 2,
-   "status": "finished",
-   "statusText": "انتهت",
+  "7|ليفربول|ليدز يونايتد": {
+   "gid": 4741954,
+   "comp": "7",
+   "home": "ليفربول",
+   "away": "ليدز يونايتد",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
    "minute": null,
    "score": {
-    "القادسية": 2,
-    "الفتح": 1
+    "ليفربول": -1,
+    "ليدز يونايتد": -1
    },
-   "events": [
-    {
-     "minute": "12'",
-     "min": 12.0,
-     "type": "yellow",
-     "team": "الفتح",
-     "player": "كينيدي بواتينغ",
-     "detail": null
-    },
-    {
-     "minute": "27'",
-     "min": 27.0,
-     "type": "goal",
-     "team": "القادسية",
-     "player": "ماتيو ريتيجي",
-     "detail": "1-0 · هدف ميداني · صناعة ناتشو فيرنانديز"
-    },
-    {
-     "minute": "30'",
-     "min": 30.0,
-     "type": "yellow",
-     "team": "القادسية",
-     "player": "جوليان فايغل",
-     "detail": null
-    },
-    {
-     "minute": "40'",
-     "min": 40.0,
-     "type": "goal",
-     "team": "الفتح",
-     "player": "مراد باتنا",
-     "detail": "1-1 · هدف ميداني · صناعة عبدالعزيز الفواز"
-    },
-    {
-     "minute": "59'",
-     "min": 59.0,
-     "type": "other",
-     "team": "الفتح",
-     "player": "حسام الصادق",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "63'",
-     "min": 63.0,
-     "type": "other",
-     "team": "القادسية",
-     "player": "عبدالعزيز العليوة",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "74'",
-     "min": 74.0,
-     "type": "other",
-     "team": "القادسية",
-     "player": "عبدالله آل سالم",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "74'",
-     "min": 74.0,
-     "type": "other",
-     "team": "القادسية",
-     "player": "محمد القحطاني",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "74'",
-     "min": 74.0,
-     "type": "other",
-     "team": "الفتح",
-     "player": "عبدالإله الخيبري",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "84'",
-     "min": 84.0,
-     "type": "other",
-     "team": "الفتح",
-     "player": "فهد عقيل الزبيدي",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "84'",
-     "min": 84.0,
-     "type": "other",
-     "team": "الفتح",
-     "player": "عبدالرحمن طلال الخيبري",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "84'",
-     "min": 84.0,
-     "type": "other",
-     "team": "الفتح",
-     "player": "روبن كيلدر",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "90'",
-     "min": 90.0,
-     "type": "goal",
-     "team": "القادسية",
-     "player": "محمد القحطاني",
-     "detail": "2-1 · هدف ميداني · صناعة عبدالله آل سالم"
-    },
-    {
-     "minute": "90'",
-     "min": 90.0,
-     "type": "yellow",
-     "team": "القادسية",
-     "player": "محمد القحطاني",
-     "detail": null
-    },
-    {
-     "minute": "90'",
-     "min": 90.0,
-     "type": "yellow",
-     "team": "القادسية",
-     "player": "مصعب الجوير",
-     "detail": null
-    },
-    {
-     "minute": "90'",
-     "min": 90.0,
-     "type": "yellow",
-     "team": "الفتح",
-     "player": "مراد باتنا",
-     "detail": null
-    },
-    {
-     "minute": "90'",
-     "min": 90.0,
-     "type": "other",
-     "team": "القادسية",
-     "player": "إياد هوسا",
-     "detail": "Substitution"
-    }
-   ],
-   "as": 1,
-   "start": "2026-12-11T13:40:00+02:00"
+   "events": [],
+   "as": -1,
+   "start": "2026-12-12T17:00:00+02:00",
+   "stats": null
   },
-  "649|الخلود|الهلال": {
-   "gid": 4789407,
-   "comp": "649",
-   "home": "الخلود",
-   "away": "الهلال",
-   "hs": 2,
-   "status": "finished",
-   "statusText": "انتهت",
+  "7|إبسويتش تاون|نيوكاسل يونايتد": {
+   "gid": 4741955,
+   "comp": "7",
+   "home": "إبسويتش تاون",
+   "away": "نيوكاسل يونايتد",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
    "minute": null,
    "score": {
-    "الخلود": 2,
-    "الهلال": 2
+    "إبسويتش تاون": -1,
+    "نيوكاسل يونايتد": -1
    },
-   "events": [
-    {
-     "minute": "9'",
-     "min": 9.0,
-     "type": "other",
-     "team": "الهلال",
-     "player": "روبين نيفيز",
-     "detail": "إضاعة الضّربات الجّزائيّة"
-    },
-    {
-     "minute": "24'",
-     "min": 24.0,
-     "type": "other",
-     "team": "الخلود",
-     "player": "سلطان الشهري",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "33'",
-     "min": 33.0,
-     "type": "goal",
-     "team": "الخلود",
-     "player": "إيكر كورتاجارينا",
-     "detail": "1-0 · هدف ميداني · صناعة أنطوان إيسومبا"
-    },
-    {
-     "minute": "45'",
-     "min": 45.0,
-     "type": "other",
-     "team": "الخلود",
-     "player": "محمد صوعان",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "46'",
-     "min": 46.0,
-     "type": "other",
-     "team": "الخلود",
-     "player": "محمد الرشيدي",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "55'",
-     "min": 55.0,
-     "type": "yellow",
-     "team": "الهلال",
-     "player": "أولي واتكينز",
-     "detail": null
-    },
-    {
-     "minute": "55'",
-     "min": 55.0,
-     "type": "yellow",
-     "team": "الخلود",
-     "player": "منصور كمارا",
-     "detail": null
-    },
-    {
-     "minute": "58'",
-     "min": 58.0,
-     "type": "yellow",
-     "team": "الهلال",
-     "player": "خاليدو كوليبالي",
-     "detail": null
-    },
-    {
-     "minute": "59'",
-     "min": 59.0,
-     "type": "yellow",
-     "team": "الهلال",
-     "player": "يوسف أكتشيشيك",
-     "detail": null
-    },
-    {
-     "minute": "65'",
-     "min": 65.0,
-     "type": "goal",
-     "team": "الهلال",
-     "player": "أولي واتكينز",
-     "detail": "1-1 · ركلة جزاء"
-    },
-    {
-     "minute": "66'",
-     "min": 66.0,
-     "type": "other",
-     "team": "الهلال",
-     "player": "حسان تمبكتي",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "67'",
-     "min": 67.0,
-     "type": "other",
-     "team": "الهلال",
-     "player": "سلطان مندش",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "83'",
-     "min": 83.0,
-     "type": "goal",
-     "team": "الهلال",
-     "player": "أولي واتكينز",
-     "detail": "1-2 · هدف ميداني · صناعة سلطان مندش"
-    },
-    {
-     "minute": "86'",
-     "min": 86.0,
-     "type": "yellow",
-     "team": "الهلال",
-     "player": "حسان تمبكتي",
-     "detail": null
-    },
-    {
-     "minute": "89'",
-     "min": 89.0,
-     "type": "other",
-     "team": "الخلود",
-     "player": "ياسين عطية الزبيدي",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "89'",
-     "min": 89.0,
-     "type": "other",
-     "team": "الهلال",
-     "player": "متعب الحربي",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "90'",
-     "min": 90.0,
-     "type": "goal",
-     "team": "الخلود",
-     "player": "إيكر كورتاجارينا",
-     "detail": "2-2 · هدف ميداني · صناعة محمد الرشيدي"
-    }
-   ],
-   "as": 2,
-   "start": "2026-12-11T16:50:00+02:00"
+   "events": [],
+   "as": -1,
+   "start": "2026-12-12T17:00:00+02:00",
+   "stats": null
   },
-  "649|الاتحاد|الأهلي": {
-   "gid": 4789408,
-   "comp": "649",
-   "home": "الاتحاد",
-   "away": "الأهلي",
-   "hs": 1,
-   "status": "live",
-   "statusText": "الشوط الثاني",
-   "minute": "81'",
+  "7|فولهام|برينتفورد": {
+   "gid": 4741957,
+   "comp": "7",
+   "home": "فولهام",
+   "away": "برينتفورد",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
    "score": {
-    "الاتحاد": 1,
-    "الأهلي": 1
+    "فولهام": -1,
+    "برينتفورد": -1
    },
-   "events": [
-    {
-     "minute": "10'",
-     "min": 10.0,
-     "type": "goal",
-     "team": "الأهلي",
-     "player": "ايفان توني",
-     "detail": "0-1 · ركلة جزاء"
-    },
-    {
-     "minute": "34'",
-     "min": 34.0,
-     "type": "yellow",
-     "team": "الأهلي",
-     "player": "محمد سليمان بكر",
-     "detail": null
-    },
-    {
-     "minute": "42'",
-     "min": 42.0,
-     "type": "yellow",
-     "team": "الأهلي",
-     "player": "زياد الجهني",
-     "detail": null
-    },
-    {
-     "minute": "45'",
-     "min": 45.0,
-     "type": "yellow",
-     "team": "الأهلي",
-     "player": "ايفان توني",
-     "detail": null
-    },
-    {
-     "minute": "60'",
-     "min": 60.0,
-     "type": "other",
-     "team": "الأهلي",
-     "player": "فراس البريكان",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "60'",
-     "min": 60.0,
-     "type": "other",
-     "team": "الأهلي",
-     "player": "ماثيوس غونسالفيس",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "63'",
-     "min": 63.0,
-     "type": "yellow",
-     "team": "الأهلي",
-     "player": "ماثيوس غونسالفيس",
-     "detail": null
-    },
-    {
-     "minute": "63'",
-     "min": 63.0,
-     "type": "yellow",
-     "team": "الاتحاد",
-     "player": "ستيفن بيرجوين\t",
-     "detail": null
-    },
-    {
-     "minute": "69'",
-     "min": 69.0,
-     "type": "other",
-     "team": "الاتحاد",
-     "player": "يوسف النصيري",
-     "detail": "Substitution"
-    },
-    {
-     "minute": "69'",
-     "min": 69.0,
-     "type": "yellow",
-     "team": "الاتحاد",
-     "player": "أحمد شراحيلي",
-     "detail": null
-    },
-    {
-     "minute": "80'",
-     "min": 80.0,
-     "type": "goal",
-     "team": "الاتحاد",
-     "player": "ستيفن بيرجوين\t",
-     "detail": "1-1 · ركلة جزاء"
-    }
-   ],
-   "as": 1,
-   "start": "2026-12-11T19:30:00+02:00"
+   "events": [],
+   "as": -1,
+   "start": "2026-12-12T17:00:00+02:00",
+   "stats": null
   },
-  "17|أودينيزي|فروزينوني": {
-   "gid": 4732591,
+  "11|فياريال|رايو فاييكانو": {
+   "gid": 4750751,
+   "comp": "11",
+   "home": "فياريال",
+   "away": "رايو فاييكانو",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "فياريال": -1,
+    "رايو فاييكانو": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-12T17:15:00+02:00",
+   "stats": null
+  },
+  "78|أيوب سبور|جلطة سراي": {
+   "gid": 4763722,
+   "comp": "78",
+   "home": "أيوب سبور",
+   "away": "جلطة سراي",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "أيوب سبور": -1,
+    "جلطة سراي": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-12T18:00:00+02:00",
+   "stats": null
+  },
+  "35|باريس سان جيرمان|باريس أف.سي.": {
+   "gid": 4735175,
+   "comp": "35",
+   "home": "باريس سان جيرمان",
+   "away": "باريس أف.سي.",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "باريس سان جيرمان": -1,
+    "باريس أف.سي.": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-12T18:15:00+02:00",
+   "stats": null
+  },
+  "7|مانشستر سيتي|تشيلسي": {
+   "gid": 4741953,
+   "comp": "7",
+   "home": "مانشستر سيتي",
+   "away": "تشيلسي",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "مانشستر سيتي": -1,
+    "تشيلسي": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-12T19:30:00+02:00",
+   "stats": null
+  },
+  "11|مالقا|برشلونة": {
+   "gid": 4750755,
+   "comp": "11",
+   "home": "مالقا",
+   "away": "برشلونة",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "مالقا": -1,
+    "برشلونة": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-12T19:30:00+02:00",
+   "stats": null
+  },
+  "35|نيس|لانس": {
+   "gid": 4735176,
+   "comp": "35",
+   "home": "نيس",
+   "away": "لانس",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "نيس": -1,
+    "لانس": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-12T21:45:00+02:00",
+   "stats": null
+  },
+  "35|لو آفر|لومان": {
+   "gid": 4735178,
+   "comp": "35",
+   "home": "لو آفر",
+   "away": "لومان",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "لو آفر": -1,
+    "لومان": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-12T21:45:00+02:00",
+   "stats": null
+  },
+  "35|بريست|تروا": {
+   "gid": 4735179,
+   "comp": "35",
+   "home": "بريست",
+   "away": "تروا",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "بريست": -1,
+    "تروا": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-12T21:45:00+02:00",
+   "stats": null
+  },
+  "35|أنجيه|ستراسبورج": {
+   "gid": 4735181,
+   "comp": "35",
+   "home": "أنجيه",
+   "away": "ستراسبورج",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "أنجيه": -1,
+    "ستراسبورج": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-12T21:45:00+02:00",
+   "stats": null
+  },
+  "11|ريال بيتيس|راسينج سانتاندير": {
+   "gid": 4750760,
+   "comp": "11",
+   "home": "ريال بيتيس",
+   "away": "راسينج سانتاندير",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "ريال بيتيس": -1,
+    "راسينج سانتاندير": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-12T22:00:00+02:00",
+   "stats": null
+  },
+  "649|نيوم|التعاون": {
+   "gid": 4789402,
+   "comp": "649",
+   "home": "نيوم",
+   "away": "التعاون",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "نيوم": -1,
+    "التعاون": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-12T14:40:00+02:00"
+  },
+  "649|الاتفاق|الحزم": {
+   "gid": 4789409,
+   "comp": "649",
+   "home": "الاتفاق",
+   "away": "الحزم",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "الاتفاق": -1,
+    "الحزم": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-12T16:25:00+02:00"
+  },
+  "649|النصر|الشباب": {
+   "gid": 4789405,
+   "comp": "649",
+   "home": "النصر",
+   "away": "الشباب",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "النصر": -1,
+    "الشباب": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-12T19:30:00+02:00"
+  },
+  "17|كالياري|فينيزيا": {
+   "gid": 4732599,
    "comp": "17",
-   "home": "أودينيزي",
-   "away": "فروزينوني",
+   "home": "كالياري",
+   "away": "فينيزيا",
    "hs": -1,
    "status": "upcoming",
    "statusText": "لم تبدأ",
    "minute": null,
    "score": {
-    "أودينيزي": -1,
-    "فروزينوني": -1
+    "كالياري": -1,
+    "فينيزيا": -1
    },
    "events": [],
    "as": -1,
-   "start": "2026-12-11T21:45:00+02:00",
+   "start": "2026-12-12T16:00:00+02:00",
    "stats": null
   },
-  "25|هامبورج|شالكة": {
-   "gid": 4755312,
-   "comp": "25",
-   "home": "هامبورج",
-   "away": "شالكة",
+  "17|ليتشي|ساسولو": {
+   "gid": 4732594,
+   "comp": "17",
+   "home": "ليتشي",
+   "away": "ساسولو",
    "hs": -1,
    "status": "upcoming",
    "statusText": "لم تبدأ",
    "minute": null,
    "score": {
-    "هامبورج": -1,
-    "شالكة": -1
+    "ليتشي": -1,
+    "ساسولو": -1
    },
    "events": [],
    "as": -1,
-   "start": "2026-12-11T21:30:00+02:00"
+   "start": "2026-12-12T19:00:00+02:00",
+   "stats": null
+  },
+  "17|كومو|بولونيا": {
+   "gid": 4732598,
+   "comp": "17",
+   "home": "كومو",
+   "away": "بولونيا",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "كومو": -1,
+    "بولونيا": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-12T21:45:00+02:00",
+   "stats": null
+  },
+  "25|بوروسيا دورتموند|أوغسبورغ": {
+   "gid": 4755317,
+   "comp": "25",
+   "home": "بوروسيا دورتموند",
+   "away": "أوغسبورغ",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "بوروسيا دورتموند": -1,
+    "أوغسبورغ": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-12T16:30:00+02:00"
+  },
+  "25|كولن|لايبزيج": {
+   "gid": 4755311,
+   "comp": "25",
+   "home": "كولن",
+   "away": "لايبزيج",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "كولن": -1,
+    "لايبزيج": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-12T16:30:00+02:00"
+  },
+  "25|بادربورن|إلفيرسبيرغ": {
+   "gid": 4755308,
+   "comp": "25",
+   "home": "بادربورن",
+   "away": "إلفيرسبيرغ",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "بادربورن": -1,
+    "إلفيرسبيرغ": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-12T16:30:00+02:00"
+  },
+  "25|شتوتجارت|يونيون برلين": {
+   "gid": 4755316,
+   "comp": "25",
+   "home": "شتوتجارت",
+   "away": "يونيون برلين",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "شتوتجارت": -1,
+    "يونيون برلين": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-12T16:30:00+02:00"
+  },
+  "25|بوروسيا مونشنجلادباخ|آينتراخت فرانكفورت": {
+   "gid": 4755313,
+   "comp": "25",
+   "home": "بوروسيا مونشنجلادباخ",
+   "away": "آينتراخت فرانكفورت",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "بوروسيا مونشنجلادباخ": -1,
+    "آينتراخت فرانكفورت": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-12T19:30:00+02:00"
   }
  }
 }
