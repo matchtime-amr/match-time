@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T22:08:14Z",
+ "generated": "2026-12-11T13:14:42.039Z",
  "day": "2026-12-11",
  "src": "365scores.com",
  "api": {
@@ -66,16 +66,81 @@
    "comp": "649",
    "home": "القادسية",
    "away": "الفتح",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 1,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": "75'",
    "score": {
-    "القادسية": -1,
-    "الفتح": -1
+    "القادسية": 1,
+    "الفتح": 1
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "12'",
+     "min": 12.0,
+     "type": "yellow",
+     "team": "الفتح",
+     "player": "كينيدي بواتينغ",
+     "detail": null
+    },
+    {
+     "minute": "27'",
+     "min": 27.0,
+     "type": "goal",
+     "team": "القادسية",
+     "player": "ماتيو ريتيجي",
+     "detail": "1-0 · هدف ميداني · صناعة ناتشو فيرنانديز"
+    },
+    {
+     "minute": "30'",
+     "min": 30.0,
+     "type": "yellow",
+     "team": "القادسية",
+     "player": "جوليان فايغل",
+     "detail": null
+    },
+    {
+     "minute": "40'",
+     "min": 40.0,
+     "type": "goal",
+     "team": "الفتح",
+     "player": "مراد باتنا",
+     "detail": "1-1 · هدف ميداني · صناعة عبدالعزيز الفواز"
+    },
+    {
+     "minute": "59'",
+     "min": 59.0,
+     "type": "other",
+     "team": "الفتح",
+     "player": "حسام الصادق",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "63'",
+     "min": 63.0,
+     "type": "other",
+     "team": "القادسية",
+     "player": "عبدالعزيز العليوة",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "74'",
+     "min": 74.0,
+     "type": "other",
+     "team": "القادسية",
+     "player": "عبدالله آل سالم",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "74'",
+     "min": 74.0,
+     "type": "other",
+     "team": "القادسية",
+     "player": "محمد القحطاني",
+     "detail": "Substitution"
+    }
+   ],
+   "as": 1,
    "start": "2026-12-11T13:40:00+02:00"
   },
   "649|الخلود|الهلال": {
