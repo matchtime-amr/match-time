@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T13:16:36.763Z",
+ "generated": "2026-12-11T16:21:27.129Z",
  "players": {
   "59": {
    "n": "Ivan Perisic",
@@ -651,6 +651,13 @@
    "team": null,
    "src": null,
    "at": "2026-12-10"
+  },
+  "4641": {
+   "n": "Salem Al-Dawsari",
+   "bd": "1991-08-19",
+   "team": "السعودية",
+   "src": "en.wikipedia.org/wiki/Salem_Al-Dawsari",
+   "at": "2026-12-11"
   },
   "4828": {
    "n": "Ahmad Asiri",
@@ -2584,12 +2591,26 @@
    "src": "en.wikipedia.org/wiki/Ziyad_Al-Sahafi",
    "at": "2026-12-09"
   },
+  "45531": {
+   "n": "Mohamed Kanno",
+   "bd": "1994-09-22",
+   "team": "السعودية",
+   "src": "en.wikipedia.org/wiki/Mohamed_Kanno",
+   "at": "2026-12-11"
+  },
   "45579": {
    "n": "Kai Havertz",
    "bd": "1999-06-11",
    "team": "ألمانيا",
    "src": "en.wikipedia.org/wiki/Kai_Havertz",
    "at": "2026-12-06"
+  },
+  "45638": {
+   "n": "Abdulrahman Al-Dawsari",
+   "bd": "1997-09-25",
+   "team": "السعودية",
+   "src": "en.wikipedia.org/wiki/Abdulrahman_Al-Dawsari",
+   "at": "2026-12-11"
   },
   "45734": {
    "n": "Karen Muradyan",
@@ -3710,6 +3731,13 @@
    "team": "بوركينا فاسو",
    "src": "en.wikipedia.org/wiki/Herv%C3%A9_Koffi",
    "at": "2026-12-10"
+  },
+  "55417": {
+   "n": "Grady Diangana",
+   "bd": "1998-04-19",
+   "team": "إنجلترا",
+   "src": "en.wikipedia.org/wiki/Grady_Diangana",
+   "at": "2026-12-11"
   },
   "55429": {
    "n": "Donyell Malen",
@@ -9234,6 +9262,13 @@
    "src": null,
    "at": "2026-12-06"
   },
+  "114676": {
+   "n": "Cem Üstündağ",
+   "bd": "2001-01-20",
+   "team": "النمسا",
+   "src": "en.wikipedia.org/wiki/Cem_%C3%9Cst%C3%BCnda%C4%9F",
+   "at": "2026-12-11"
+  },
   "114694": {
    "n": "Marlon Gomes",
    "bd": "2003-12-14",
@@ -10774,6 +10809,13 @@
    "src": "en.wikipedia.org/wiki/Ayyoub_Bouaddi",
    "at": "2026-12-05"
   },
+  "142749": {
+   "n": "Yusuf Akçiçek",
+   "bd": "2006-01-25",
+   "team": "تركيا",
+   "src": "en.wikipedia.org/wiki/Yusuf_Ak%C3%A7i%C3%A7ek",
+   "at": "2026-12-11"
+  },
   "142888": {
    "n": "Hamed Youssif Al-Shanqiti",
    "bd": null,
@@ -11438,6 +11480,13 @@
    "team": "إسكتلندا",
    "src": "en.wikipedia.org/wiki/Colby_Donovan",
    "at": "2026-12-09"
+  },
+  "176240": {
+   "n": "Loic Essomba",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-11"
   },
   "176275": {
    "n": "Yago Souza",
@@ -12581,5 +12630,5 @@
    "at": "2026-12-11"
   }
  },
- "count": 1797
+ "count": 1804
 }
