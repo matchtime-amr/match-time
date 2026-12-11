@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T22:12:27Z",
+ "generated": "2026-12-11T13:16:36.763Z",
  "players": {
   "59": {
    "n": "Ivan Perisic",
@@ -3599,6 +3599,13 @@
    "src": "en.wikipedia.org/wiki/Darwin_N%C3%BA%C3%B1ez",
    "at": "2026-12-09"
   },
+  "53818": {
+   "n": "Turki Al-Ammar",
+   "bd": "1999-09-23",
+   "team": "السعودية",
+   "src": "en.wikipedia.org/wiki/Turki_Al-Ammar",
+   "at": "2026-12-11"
+  },
   "53820": {
    "n": "Eddie Nketiah",
    "bd": "1999-05-30",
@@ -4571,6 +4578,13 @@
    "team": null,
    "src": null,
    "at": "2026-12-09"
+  },
+  "64506": {
+   "n": "Mateo Retegui",
+   "bd": "1999-04-29",
+   "team": "الأرجنتين",
+   "src": "en.wikipedia.org/wiki/Mateo_Retegui",
+   "at": "2026-12-11"
   },
   "64524": {
    "n": "Igor Jesus (footballer, born 2001)",
@@ -9934,6 +9948,13 @@
    "src": "en.wikipedia.org/wiki/Ousmane_Diomande",
    "at": "2026-12-05"
   },
+  "126434": {
+   "n": "Gabriele Calvani",
+   "bd": "2004-01-12",
+   "team": "إيطاليا",
+   "src": "en.wikipedia.org/wiki/Gabriele_Calvani",
+   "at": "2026-12-11"
+  },
   "126493": {
    "n": "Lewis Miley",
    "bd": "2006-05-01",
@@ -12237,6 +12258,13 @@
    "src": null,
    "at": "2026-12-08"
   },
+  "220117": {
+   "n": "Abdulaziz Al Fawaz",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-11"
+  },
   "220123": {
    "n": "Daniel Banjaqui",
    "bd": "2008-03-24",
@@ -12544,7 +12572,14 @@
    "team": null,
    "src": null,
    "at": "2026-12-06"
+  },
+  "251816": {
+   "n": "Ali Alamine",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-11"
   }
  },
- "count": 1792
+ "count": 1797
 }
