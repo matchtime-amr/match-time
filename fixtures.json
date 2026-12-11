@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T16:20:33.143Z",
+ "generated": "2026-12-11T19:15:48.804Z",
  "day": "2026-12-11",
  "fixtures": {
   "78|كورام بيليديسبور|آمد سبور": {
@@ -19,19 +19,164 @@
    "comp": "78",
    "home": "كورام بيليديسبور",
    "away": "آمد سبور",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 0,
+   "score_away": 4,
+   "status": "finished",
    "gid": 4763718,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
+    "status": "finished",
+    "statusText": "انتهت",
     "minute": null,
     "score": {
-     "كورام بيليديسبور": -1,
-     "آمد سبور": -1
+     "كورام بيليديسبور": 0,
+     "آمد سبور": 4
     },
-    "events": []
+    "events": [
+     {
+      "minute": "18'",
+      "min": 18.0,
+      "type": "goal",
+      "team": "آمد سبور",
+      "player": "كاجلار سويونكو",
+      "detail": "0-1 · هدف ذاتي"
+     },
+     {
+      "minute": "25'",
+      "min": 25.0,
+      "type": "yellow",
+      "team": "كورام بيليديسبور",
+      "player": "بوراك يلماز",
+      "detail": null
+     },
+     {
+      "minute": "32'",
+      "min": 32.0,
+      "type": "yellow",
+      "team": "كورام بيليديسبور",
+      "player": "يلبير رمضاني",
+      "detail": null
+     },
+     {
+      "minute": "39'",
+      "min": 39.0,
+      "type": "goal",
+      "team": "آمد سبور",
+      "player": "جيفت أوربان",
+      "detail": "0-2 · هدف ميداني · صناعة ييرا سور"
+     },
+     {
+      "minute": "45'",
+      "min": 45.0,
+      "type": "red",
+      "team": "كورام بيليديسبور",
+      "player": "خيسوس راميريز",
+      "detail": null
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "كورام بيليديسبور",
+      "player": "غوكتان غوروبوز",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "49'",
+      "min": 49.0,
+      "type": "yellow",
+      "team": "آمد سبور",
+      "player": "ييرا سور",
+      "detail": null
+     },
+     {
+      "minute": "51'",
+      "min": 51.0,
+      "type": "goal",
+      "team": "آمد سبور",
+      "player": "جيفت أوربان",
+      "detail": "0-3 · هدف ميداني · صناعة ييرا سور"
+     },
+     {
+      "minute": "54'",
+      "min": 54.0,
+      "type": "other",
+      "team": "كورام بيليديسبور",
+      "player": "أحمد إيلديز",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "54'",
+      "min": 54.0,
+      "type": "other",
+      "team": "كورام بيليديسبور",
+      "player": "هرفوي سمولتشيتش",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "55'",
+      "min": 55.0,
+      "type": "yellow",
+      "team": "كورام بيليديسبور",
+      "player": "أحمد إيلديز",
+      "detail": null
+     },
+     {
+      "minute": "56'",
+      "min": 56.0,
+      "type": "yellow",
+      "team": "آمد سبور",
+      "player": "صموئيل بالي",
+      "detail": null
+     },
+     {
+      "minute": "63'",
+      "min": 63.0,
+      "type": "goal",
+      "team": "آمد سبور",
+      "player": "صموئيل بالي",
+      "detail": "0-4 · هدف ميداني"
+     },
+     {
+      "minute": "65'",
+      "min": 65.0,
+      "type": "other",
+      "team": "كورام بيليديسبور",
+      "player": "ماركوس كارلسباك",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "66'",
+      "min": 66.0,
+      "type": "other",
+      "team": "آمد سبور",
+      "player": "محمد خليل",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "78'",
+      "min": 78.0,
+      "type": "other",
+      "team": "آمد سبور",
+      "player": "غوخان غول",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "84'",
+      "min": 84.0,
+      "type": "other",
+      "team": "آمد سبور",
+      "player": "ديلهان دمير",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "84'",
+      "min": 84.0,
+      "type": "other",
+      "team": "آمد سبور",
+      "player": "إسماعيل دويو",
+      "detail": "Substitution"
+     }
+    ]
    }
   },
   "35|أوكسير|تولوز": {
@@ -291,17 +436,17 @@
    "comp": "649",
    "home": "الخلود",
    "away": "الهلال",
-   "score_home": 1,
-   "score_away": 0,
-   "status": "live",
+   "score_home": 2,
+   "score_away": 2,
+   "status": "finished",
    "gid": 4789407,
    "live": {
-    "status": "live",
-    "statusText": "الشوط الثاني",
-    "minute": "61'",
+    "status": "finished",
+    "statusText": "انتهت",
+    "minute": null,
     "score": {
-     "الخلود": 1,
-     "الهلال": 0
+     "الخلود": 2,
+     "الهلال": 2
     },
     "events": [
      {
@@ -313,12 +458,36 @@
       "detail": "إضاعة الضّربات الجّزائيّة"
      },
      {
+      "minute": "24'",
+      "min": 24.0,
+      "type": "other",
+      "team": "الخلود",
+      "player": "سلطان الشهري",
+      "detail": "Substitution"
+     },
+     {
       "minute": "33'",
       "min": 33.0,
       "type": "goal",
       "team": "الخلود",
       "player": "إيكر كورتاجارينا",
       "detail": "1-0 · هدف ميداني · صناعة أنطوان إيسومبا"
+     },
+     {
+      "minute": "45'",
+      "min": 45.0,
+      "type": "other",
+      "team": "الخلود",
+      "player": "محمد صوعان",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "الخلود",
+      "player": "محمد الرشيدي",
+      "detail": "Substitution"
      },
      {
       "minute": "55'",
@@ -345,12 +514,76 @@
       "detail": null
      },
      {
-      "minute": "60'",
-      "min": 60.0,
+      "minute": "59'",
+      "min": 59.0,
       "type": "yellow",
       "team": "الهلال",
       "player": "يوسف أكتشيشيك",
       "detail": null
+     },
+     {
+      "minute": "65'",
+      "min": 65.0,
+      "type": "goal",
+      "team": "الهلال",
+      "player": "أولي واتكينز",
+      "detail": "1-1 · ركلة جزاء"
+     },
+     {
+      "minute": "66'",
+      "min": 66.0,
+      "type": "other",
+      "team": "الهلال",
+      "player": "حسان تمبكتي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "67'",
+      "min": 67.0,
+      "type": "other",
+      "team": "الهلال",
+      "player": "سلطان مندش",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "83'",
+      "min": 83.0,
+      "type": "goal",
+      "team": "الهلال",
+      "player": "أولي واتكينز",
+      "detail": "1-2 · هدف ميداني · صناعة سلطان مندش"
+     },
+     {
+      "minute": "86'",
+      "min": 86.0,
+      "type": "yellow",
+      "team": "الهلال",
+      "player": "حسان تمبكتي",
+      "detail": null
+     },
+     {
+      "minute": "89'",
+      "min": 89.0,
+      "type": "other",
+      "team": "الخلود",
+      "player": "ياسين عطية الزبيدي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "89'",
+      "min": 89.0,
+      "type": "other",
+      "team": "الهلال",
+      "player": "متعب الحربي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "goal",
+      "team": "الخلود",
+      "player": "إيكر كورتاجارينا",
+      "detail": "2-2 · هدف ميداني · صناعة محمد الرشيدي"
      }
     ]
    }
@@ -372,19 +605,108 @@
    "comp": "649",
    "home": "الاتحاد",
    "away": "الأهلي",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 1,
+   "score_away": 1,
+   "status": "live",
    "gid": 4789408,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": "81'",
     "score": {
-     "الاتحاد": -1,
-     "الأهلي": -1
+     "الاتحاد": 1,
+     "الأهلي": 1
     },
-    "events": []
+    "events": [
+     {
+      "minute": "10'",
+      "min": 10.0,
+      "type": "goal",
+      "team": "الأهلي",
+      "player": "ايفان توني",
+      "detail": "0-1 · ركلة جزاء"
+     },
+     {
+      "minute": "34'",
+      "min": 34.0,
+      "type": "yellow",
+      "team": "الأهلي",
+      "player": "محمد سليمان بكر",
+      "detail": null
+     },
+     {
+      "minute": "42'",
+      "min": 42.0,
+      "type": "yellow",
+      "team": "الأهلي",
+      "player": "زياد الجهني",
+      "detail": null
+     },
+     {
+      "minute": "45'",
+      "min": 45.0,
+      "type": "yellow",
+      "team": "الأهلي",
+      "player": "ايفان توني",
+      "detail": null
+     },
+     {
+      "minute": "60'",
+      "min": 60.0,
+      "type": "other",
+      "team": "الأهلي",
+      "player": "فراس البريكان",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "60'",
+      "min": 60.0,
+      "type": "other",
+      "team": "الأهلي",
+      "player": "ماثيوس غونسالفيس",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "63'",
+      "min": 63.0,
+      "type": "yellow",
+      "team": "الأهلي",
+      "player": "ماثيوس غونسالفيس",
+      "detail": null
+     },
+     {
+      "minute": "63'",
+      "min": 63.0,
+      "type": "yellow",
+      "team": "الاتحاد",
+      "player": "ستيفن بيرجوين\t",
+      "detail": null
+     },
+     {
+      "minute": "69'",
+      "min": 69.0,
+      "type": "other",
+      "team": "الاتحاد",
+      "player": "يوسف النصيري",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "69'",
+      "min": 69.0,
+      "type": "yellow",
+      "team": "الاتحاد",
+      "player": "أحمد شراحيلي",
+      "detail": null
+     },
+     {
+      "minute": "80'",
+      "min": 80.0,
+      "type": "goal",
+      "team": "الاتحاد",
+      "player": "ستيفن بيرجوين\t",
+      "detail": "1-1 · ركلة جزاء"
+     }
+    ]
    }
   },
   "17|أودينيزي|فروزينوني": {
@@ -452,5 +774,5 @@
    }
   }
  },
- "updated": "2026-12-11T16:16:42Z"
+ "updated": "2026-12-11T19:13:43Z"
 }
