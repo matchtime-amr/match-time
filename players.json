@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T16:21:27.129Z",
+ "generated": "2026-12-11T19:18:50.138Z",
  "players": {
   "59": {
    "n": "Ivan Perisic",
@@ -637,6 +637,13 @@
    "team": "الجزائر",
    "src": "en.wikipedia.org/wiki/Ramy_Bensebaini",
    "at": "2026-12-08"
+  },
+  "4625": {
+   "n": "Ahmed Sharahili",
+   "bd": "1994-07-06",
+   "team": "السعودية",
+   "src": "en.wikipedia.org/wiki/Ahmed_Sharahili",
+   "at": "2026-12-11"
   },
   "4629": {
    "n": "Abdullah Al-Hafith",
@@ -1512,6 +1519,13 @@
    "team": "إسبانيا",
    "src": "en.wikipedia.org/wiki/Alfonso_Pedraza",
    "at": "2026-12-06"
+  },
+  "15756": {
+   "n": "Steven Bergwijn",
+   "bd": "1997-10-08",
+   "team": "هولندا",
+   "src": "en.wikipedia.org/wiki/Steven_Bergwijn",
+   "at": "2026-12-11"
   },
   "16139": {
    "n": "Jérémie Boga",
@@ -2850,6 +2864,13 @@
    "src": "en.wikipedia.org/wiki/Valentin_Rosier",
    "at": "2026-12-06"
   },
+  "47438": {
+   "n": "Mukhtar Ali",
+   "bd": "1997-10-30",
+   "team": "السعودية",
+   "src": "en.wikipedia.org/wiki/Mukhtar_Ali",
+   "at": "2026-12-11"
+  },
   "47626": {
    "n": "Dean Henderson",
    "bd": "1997-03-12",
@@ -3290,6 +3311,13 @@
    "team": "إسبانيا",
    "src": "en.wikipedia.org/wiki/Alfonso_Herrero",
    "at": "2026-12-07"
+  },
+  "51025": {
+   "n": "Tete Morente",
+   "bd": "1996-12-02",
+   "team": "إسبانيا",
+   "src": "en.wikipedia.org/wiki/Tete_Morente",
+   "at": "2026-12-11"
   },
   "51037": {
    "n": "Moussa Sylla",
@@ -5279,6 +5307,13 @@
    "src": "en.wikipedia.org/wiki/Jon_Moncayola",
    "at": "2026-12-06"
   },
+  "69740": {
+   "n": "Vakoun Bayo",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-11"
+  },
   "69744": {
    "n": "Bruno Wilson",
    "bd": "1996-12-27",
@@ -6048,6 +6083,13 @@
    "team": "النرويج",
    "src": "en.wikipedia.org/wiki/Kristoffer_Haugen",
    "at": "2026-12-08"
+  },
+  "77074": {
+   "n": "Aron Dønnum",
+   "bd": "1998-04-20",
+   "team": "النرويج",
+   "src": "en.wikipedia.org/wiki/Aron_D%C3%B8nnum",
+   "at": "2026-12-11"
   },
   "77081": {
    "n": "Nikita Haikin",
@@ -8015,6 +8057,13 @@
    "team": "البرازيل",
    "src": "en.wikipedia.org/wiki/Du_Queiroz",
    "at": "2026-12-08"
+  },
+  "99385": {
+   "n": "Mohamed Abdelrahman",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-11"
   },
   "99450": {
    "n": "Giuliano Simeone",
@@ -10073,6 +10122,13 @@
    "team": "فرنسا",
    "src": "en.wikipedia.org/wiki/Valentin_Atangana",
    "at": "2026-12-10"
+  },
+  "128972": {
+   "n": "George Ilenikhena",
+   "bd": "2006-08-16",
+   "team": "نيجيريا",
+   "src": "en.wikipedia.org/wiki/George_Ilenikhena",
+   "at": "2026-12-11"
   },
   "129088": {
    "n": "Michał Gurgul",
@@ -12342,6 +12398,13 @@
    "src": "en.wikipedia.org/wiki/Khaled_Al-Shamrani",
    "at": "2026-12-07"
   },
+  "222334": {
+   "n": "Tidiane Devernois",
+   "bd": "2007-10-18",
+   "team": "فرنسا",
+   "src": "en.wikipedia.org/wiki/Tidiane_Devernois",
+   "at": "2026-12-11"
+  },
   "222490": {
    "n": "Hussam Majrashi",
    "bd": null,
@@ -12630,5 +12693,5 @@
    "at": "2026-12-11"
   }
  },
- "count": 1804
+ "count": 1813
 }
