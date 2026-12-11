@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T13:14:42.039Z",
+ "generated": "2026-12-11T16:20:33.143Z",
  "day": "2026-12-11",
  "src": "365scores.com",
  "api": {
@@ -66,12 +66,12 @@
    "comp": "649",
    "home": "القادسية",
    "away": "الفتح",
-   "hs": 1,
-   "status": "live",
-   "statusText": "الشوط الثاني",
-   "minute": "75'",
+   "hs": 2,
+   "status": "finished",
+   "statusText": "انتهت",
+   "minute": null,
    "score": {
-    "القادسية": 1,
+    "القادسية": 2,
     "الفتح": 1
    },
    "events": [
@@ -138,6 +138,78 @@
      "team": "القادسية",
      "player": "محمد القحطاني",
      "detail": "Substitution"
+    },
+    {
+     "minute": "74'",
+     "min": 74.0,
+     "type": "other",
+     "team": "الفتح",
+     "player": "عبدالإله الخيبري",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "84'",
+     "min": 84.0,
+     "type": "other",
+     "team": "الفتح",
+     "player": "فهد عقيل الزبيدي",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "84'",
+     "min": 84.0,
+     "type": "other",
+     "team": "الفتح",
+     "player": "عبدالرحمن طلال الخيبري",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "84'",
+     "min": 84.0,
+     "type": "other",
+     "team": "الفتح",
+     "player": "روبن كيلدر",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "goal",
+     "team": "القادسية",
+     "player": "محمد القحطاني",
+     "detail": "2-1 · هدف ميداني · صناعة عبدالله آل سالم"
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "yellow",
+     "team": "القادسية",
+     "player": "محمد القحطاني",
+     "detail": null
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "yellow",
+     "team": "القادسية",
+     "player": "مصعب الجوير",
+     "detail": null
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "yellow",
+     "team": "الفتح",
+     "player": "مراد باتنا",
+     "detail": null
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "other",
+     "team": "القادسية",
+     "player": "إياد هوسا",
+     "detail": "Substitution"
     }
    ],
    "as": 1,
@@ -148,16 +220,65 @@
    "comp": "649",
    "home": "الخلود",
    "away": "الهلال",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 1,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": "61'",
    "score": {
-    "الخلود": -1,
-    "الهلال": -1
+    "الخلود": 1,
+    "الهلال": 0
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "9'",
+     "min": 9.0,
+     "type": "other",
+     "team": "الهلال",
+     "player": "روبين نيفيز",
+     "detail": "إضاعة الضّربات الجّزائيّة"
+    },
+    {
+     "minute": "33'",
+     "min": 33.0,
+     "type": "goal",
+     "team": "الخلود",
+     "player": "إيكر كورتاجارينا",
+     "detail": "1-0 · هدف ميداني · صناعة أنطوان إيسومبا"
+    },
+    {
+     "minute": "55'",
+     "min": 55.0,
+     "type": "yellow",
+     "team": "الهلال",
+     "player": "أولي واتكينز",
+     "detail": null
+    },
+    {
+     "minute": "55'",
+     "min": 55.0,
+     "type": "yellow",
+     "team": "الخلود",
+     "player": "منصور كمارا",
+     "detail": null
+    },
+    {
+     "minute": "58'",
+     "min": 58.0,
+     "type": "yellow",
+     "team": "الهلال",
+     "player": "خاليدو كوليبالي",
+     "detail": null
+    },
+    {
+     "minute": "60'",
+     "min": 60.0,
+     "type": "yellow",
+     "team": "الهلال",
+     "player": "يوسف أكتشيشيك",
+     "detail": null
+    }
+   ],
+   "as": 0,
    "start": "2026-12-11T16:50:00+02:00"
   },
   "649|الاتحاد|الأهلي": {
