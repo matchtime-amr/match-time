@@ -1,3 +1,7 @@
+// IMPORTANT ORDER (learned 12 Dec 2026): this script reads plan.json from ITS OWN cwd (/downloads/mv).
+// plan.mjs writes plan.json into /downloads/pwa/pwa. If you do not copy it first, the search is built
+// from the PREVIOUS cycle's plan and the newest matches are never searched (buttons go missing).
+// Correct cycle: hl.mjs -> merge.mjs -> feedfilter.py -> plan.mjs -> cp <pwa>/plan.json ./plan.json -> mkjs.mjs -> search.js
 import fs from 'fs';
 const plan = JSON.parse(fs.readFileSync('plan.json', 'utf8'));
 const qs = plan.flatMap(p => p.queries.map(q => ({ id: p.id, q })));
