@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T16:21:28.089Z",
+ "generated": "2026-12-12T19:26:38.150Z",
  "players": {
   "59": {
    "n": "Ivan Perisic",
@@ -476,6 +476,13 @@
    "team": "ألمانيا",
    "src": "en.wikipedia.org/wiki/Kevin_Trapp",
    "at": "2026-12-05"
+  },
+  "2677": {
+   "n": "Marc-Oliver Kempf",
+   "bd": "1995-01-28",
+   "team": "ألمانيا",
+   "src": "en.wikipedia.org/wiki/Marc-Oliver_Kempf",
+   "at": "2026-12-12"
   },
   "2695": {
    "n": "Oliver Baumann",
@@ -1722,6 +1729,13 @@
    "team": "الأوروغواي",
    "src": "en.wikipedia.org/wiki/Rodrigo_Bentancur",
    "at": "2026-12-06"
+  },
+  "14910": {
+   "n": "Florian Sotoca",
+   "bd": "1990-10-25",
+   "team": "فرنسا",
+   "src": "en.wikipedia.org/wiki/Florian_Sotoca",
+   "at": "2026-12-12"
   },
   "15089": {
    "n": "Johan Mojica",
@@ -3179,6 +3193,13 @@
    "src": "en.wikipedia.org/wiki/%C3%89douard_Mendy",
    "at": "2026-12-10"
   },
+  "46798": {
+   "n": "Mama Baldé",
+   "bd": "1997-11-06",
+   "team": "غينيا بيساو",
+   "src": "en.wikipedia.org/wiki/Mama_Bald%C3%A9",
+   "at": "2026-12-12"
+  },
   "46883": {
    "n": "Eberechi Eze",
    "bd": "1998-06-29",
@@ -3473,6 +3494,13 @@
    "src": "en.wikipedia.org/wiki/Timothy_Weah",
    "at": "2026-12-06"
   },
+  "48934": {
+   "n": "Jordan Lefort",
+   "bd": "1993-08-09",
+   "team": "فرنسا",
+   "src": "en.wikipedia.org/wiki/Jordan_Lefort",
+   "at": "2026-12-12"
+  },
   "48956": {
    "n": "Steve Solvet",
    "bd": "1996-03-20",
@@ -3563,6 +3591,13 @@
    "team": "الدنمارك",
    "src": "en.wikipedia.org/wiki/Morten_Frendrup",
    "at": "2026-12-06"
+  },
+  "49646": {
+   "n": "Jens Odgaard",
+   "bd": "1999-03-31",
+   "team": "الدنمارك",
+   "src": "en.wikipedia.org/wiki/Jens_Odgaard",
+   "at": "2026-12-12"
   },
   "49659": {
    "n": "Victor Torp",
@@ -3787,6 +3822,13 @@
    "team": "إسبانيا",
    "src": "en.wikipedia.org/wiki/Miguel_Loureiro",
    "at": "2026-12-05"
+  },
+  "51001": {
+   "n": "Juan Berrocal",
+   "bd": "1999-02-05",
+   "team": "إسبانيا",
+   "src": "en.wikipedia.org/wiki/Juan_Berrocal",
+   "at": "2026-12-12"
   },
   "51013": {
    "n": "Juan Miranda",
@@ -5923,6 +5965,13 @@
    "src": null,
    "at": "2026-12-09"
   },
+  "68870": {
+   "n": "André Almeida",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-12"
+  },
   "68884": {
    "n": "Zaidu Sanusi",
    "bd": "1997-06-13",
@@ -6084,6 +6133,13 @@
    "src": "en.wikipedia.org/wiki/F%C3%A1bio_Silva_(footballer%2C_born_2002)",
    "at": "2026-12-08"
   },
+  "69905": {
+   "n": "Rodrigo Riquelme",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-12"
+  },
   "69910": {
    "n": "Umut Meraş",
    "bd": "1995-12-20",
@@ -6103,6 +6159,13 @@
    "bd": null,
    "team": null,
    "src": null,
+   "at": "2026-12-12"
+  },
+  "70195": {
+   "n": "Samuele Ricci",
+   "bd": "2001-08-21",
+   "team": "إيطاليا",
+   "src": "en.wikipedia.org/wiki/Samuele_Ricci",
    "at": "2026-12-12"
   },
   "70252": {
@@ -6545,6 +6608,13 @@
    "team": "هولندا",
    "src": "en.wikipedia.org/wiki/Pascal_Struijk",
    "at": "2026-12-05"
+  },
+  "73261": {
+   "n": "Giovanni Reyna",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-12"
   },
   "73316": {
    "n": "Pablo Martínez",
@@ -7196,6 +7266,13 @@
    "team": "غامبيا",
    "src": "en.wikipedia.org/wiki/Alieu_Fadera",
    "at": "2026-12-07"
+  },
+  "78614": {
+   "n": "Juan Cruz",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-12"
   },
   "78644": {
    "n": "Henrik Heggheim",
@@ -8569,6 +8646,13 @@
    "src": null,
    "at": "2026-12-10"
   },
+  "87891": {
+   "n": "Jeyland Mitchell",
+   "bd": "2004-09-29",
+   "team": "كوستاريكا",
+   "src": "en.wikipedia.org/wiki/Jeyland_Mitchell",
+   "at": "2026-12-12"
+  },
   "87959": {
    "n": "Mario Stroeykens",
    "bd": "2004-09-29",
@@ -9862,6 +9946,13 @@
    "bd": null,
    "team": null,
    "src": null,
+   "at": "2026-12-12"
+  },
+  "105487": {
+   "n": "Dani Lorenzo",
+   "bd": "2003-04-05",
+   "team": "إسبانيا",
+   "src": "en.wikipedia.org/wiki/Dani_Lorenzo",
    "at": "2026-12-12"
   },
   "105501": {
@@ -11306,6 +11397,13 @@
    "src": "en.wikipedia.org/wiki/Benjamin_Cremaschi",
    "at": "2026-12-06"
   },
+  "125426": {
+   "n": "Facundo González",
+   "bd": "2003-06-06",
+   "team": "الأوروغواي",
+   "src": "en.wikipedia.org/wiki/Facundo_Gonz%C3%A1lez",
+   "at": "2026-12-12"
+  },
   "125698": {
    "n": "Seif Elkhashab",
    "bd": null,
@@ -11340,6 +11438,13 @@
    "team": "المغرب",
    "src": "en.wikipedia.org/wiki/Redouane_Halhal",
    "at": "2026-12-07"
+  },
+  "125894": {
+   "n": "Hugo Picard",
+   "bd": "2003-05-09",
+   "team": "فرنسا",
+   "src": "en.wikipedia.org/wiki/Hugo_Picard",
+   "at": "2026-12-12"
   },
   "125949": {
    "n": "Wouter Goes",
@@ -11586,6 +11691,13 @@
    "src": "en.wikipedia.org/wiki/Niko_Sigur",
    "at": "2026-12-10"
   },
+  "131250": {
+   "n": "Jayden Addai",
+   "bd": "2005-08-26",
+   "team": "هولندا",
+   "src": "en.wikipedia.org/wiki/Jayden_Addai",
+   "at": "2026-12-12"
+  },
   "131640": {
    "n": "Mika Godts",
    "bd": "2005-06-07",
@@ -11831,6 +11943,13 @@
    "src": "en.wikipedia.org/wiki/Bonheur_Mugisha",
    "at": "2026-12-11"
   },
+  "135397": {
+   "n": "Franjo Ivanović",
+   "bd": "2003-10-01",
+   "team": "كرواتيا",
+   "src": "en.wikipedia.org/wiki/Franjo_Ivanovi%C4%87",
+   "at": "2026-12-12"
+  },
   "135404": {
    "n": "Teddy Okou",
    "bd": "1998-05-15",
@@ -11893,6 +12012,13 @@
    "team": "ألمانيا",
    "src": "en.wikipedia.org/wiki/Mattes_Hansen",
    "at": "2026-12-11"
+  },
+  "135704": {
+   "n": "Joseph Nonge",
+   "bd": "2005-05-15",
+   "team": "بلجيكا",
+   "src": "en.wikipedia.org/wiki/Joseph_Nonge",
+   "at": "2026-12-12"
   },
   "135726": {
    "n": "Mariano Troilo",
@@ -13035,6 +13161,13 @@
    "src": "en.wikipedia.org/wiki/Mark_Zabukovnik",
    "at": "2026-12-09"
   },
+  "173501": {
+   "n": "Andrija Bulatović",
+   "bd": "2006-12-27",
+   "team": "الجبل الأسود",
+   "src": "en.wikipedia.org/wiki/Andrija_Bulatovi%C4%87",
+   "at": "2026-12-12"
+  },
   "173739": {
    "n": "Soumaïla Diabaté",
    "bd": "2004-11-22",
@@ -13432,7 +13565,7 @@
    "bd": null,
    "team": null,
    "src": null,
-   "at": "2026-12-07"
+   "at": "2026-12-12"
   },
   "179716": {
    "n": "Arthur Avom",
@@ -13658,6 +13791,13 @@
    "src": "en.wikipedia.org/wiki/Quentin_Ndjantou",
    "at": "2026-12-12"
   },
+  "194609": {
+   "n": "Djibril Coulibaly",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-12"
+  },
   "194685": {
    "n": "Eduardo Felicíssimo",
    "bd": "2007-01-08",
@@ -13723,6 +13863,13 @@
   },
   "197636": {
    "n": "Rakan Al-Ghamdi",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-12"
+  },
+  "197744": {
+   "n": "Rafa Rodríguez",
    "bd": null,
    "team": null,
    "src": null,
@@ -14504,7 +14651,14 @@
    "team": null,
    "src": null,
    "at": "2026-12-11"
+  },
+  "272307": {
+   "n": "Óscar González",
+   "bd": null,
+   "team": null,
+   "src": null,
+   "at": "2026-12-12"
   }
  },
- "count": 2072
+ "count": 2094
 }
