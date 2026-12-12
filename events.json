@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T22:23:39.479Z",
+ "generated": "2026-12-12T13:13:26.343Z",
  "day": "2026-12-12",
  "src": "365scores.com",
  "api": {
@@ -12,18 +12,52 @@
    "comp": "11",
    "home": "ليفانتي",
    "away": "ألافيس",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 1,
+   "status": "live",
+   "statusText": "الشوط الأول",
+   "minute": "12'",
    "score": {
-    "ليفانتي": -1,
-    "ألافيس": -1
+    "ليفانتي": 1,
+    "ألافيس": 0
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "5'",
+     "min": 5.0,
+     "type": "goal",
+     "team": "ليفانتي",
+     "player": "بيتار راتكوف",
+     "detail": "1-0 · هدف ميداني · صناعة أدريان دي لا فوينتي"
+    }
+   ],
+   "as": 0,
    "start": "2026-12-12T15:00:00+02:00",
-   "stats": null
+   "stats": {
+    "src": "espn.com",
+    "espn_id": "401883089",
+    "home": {
+     "fouls": "1",
+     "yellow": "0",
+     "red": "0",
+     "offsides": "0",
+     "corners": "0",
+     "saves": "0",
+     "possession": "77.9",
+     "shots": "1",
+     "shotsOnTarget": "0"
+    },
+    "away": {
+     "fouls": "3",
+     "yellow": "0",
+     "red": "0",
+     "offsides": "0",
+     "corners": "0",
+     "saves": "0",
+     "possession": "22.1",
+     "shots": "0",
+     "shotsOnTarget": "0"
+    }
+   }
   },
   "7|ليفربول|ليدز يونايتد": {
    "gid": 4741954,
@@ -264,16 +298,16 @@
    "comp": "649",
    "home": "نيوم",
    "away": "التعاون",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 0,
+   "status": "live",
+   "statusText": "الشوط الأول",
+   "minute": "33'",
    "score": {
-    "نيوم": -1,
-    "التعاون": -1
+    "نيوم": 0,
+    "التعاون": 0
    },
    "events": [],
-   "as": -1,
+   "as": 0,
    "start": "2026-12-12T14:40:00+02:00"
   },
   "649|الاتفاق|الحزم": {
@@ -308,7 +342,7 @@
    },
    "events": [],
    "as": -1,
-   "start": "2026-12-12T19:30:00+02:00"
+   "start": "2026-12-12T18:00:00+02:00"
   },
   "17|كالياري|فينيزيا": {
    "gid": 4732599,
