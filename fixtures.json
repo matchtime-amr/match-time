@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T13:13:26.343Z",
+ "generated": "2026-12-12T16:13:14.135Z",
  "day": "2026-12-12",
  "fixtures": {
   "11|ليفانتي|ألافيس": {
@@ -19,17 +19,17 @@
    "comp": "11",
    "home": "ليفانتي",
    "away": "ألافيس",
-   "score_home": 1,
-   "score_away": 0,
-   "status": "live",
+   "score_home": 3,
+   "score_away": 3,
+   "status": "finished",
    "gid": 4750756,
    "live": {
-    "status": "live",
-    "statusText": "الشوط الأول",
-    "minute": "12'",
+    "status": "finished",
+    "statusText": "انتهت",
+    "minute": null,
     "score": {
-     "ليفانتي": 1,
-     "ألافيس": 0
+     "ليفانتي": 3,
+     "ألافيس": 3
     },
     "events": [
      {
@@ -39,6 +39,214 @@
       "team": "ليفانتي",
       "player": "بيتار راتكوف",
       "detail": "1-0 · هدف ميداني · صناعة أدريان دي لا فوينتي"
+     },
+     {
+      "minute": "18'",
+      "min": 18.0,
+      "type": "other",
+      "team": "ليفانتي",
+      "player": "إيفان روميرو",
+      "detail": "Woodwork"
+     },
+     {
+      "minute": "18'",
+      "min": 18.0,
+      "type": "goal",
+      "team": "ليفانتي",
+      "player": "بيتار راتكوف",
+      "detail": "2-0 · هدف ميداني"
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "ألافيس",
+      "player": "جوني كاسترو",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "ألافيس",
+      "player": "كارليس ألينيا",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "ألافيس",
+      "player": "عبد الرحمن رباش",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "51'",
+      "min": 51.0,
+      "type": "goal",
+      "team": "ليفانتي",
+      "player": "بيتار راتكوف",
+      "detail": "3-0 · هدف ميداني · صناعة ناتشو بيريز"
+     },
+     {
+      "minute": "56'",
+      "min": 56.0,
+      "type": "goal",
+      "team": "ألافيس",
+      "player": "توني مارتينيز",
+      "detail": "3-1 · هدف ميداني · صناعة انخيل بيريز"
+     },
+     {
+      "minute": "57'",
+      "min": 57.0,
+      "type": "other",
+      "team": "ألافيس",
+      "player": "ميغيل رودريغيز",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "62'",
+      "min": 62.0,
+      "type": "other",
+      "team": "ألافيس",
+      "player": "ميغيل رودريغيز",
+      "detail": "Woodwork"
+     },
+     {
+      "minute": "64'",
+      "min": 64.0,
+      "type": "goal",
+      "team": "ألافيس",
+      "player": "توني مارتينيز",
+      "detail": "3-2 · ركلة جزاء"
+     },
+     {
+      "minute": "65'",
+      "min": 65.0,
+      "type": "other",
+      "team": "ليفانتي",
+      "player": "هوغو سوتيلو",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "65'",
+      "min": 65.0,
+      "type": "other",
+      "team": "ليفانتي",
+      "player": "إيتا يونج",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "71'",
+      "min": 71.0,
+      "type": "yellow",
+      "team": "ليفانتي",
+      "player": "اليكس بريمو",
+      "detail": null
+     },
+     {
+      "minute": "72'",
+      "min": 72.0,
+      "type": "other",
+      "team": "ليفانتي",
+      "player": "تياغو فرنانديز",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "80'",
+      "min": 80.0,
+      "type": "yellow",
+      "team": "ليفانتي",
+      "player": "إيتا يونج",
+      "detail": null
+     },
+     {
+      "minute": "83'",
+      "min": 83.0,
+      "type": "other",
+      "team": "ليفانتي",
+      "player": "فيكتور غارسيا",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "84'",
+      "min": 84.0,
+      "type": "other",
+      "team": "ليفانتي",
+      "player": "باكو كورتيس",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "85'",
+      "min": 85.0,
+      "type": "other",
+      "team": "ألافيس",
+      "player": "أيتور ماناس",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "88'",
+      "min": 88.0,
+      "type": "yellow",
+      "team": "ألافيس",
+      "player": "فيل كوسكي",
+      "detail": null
+     },
+     {
+      "minute": "89'",
+      "min": 89.0,
+      "type": "yellow",
+      "team": "ليفانتي",
+      "player": "داني ريكينا",
+      "detail": null
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "red",
+      "team": "ألافيس",
+      "player": "انطونيو سيلفا",
+      "detail": null
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "yellow",
+      "team": "ليفانتي",
+      "player": "جون أندر أولاساغاستي",
+      "detail": null
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "yellow",
+      "team": "ليفانتي",
+      "player": "هوغو سوتيلو",
+      "detail": null
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "yellow",
+      "team": "ليفانتي",
+      "player": "ماثيو رايان",
+      "detail": null
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "goal",
+      "team": "ألافيس",
+      "player": "توني مارتينيز",
+      "detail": "3-3 · ركلة جزاء"
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "yellow",
+      "team": "ألافيس",
+      "player": "كارلوس بينافيديز",
+      "detail": null
      }
     ]
    }
@@ -67,17 +275,17 @@
    "comp": "7",
    "home": "ليفربول",
    "away": "ليدز يونايتد",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 0,
+   "score_away": 0,
+   "status": "live",
    "gid": 4741954,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": "54'",
     "score": {
-     "ليفربول": -1,
-     "ليدز يونايتد": -1
+     "ليفربول": 0,
+     "ليدز يونايتد": 0
     },
     "events": []
    }
@@ -99,19 +307,84 @@
    "comp": "7",
    "home": "إبسويتش تاون",
    "away": "نيوكاسل يونايتد",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 0,
+   "score_away": 3,
+   "status": "live",
    "gid": 4741955,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": "55'",
     "score": {
-     "إبسويتش تاون": -1,
-     "نيوكاسل يونايتد": -1
+     "إبسويتش تاون": 0,
+     "نيوكاسل يونايتد": 3
     },
-    "events": []
+    "events": [
+     {
+      "minute": "1'",
+      "min": 1.0,
+      "type": "goal",
+      "team": "نيوكاسل يونايتد",
+      "player": "ماتياس باردو",
+      "detail": "0-1 · هدف ميداني · صناعة جاكوب ميرفي"
+     },
+     {
+      "minute": "7'",
+      "min": 7.0,
+      "type": "goal",
+      "team": "نيوكاسل يونايتد",
+      "player": "ماتياس باردو",
+      "detail": "0-2 · هدف ميداني · صناعة جاكوب ميرفي"
+     },
+     {
+      "minute": "9'",
+      "min": 9.0,
+      "type": "goal",
+      "team": "نيوكاسل يونايتد",
+      "player": "دارا أوشي",
+      "detail": "0-3 · هدف ذاتي"
+     },
+     {
+      "minute": "44'",
+      "min": 44.0,
+      "type": "yellow",
+      "team": "إبسويتش تاون",
+      "player": "عيسى ديوب",
+      "detail": null
+     },
+     {
+      "minute": "45+1'",
+      "min": 46.0,
+      "type": "other",
+      "team": "إبسويتش تاون",
+      "player": "آزور ماتوسيوا",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "إبسويتش تاون",
+      "player": "زيان فليمنج",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "45+1'",
+      "min": 46.0,
+      "type": "other",
+      "team": "إبسويتش تاون",
+      "player": "سيدريك كيبري",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "49'",
+      "min": 49.0,
+      "type": "yellow",
+      "team": "إبسويتش تاون",
+      "player": "عزيز أوتارا",
+      "detail": null
+     }
+    ]
    }
   },
   "7|فولهام|برينتفورد": {
@@ -131,19 +404,60 @@
    "comp": "7",
    "home": "فولهام",
    "away": "برينتفورد",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 0,
+   "score_away": 2,
+   "status": "live",
    "gid": 4741957,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": "51'",
     "score": {
-     "فولهام": -1,
-     "برينتفورد": -1
+     "فولهام": 0,
+     "برينتفورد": 2
     },
-    "events": []
+    "events": [
+     {
+      "minute": "5'",
+      "min": 5.0,
+      "type": "goal",
+      "team": "برينتفورد",
+      "player": "جيدون أنتوني",
+      "detail": "0-1 · هدف ميداني"
+     },
+     {
+      "minute": "9'",
+      "min": 9.0,
+      "type": "yellow",
+      "team": "فولهام",
+      "player": "خورخي كوينكا",
+      "detail": null
+     },
+     {
+      "minute": "12'",
+      "min": 12.0,
+      "type": "goal",
+      "team": "برينتفورد",
+      "player": "كيني لويس-بوتير",
+      "detail": "0-2 · هدف ميداني"
+     },
+     {
+      "minute": "14'",
+      "min": 14.0,
+      "type": "yellow",
+      "team": "فولهام",
+      "player": "شيا شارليس",
+      "detail": null
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "برينتفورد",
+      "player": "ماثياس ينسين",
+      "detail": "Substitution"
+     }
+    ]
    }
   },
   "11|فياريال|رايو فاييكانو": {
@@ -163,19 +477,36 @@
    "comp": "11",
    "home": "فياريال",
    "away": "رايو فاييكانو",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 1,
+   "score_away": 0,
+   "status": "live",
    "gid": 4750751,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "شوط",
+    "minute": "45'",
     "score": {
-     "فياريال": -1,
-     "رايو فاييكانو": -1
+     "فياريال": 1,
+     "رايو فاييكانو": 0
     },
-    "events": []
+    "events": [
+     {
+      "minute": "18'",
+      "min": 18.0,
+      "type": "goal",
+      "team": "فياريال",
+      "player": "نيكولاس بيبي",
+      "detail": "1-0 · هدف ميداني · صناعة ألبرتو موليرو"
+     },
+     {
+      "minute": "45'",
+      "min": 45.0,
+      "type": "yellow",
+      "team": "رايو فاييكانو",
+      "player": "بيدرو دياز",
+      "detail": null
+     }
+    ]
    }
   },
   "78|أيوب سبور|جلطة سراي": {
@@ -202,17 +533,17 @@
    "comp": "78",
    "home": "أيوب سبور",
    "away": "جلطة سراي",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 0,
+   "score_away": 0,
+   "status": "live",
    "gid": 4763722,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الأول",
+    "minute": "13'",
     "score": {
-     "أيوب سبور": -1,
-     "جلطة سراي": -1
+     "أيوب سبور": 0,
+     "جلطة سراي": 0
     },
     "events": []
    }
@@ -527,17 +858,98 @@
    "away": "التعاون",
    "score_home": 0,
    "score_away": 0,
-   "status": "live",
+   "status": "finished",
    "gid": 4789402,
    "live": {
-    "status": "live",
-    "statusText": "الشوط الأول",
-    "minute": "33'",
+    "status": "finished",
+    "statusText": "انتهت",
+    "minute": null,
     "score": {
      "نيوم": 0,
      "التعاون": 0
     },
-    "events": []
+    "events": [
+     {
+      "minute": "45+1'",
+      "min": 46.0,
+      "type": "other",
+      "team": "التعاون",
+      "player": "بارفيه غياغون",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "60'",
+      "min": 60.0,
+      "type": "yellow",
+      "team": "التعاون",
+      "player": "ناصر عبدالله الهليل",
+      "detail": null
+     },
+     {
+      "minute": "61'",
+      "min": 61.0,
+      "type": "other",
+      "team": "التعاون",
+      "player": "يونس البحراوي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "64'",
+      "min": 64.0,
+      "type": "yellow",
+      "team": "نيوم",
+      "player": "علاء آل حجي",
+      "detail": null
+     },
+     {
+      "minute": "68'",
+      "min": 68.0,
+      "type": "other",
+      "team": "نيوم",
+      "player": "فيصل الغامدي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "79'",
+      "min": 79.0,
+      "type": "other",
+      "team": "نيوم",
+      "player": "خليل العبسي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "79'",
+      "min": 79.0,
+      "type": "other",
+      "team": "نيوم",
+      "player": "إسلام هوساوي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "79'",
+      "min": 79.0,
+      "type": "other",
+      "team": "التعاون",
+      "player": "محمد الصاعدي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "86'",
+      "min": 86.0,
+      "type": "other",
+      "team": "نيوم",
+      "player": "عبدالعزيز العثمان",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "89'",
+      "min": 89.0,
+      "type": "yellow",
+      "team": "نيوم",
+      "player": "عبدالعزيز العثمان",
+      "detail": null
+     }
+    ]
    }
   },
   "649|الاتفاق|الحزم": {
@@ -557,19 +969,108 @@
    "comp": "649",
    "home": "الاتفاق",
    "away": "الحزم",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 1,
+   "score_away": 0,
+   "status": "live",
    "gid": 4789409,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": "87'",
     "score": {
-     "الاتفاق": -1,
-     "الحزم": -1
+     "الاتفاق": 1,
+     "الحزم": 0
     },
-    "events": []
+    "events": [
+     {
+      "minute": "21'",
+      "min": 21.0,
+      "type": "goal",
+      "team": "الحزم",
+      "player": "محمد تركي الحمداني",
+      "detail": "0-1 · Var"
+     },
+     {
+      "minute": "45'",
+      "min": 45.0,
+      "type": "yellow",
+      "team": "الاتفاق",
+      "player": "ألفارو ميدران",
+      "detail": null
+     },
+     {
+      "minute": "53'",
+      "min": 53.0,
+      "type": "other",
+      "team": "الحزم",
+      "player": "بونهور موغيشا",
+      "detail": "Woodwork"
+     },
+     {
+      "minute": "59'",
+      "min": 58.0,
+      "type": "other",
+      "team": "الاتفاق",
+      "player": "تركي المدني",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "58'",
+      "min": 58.0,
+      "type": "other",
+      "team": "الاتفاق",
+      "player": "ياسر عبدالله الشمري",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "69'",
+      "min": 69.0,
+      "type": "goal",
+      "team": "الاتفاق",
+      "player": "بيرسانت سيلينا",
+      "detail": "1-1 · ركلة جزاء"
+     },
+     {
+      "minute": "70'",
+      "min": 70.0,
+      "type": "yellow",
+      "team": "الاتفاق",
+      "player": "تركي المدني",
+      "detail": null
+     },
+     {
+      "minute": "72'",
+      "min": 72.0,
+      "type": "other",
+      "team": "الاتفاق",
+      "player": "سلطان هارون",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "75'",
+      "min": 75.0,
+      "type": "other",
+      "team": "الحزم",
+      "player": "عبدالعزيز الضويحي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "75'",
+      "min": 75.0,
+      "type": "other",
+      "team": "الحزم",
+      "player": "أبو بكر دياكيتي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "80'",
+      "min": 80.0,
+      "type": "yellow",
+      "team": "الحزم",
+      "player": "سعود الراشد",
+      "detail": null
+     }
+    ]
    }
   },
   "649|النصر|الشباب": {
@@ -589,19 +1090,28 @@
    "comp": "649",
    "home": "النصر",
    "away": "الشباب",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 0,
+   "score_away": 0,
+   "status": "live",
    "gid": 4789405,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الأول",
+    "minute": "13'",
     "score": {
-     "النصر": -1,
-     "الشباب": -1
+     "النصر": 0,
+     "الشباب": 0
     },
-    "events": []
+    "events": [
+     {
+      "minute": "10'",
+      "min": 10.0,
+      "type": "other",
+      "team": "النصر",
+      "player": "سالم النجدي",
+      "detail": "Substitution"
+     }
+    ]
    }
   },
   "17|كالياري|فينيزيا": {
@@ -621,19 +1131,124 @@
    "comp": "17",
    "home": "كالياري",
    "away": "فينيزيا",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 0,
+   "score_away": 0,
+   "status": "finished",
    "gid": 4732599,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
+    "status": "finished",
+    "statusText": "انتهت",
     "minute": null,
     "score": {
-     "كالياري": -1,
-     "فينيزيا": -1
+     "كالياري": 0,
+     "فينيزيا": 0
     },
-    "events": []
+    "events": [
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "فينيزيا",
+      "player": "ماتيو داغاسو",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "60'",
+      "min": 60.0,
+      "type": "yellow",
+      "team": "فينيزيا",
+      "player": "رضوان حلحال",
+      "detail": null
+     },
+     {
+      "minute": "60'",
+      "min": 60.0,
+      "type": "yellow",
+      "team": "كالياري",
+      "player": "دانيل مالديني",
+      "detail": null
+     },
+     {
+      "minute": "66'",
+      "min": 66.0,
+      "type": "other",
+      "team": "فينيزيا",
+      "player": "تيري كوريا",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "66'",
+      "min": 66.0,
+      "type": "other",
+      "team": "فينيزيا",
+      "player": "أندريا أدورانتي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "71'",
+      "min": 71.0,
+      "type": "other",
+      "team": "كالياري",
+      "player": "جاكوبو فادسيني",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "71'",
+      "min": 71.0,
+      "type": "yellow",
+      "team": "فينيزيا",
+      "player": "توما بيسك",
+      "detail": null
+     },
+     {
+      "minute": "72'",
+      "min": 72.0,
+      "type": "other",
+      "team": "فينيزيا",
+      "player": "كيكي بيريز",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "79'",
+      "min": 79.0,
+      "type": "other",
+      "team": "فينيزيا",
+      "player": "ماتياس مورينو",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "81'",
+      "min": 81.0,
+      "type": "other",
+      "team": "كالياري",
+      "player": "يانيس ماسولين",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "81'",
+      "min": 81.0,
+      "type": "other",
+      "team": "كالياري",
+      "player": "أليساندرو سوغاميلي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "89'",
+      "min": 89.0,
+      "type": "other",
+      "team": "كالياري",
+      "player": "أليو فاديرا",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "89'",
+      "min": 89.0,
+      "type": "other",
+      "team": "كالياري",
+      "player": "كيفين كارلوس",
+      "detail": "Substitution"
+     }
+    ]
    }
   },
   "17|ليتشي|ساسولو": {
@@ -717,19 +1332,164 @@
    "comp": "25",
    "home": "بوروسيا دورتموند",
    "away": "أوغسبورغ",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 4,
+   "score_away": 2,
+   "status": "live",
    "gid": 4755317,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": "82'",
     "score": {
-     "بوروسيا دورتموند": -1,
-     "أوغسبورغ": -1
+     "بوروسيا دورتموند": 4,
+     "أوغسبورغ": 2
     },
-    "events": []
+    "events": [
+     {
+      "minute": "5'",
+      "min": 5.0,
+      "type": "other",
+      "team": "أوغسبورغ",
+      "player": "ميرت كومور",
+      "detail": "Woodwork"
+     },
+     {
+      "minute": "17'",
+      "min": 17.0,
+      "type": "goal",
+      "team": "بوروسيا دورتموند",
+      "player": "جمعة باه",
+      "detail": "1-0 · هدف ذاتي"
+     },
+     {
+      "minute": "27'",
+      "min": 27.0,
+      "type": "goal",
+      "team": "بوروسيا دورتموند",
+      "player": "فابيو سيلفا",
+      "detail": "2-0 · هدف ميداني"
+     },
+     {
+      "minute": "36'",
+      "min": 36.0,
+      "type": "goal",
+      "team": "بوروسيا دورتموند",
+      "player": "فيليكس نميشا",
+      "detail": "3-0 · هدف ميداني · صناعة جوي فيرمان"
+     },
+     {
+      "minute": "41'",
+      "min": 41.0,
+      "type": "goal",
+      "team": "بوروسيا دورتموند",
+      "player": "سيرو جيراسي",
+      "detail": "4-0 · هدف ميداني · صناعة جوي فيرمان"
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "أوغسبورغ",
+      "player": "ميكائيل جريجوريتش",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "أوغسبورغ",
+      "player": "سيول وونغ يو",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "goal",
+      "team": "أوغسبورغ",
+      "player": "أنطون كيد",
+      "detail": "4-1 · هدف ميداني"
+     },
+     {
+      "minute": "48'",
+      "min": 48.0,
+      "type": "yellow",
+      "team": "بوروسيا دورتموند",
+      "player": "جوب بيلينجهام",
+      "detail": null
+     },
+     {
+      "minute": "57'",
+      "min": 57.0,
+      "type": "yellow",
+      "team": "أوغسبورغ",
+      "player": "ماريوس وولف",
+      "detail": null
+     },
+     {
+      "minute": "60'",
+      "min": 60.0,
+      "type": "other",
+      "team": "أوغسبورغ",
+      "player": "تيم شنيتزر",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "63'",
+      "min": 63.0,
+      "type": "yellow",
+      "team": "أوغسبورغ",
+      "player": "جمعة باه",
+      "detail": null
+     },
+     {
+      "minute": "69'",
+      "min": 69.0,
+      "type": "goal",
+      "team": "أوغسبورغ",
+      "player": "فابيان ريدر",
+      "detail": "4-2 · هدف ميداني · صناعة روبن فيلهاور"
+     },
+     {
+      "minute": "70'",
+      "min": 70.0,
+      "type": "other",
+      "team": "أوغسبورغ",
+      "player": "هان-نواه ماسينجو",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "72'",
+      "min": 72.0,
+      "type": "other",
+      "team": "بوروسيا دورتموند",
+      "player": "رامي بن سبعيني",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "72'",
+      "min": 72.0,
+      "type": "other",
+      "team": "بوروسيا دورتموند",
+      "player": "فيليبو ماني",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "75'",
+      "min": 75.0,
+      "type": "other",
+      "team": "أوغسبورغ",
+      "player": "الكسيس كلاود موريس",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "82'",
+      "min": 82.0,
+      "type": "other",
+      "team": "بوروسيا دورتموند",
+      "player": "كارني تشوكويميكا",
+      "detail": "Substitution"
+     }
+    ]
    }
   },
   "25|كولن|لايبزيج": {
@@ -749,19 +1509,148 @@
    "comp": "25",
    "home": "كولن",
    "away": "لايبزيج",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 4,
+   "score_away": 1,
+   "status": "live",
    "gid": 4755311,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": "84'",
     "score": {
-     "كولن": -1,
-     "لايبزيج": -1
+     "كولن": 4,
+     "لايبزيج": 1
     },
-    "events": []
+    "events": [
+     {
+      "minute": "5'",
+      "min": 5.0,
+      "type": "goal",
+      "team": "كولن",
+      "player": "ميكي مور",
+      "detail": "1-0 · هدف ميداني · صناعة بورنا سوسا"
+     },
+     {
+      "minute": "29'",
+      "min": 29.0,
+      "type": "yellow",
+      "team": "لايبزيج",
+      "player": "رومولو",
+      "detail": null
+     },
+     {
+      "minute": "32'",
+      "min": 32.0,
+      "type": "goal",
+      "team": "كولن",
+      "player": "ميكي مور",
+      "detail": "2-0 · هدف ميداني · صناعة سعيد المالا"
+     },
+     {
+      "minute": "36'",
+      "min": 36.0,
+      "type": "goal",
+      "team": "كولن",
+      "player": "سعيد المالا",
+      "detail": "3-0 · ركلة جزاء"
+     },
+     {
+      "minute": "45'",
+      "min": 45.0,
+      "type": "other",
+      "team": "لايبزيج",
+      "player": "رومولو",
+      "detail": "Woodwork"
+     },
+     {
+      "minute": "45'",
+      "min": 45.0,
+      "type": "goal",
+      "team": "لايبزيج",
+      "player": "كريستوف باومجارتنر",
+      "detail": "3-1 · هدف ميداني"
+     },
+     {
+      "minute": "51'",
+      "min": 51.0,
+      "type": "yellow",
+      "team": "كولن",
+      "player": "توم كراوس",
+      "detail": null
+     },
+     {
+      "minute": "56'",
+      "min": 56.0,
+      "type": "yellow",
+      "team": "كولن",
+      "player": "ميكي مور",
+      "detail": null
+     },
+     {
+      "minute": "63'",
+      "min": 63.0,
+      "type": "other",
+      "team": "كولن",
+      "player": "جيديون مينساه",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "64'",
+      "min": 63.0,
+      "type": "other",
+      "team": "كولن",
+      "player": "راجنار اجي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "63'",
+      "min": 63.0,
+      "type": "other",
+      "team": "لايبزيج",
+      "player": "روكو ريتز",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "72'",
+      "min": 71.0,
+      "type": "other",
+      "team": "لايبزيج",
+      "player": "كريستوفر نكونكو",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "71'",
+      "min": 71.0,
+      "type": "other",
+      "team": "لايبزيج",
+      "player": "تيديام جوميس",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "73'",
+      "min": 73.0,
+      "type": "goal",
+      "team": "كولن",
+      "player": "راجنار اجي",
+      "detail": "4-1 · هدف ميداني · صناعة سعيد المالا"
+     },
+     {
+      "minute": "76'",
+      "min": 76.0,
+      "type": "other",
+      "team": "كولن",
+      "player": "يان تيلمان",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "76'",
+      "min": 76.0,
+      "type": "other",
+      "team": "كولن",
+      "player": "مالك المالا",
+      "detail": "Substitution"
+     }
+    ]
    }
   },
   "25|بادربورن|إلفيرسبيرغ": {
@@ -781,19 +1670,132 @@
    "comp": "25",
    "home": "بادربورن",
    "away": "إلفيرسبيرغ",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 0,
+   "score_away": 4,
+   "status": "live",
    "gid": 4755308,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": "80'",
     "score": {
-     "بادربورن": -1,
-     "إلفيرسبيرغ": -1
+     "بادربورن": 0,
+     "إلفيرسبيرغ": 4
     },
-    "events": []
+    "events": [
+     {
+      "minute": "35'",
+      "min": 35.0,
+      "type": "yellow",
+      "team": "إلفيرسبيرغ",
+      "player": "فرانسيس أونيكا",
+      "detail": null
+     },
+     {
+      "minute": "43'",
+      "min": 43.0,
+      "type": "goal",
+      "team": "إلفيرسبيرغ",
+      "player": "لوكاس بيتكوف",
+      "detail": "0-1 · هدف ميداني · صناعة نويل فوتكي"
+     },
+     {
+      "minute": "45'",
+      "min": 45.0,
+      "type": "goal",
+      "team": "إلفيرسبيرغ",
+      "player": "فرانسيس أونيكا",
+      "detail": "0-2 · هدف ميداني · صناعة نويل فوتكي"
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "بادربورن",
+      "player": "رافائيل أوبرماير",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "بادربورن",
+      "player": "غابرييل فيدوفيتش",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "بادربورن",
+      "player": "لورين أولريش",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "بادربورن",
+      "player": "دينيز زيتلر",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "49'",
+      "min": 49.0,
+      "type": "goal",
+      "team": "إلفيرسبيرغ",
+      "player": "نويل فوتكي",
+      "detail": "0-3 · هدف ميداني · صناعة لوكاس بيتكوف"
+     },
+     {
+      "minute": "51'",
+      "min": 51.0,
+      "type": "goal",
+      "team": "إلفيرسبيرغ",
+      "player": "فرانسيس أونيكا",
+      "detail": "0-4 · هدف ميداني"
+     },
+     {
+      "minute": "53'",
+      "min": 53.0,
+      "type": "yellow",
+      "team": "بادربورن",
+      "player": "شتيفن تيجيس",
+      "detail": null
+     },
+     {
+      "minute": "58'",
+      "min": 58.0,
+      "type": "other",
+      "team": "إلفيرسبيرغ",
+      "player": "نوح درويش",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "58'",
+      "min": 58.0,
+      "type": "other",
+      "team": "إلفيرسبيرغ",
+      "player": "موريس كراتينماخر",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "67'",
+      "min": 67.0,
+      "type": "other",
+      "team": "بادربورن",
+      "player": "مارفن بيرينجر",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "70'",
+      "min": 70.0,
+      "type": "other",
+      "team": "إلفيرسبيرغ",
+      "player": "ديفيد موكوا",
+      "detail": "Substitution"
+     }
+    ]
    }
   },
   "25|شتوتجارت|يونيون برلين": {
@@ -813,19 +1815,140 @@
    "comp": "25",
    "home": "شتوتجارت",
    "away": "يونيون برلين",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 2,
+   "score_away": 1,
+   "status": "live",
    "gid": 4755316,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": "83'",
     "score": {
-     "شتوتجارت": -1,
-     "يونيون برلين": -1
+     "شتوتجارت": 2,
+     "يونيون برلين": 1
     },
-    "events": []
+    "events": [
+     {
+      "minute": "34'",
+      "min": 34.0,
+      "type": "yellow",
+      "team": "يونيون برلين",
+      "player": "ديريك كون",
+      "detail": null
+     },
+     {
+      "minute": "36'",
+      "min": 36.0,
+      "type": "red",
+      "team": "يونيون برلين",
+      "player": "ديريك كون",
+      "detail": null
+     },
+     {
+      "minute": "37'",
+      "min": 37.0,
+      "type": "goal",
+      "team": "شتوتجارت",
+      "player": "كريس فيهريش",
+      "detail": "1-0 · هدف ميداني"
+     },
+     {
+      "minute": "42'",
+      "min": 41.0,
+      "type": "other",
+      "team": "يونيون برلين",
+      "player": "زينو فان دن بوش",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "44'",
+      "min": 44.0,
+      "type": "yellow",
+      "team": "يونيون برلين",
+      "player": "وو-يونج جيونج",
+      "detail": null
+     },
+     {
+      "minute": "56'",
+      "min": 56.0,
+      "type": "other",
+      "team": "شتوتجارت",
+      "player": "ماكسيميليان ميتلشتيت",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "63'",
+      "min": 63.0,
+      "type": "other",
+      "team": "يونيون برلين",
+      "player": "أوليفر بوركي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "63'",
+      "min": 63.0,
+      "type": "other",
+      "team": "يونيون برلين",
+      "player": "ألجوشا كيملاين",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "65'",
+      "min": 65.0,
+      "type": "goal",
+      "team": "شتوتجارت",
+      "player": "بلال الخنوس",
+      "detail": "2-0 · هدف ميداني"
+     },
+     {
+      "minute": "70'",
+      "min": 70.0,
+      "type": "other",
+      "team": "شتوتجارت",
+      "player": "لوكا جاكز",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "70'",
+      "min": 70.0,
+      "type": "other",
+      "team": "شتوتجارت",
+      "player": "إيرميدين ديميروفيتش",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "71'",
+      "min": 71.0,
+      "type": "other",
+      "team": "شتوتجارت",
+      "player": "جيمي لويلينج",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "75'",
+      "min": 75.0,
+      "type": "goal",
+      "team": "يونيون برلين",
+      "player": "توم روث",
+      "detail": "2-1 · هدف ميداني"
+     },
+     {
+      "minute": "79'",
+      "min": 79.0,
+      "type": "other",
+      "team": "يونيون برلين",
+      "player": "تيم سكاركه",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "79'",
+      "min": 79.0,
+      "type": "other",
+      "team": "يونيون برلين",
+      "player": "ليفان بوركو",
+      "detail": "Substitution"
+     }
+    ]
    }
   },
   "25|بوروسيا مونشنجلادباخ|آينتراخت فرانكفورت": {
@@ -861,5 +1984,5 @@
    }
   }
  },
- "updated": "2026-12-12T13:12:51Z"
+ "updated": "2026-12-12T16:12:44Z"
 }
