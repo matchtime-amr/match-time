@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-12T19:23:16.066Z",
+ "generated": "2026-12-12T19:30:02.477Z",
  "items": [
+  {
+   "v": "GNbAbJ-HKWE",
+   "t": "Al Ettifaq 2-1 Al Hazm highlights",
+   "p": "2026-12-12T17:29:49.759Z",
+   "ch": "نادي الاتفاق",
+   "o": "ملخص مباراة الاتفاق و الحزم 2-1|  دوري روشن السعودي 2027/2026 | الجولة 15",
+   "m": 1
+  },
   {
    "v": "2uSy7GLnBSg",
    "t": "VILLARREAL CF 2 - 0 RAYO VALLECANO | RESUMEN LALIGA EA SPORTS",
@@ -1772,7 +1780,8 @@
    "ae": "Al Hazm",
    "hs": 2,
    "as": 1,
-   "t": 1797085500000
+   "t": 1797085500000,
+   "highlights_video": "GNbAbJ-HKWE"
   },
   "4789410": {
    "he": "Abha Club",
