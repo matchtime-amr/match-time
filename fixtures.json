@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T10:12:45.638Z",
+ "generated": "2026-12-12T13:13:26.343Z",
  "day": "2026-12-12",
  "fixtures": {
   "11|ليفانتي|ألافيس": {
@@ -19,19 +19,28 @@
    "comp": "11",
    "home": "ليفانتي",
    "away": "ألافيس",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 1,
+   "score_away": 0,
+   "status": "live",
    "gid": 4750756,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الأول",
+    "minute": "12'",
     "score": {
-     "ليفانتي": -1,
-     "ألافيس": -1
+     "ليفانتي": 1,
+     "ألافيس": 0
     },
-    "events": []
+    "events": [
+     {
+      "minute": "5'",
+      "min": 5.0,
+      "type": "goal",
+      "team": "ليفانتي",
+      "player": "بيتار راتكوف",
+      "detail": "1-0 · هدف ميداني · صناعة أدريان دي لا فوينتي"
+     }
+    ]
    }
   },
   "7|ليفربول|ليدز يونايتد": {
@@ -516,17 +525,17 @@
    "comp": "649",
    "home": "نيوم",
    "away": "التعاون",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 0,
+   "score_away": 0,
+   "status": "live",
    "gid": 4789402,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الأول",
+    "minute": "33'",
     "score": {
-     "نيوم": -1,
-     "التعاون": -1
+     "نيوم": 0,
+     "التعاون": 0
     },
     "events": []
    }
@@ -852,5 +861,5 @@
    }
   }
  },
- "updated": "2026-12-12T10:12:13Z"
+ "updated": "2026-12-12T13:12:51Z"
 }
