@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T22:08:04.019Z",
+ "generated": "2026-12-13T13:19:26.575Z",
  "day": "2026-12-13",
  "src": "365scores.com",
  "api": {
@@ -12,18 +12,52 @@
    "comp": "11",
    "home": "أتلتيكو مدريد",
    "away": "فالنسيا",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 0,
+   "status": "live",
+   "statusText": "الشوط الأول",
+   "minute": "11'",
    "score": {
-    "أتلتيكو مدريد": -1,
-    "فالنسيا": -1
+    "أتلتيكو مدريد": 0,
+    "فالنسيا": 0
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "6'",
+     "min": 6.0,
+     "type": "goal",
+     "team": "فالنسيا",
+     "player": "ارناوت دانجوما",
+     "detail": "0-1 · Var"
+    }
+   ],
+   "as": 0,
    "start": "2026-12-13T15:00:00+02:00",
-   "stats": null
+   "stats": {
+    "src": "espn.com",
+    "espn_id": "401883091",
+    "home": {
+     "fouls": "1",
+     "yellow": "0",
+     "red": "0",
+     "offsides": "0",
+     "corners": "1",
+     "saves": "0",
+     "possession": "53.4",
+     "shots": "1",
+     "shotsOnTarget": "0"
+    },
+    "away": {
+     "fouls": "2",
+     "yellow": "0",
+     "red": "0",
+     "offsides": "0",
+     "corners": "0",
+     "saves": "0",
+     "possession": "46.6",
+     "shots": "0",
+     "shotsOnTarget": "0"
+    }
+   }
   },
   "7|سندرلاند|نوتنجهام فورست": {
    "gid": 4741952,
@@ -246,16 +280,129 @@
    "comp": "17",
    "home": "لاتسيو",
    "away": "روما",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 2,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": "78'",
    "score": {
-    "لاتسيو": -1,
-    "روما": -1
+    "لاتسيو": 2,
+    "روما": 1
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "4'",
+     "min": 4.0,
+     "type": "goal",
+     "team": "لاتسيو",
+     "player": "تيجاني نوسلين",
+     "detail": "1-0 · هدف ميداني · صناعة غوستاف إيزاكسن"
+    },
+    {
+     "minute": "31'",
+     "min": 31.0,
+     "type": "goal",
+     "team": "روما",
+     "player": "دونيل مالين",
+     "detail": "1-1 · هدف ميداني · صناعة بريان كريستانتي\t"
+    },
+    {
+     "minute": "39'",
+     "min": 39.0,
+     "type": "yellow",
+     "team": "روما",
+     "player": "باولو ديبالا",
+     "detail": null
+    },
+    {
+     "minute": "42'",
+     "min": 42.0,
+     "type": "yellow",
+     "team": "لاتسيو",
+     "player": "دييغو لييت",
+     "detail": null
+    },
+    {
+     "minute": "45'",
+     "min": 45.0,
+     "type": "goal",
+     "team": "روما",
+     "player": "ماتياس سولي",
+     "detail": "1-2 · Var"
+    },
+    {
+     "minute": "45'",
+     "min": 45.0,
+     "type": "red",
+     "team": "روما",
+     "player": "جيان بييرو جاسبيريني",
+     "detail": null
+    },
+    {
+     "minute": "45'",
+     "min": 45.0,
+     "type": "yellow",
+     "team": "روما",
+     "player": "ليوناردو بيلاردي",
+     "detail": null
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "other",
+     "team": "لاتسيو",
+     "player": "دانيلهو دوخي",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "other",
+     "team": "روما",
+     "player": "دانيال غيلاردي",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "yellow",
+     "team": "روما",
+     "player": "إيفان نديكا",
+     "detail": null
+    },
+    {
+     "minute": "68'",
+     "min": 68.0,
+     "type": "other",
+     "team": "لاتسيو",
+     "player": "نيكولو روفيا",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "68'",
+     "min": 68.0,
+     "type": "other",
+     "team": "لاتسيو",
+     "player": "ماتيو كانسيليري",
+     "detail": "Substitution"
+    },
+    {
+     "minute": "71'",
+     "min": 71.0,
+     "type": "yellow",
+     "team": "روما",
+     "player": "ميلي سفيلار",
+     "detail": null
+    },
+    {
+     "minute": "73'",
+     "min": 73.0,
+     "type": "goal",
+     "team": "لاتسيو",
+     "player": "ماتيا زاكاني",
+     "detail": "2-2 · ركلة جزاء"
+    }
+   ],
+   "as": 1,
    "start": "2026-12-13T13:30:00+02:00",
    "stats": null
   },
