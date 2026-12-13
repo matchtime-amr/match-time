@@ -1,3 +1,4 @@
+// v5: AD Sports (أبوظبي الرياضية) added as an official broadcaster on the parent's approval (13 Dec).
 // v4: reject interview/statement clips in Arabic and German too (يتحدث / تصريح / Stimmen).
 // v3: official broadcaster channels (NBC/USA/CBS/TNT/Sky/DAZN/ESPN...) count as candidates, BUT every picked video still has to pass the human playability check before it is linked. BLOCKED stays permanent.
 // Pick v2: verify search results against finished matches (bilingual team match, official channel, score, duration, date)
@@ -25,7 +26,7 @@ const teamHit = (m, set) => { const p = [...prim(m.he), ...primAr(m.ha || '')]; 
 const teamHitA = (m, set) => { const p = [...prim(m.ae), ...primAr(m.aa || '')]; return p.some(x => near(x, set)); };
 
 const BAD = /classic|best of|top \d|top goals|preview|press conference|\blive\b|training|inside|fantasy|fpl|reaction|interview|trailer|promo|build-?up|lineups?|behind the scenes|mic'?d|fifa|efootball|ea fc|simulation|prediction|watch ?along|full match|post-?match|analysis|مؤتمر|تحليل|توقعات|بث مباشر|رده فعل|رد فعل|ردود فعل|ردود أفعال|ردة فعل|يتحدث|تصريح(ات)?|Stimmen|primavera|\bu-?(1\d|2[0-3])\b|youth|women|femenin|femminile|academy|reserves|\b(19|20)(0\d|1\d|2[0-5])\b|\d\d\/\d\d\/(19|20)(0\d|1\d|2[0-5])/i;
-const OFFICIAL = /NBC ?Sports|USA ?Sports|CBS ?Sports|TNT ?Sports|Sky ?Sports?|DAZN|ESPN|Movistar|Canal\+|Paramount\+|Amazon Prime|Sportsnet|\bTSN\b|Ziggo|\bTF1\b|\bRTL\b|Mediaset|\bRAI\b|\bON ?Sport\b|\bON ?TV\b|Premier League|LALIGA|La Liga|Serie A|Bundesliga|Ligue 1|Saudi Pro League|\bSPL\b|S\u00fcper Lig|UEFA|TFF|DFB|FIFA|Eredivisie|Liga Portugal|MLS|CONMEBOL|CONCACAF|CAF|AFC|الدوري|رابطة|الكأس|Egyptian Pro League|\bORA\b/i;
+const OFFICIAL = /NBC ?Sports|USA ?Sports|CBS ?Sports|TNT ?Sports|Sky ?Sports?|DAZN|ESPN|Movistar|Canal\+|Paramount\+|Amazon Prime|AD ?Sports|أبوظبي الرياضية|Sportsnet|\bTSN\b|Ziggo|\bTF1\b|\bRTL\b|Mediaset|\bRAI\b|\bON ?Sport\b|\bON ?TV\b|Premier League|LALIGA|La Liga|Serie A|Bundesliga|Ligue 1|Saudi Pro League|\bSPL\b|S\u00fcper Lig|UEFA|TFF|DFB|FIFA|Eredivisie|Liga Portugal|MLS|CONMEBOL|CONCACAF|CAF|AFC|الدوري|رابطة|الكأس|Egyptian Pro League|\bORA\b/i;
 // Permanently blocked channels: geo-blocked in Egypt or reported as not playing. A channel that blocks ONCE goes here for good.
 const BLOCKED = /beIN/i;
 const AGG = /highlights? (hd|zone|hub|tv|channel|world|city)|goals? (zone|tv|hub|show)|football (highlights|zone|tv|world|mania|daily)|sport ?hd|sports? (zone|hub|tv|world)|best ?goals|كل الاهداف|ملخصات|كوره (عربيه|مصر)|re-?upload|archive|fans?|army|compilation/i;
