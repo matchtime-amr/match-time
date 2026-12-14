@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T16:13:09.664Z",
+ "generated": "2026-12-14T19:29:01.443Z",
  "day": "2026-12-14",
  "fixtures": {
   "78|غازي عنتاب|بشكتاش": {
@@ -19,19 +19,156 @@
    "comp": "78",
    "home": "غازي عنتاب",
    "away": "بشكتاش",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 1,
+   "score_away": 3,
+   "status": "finished",
    "gid": 4763724,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
+    "status": "finished",
+    "statusText": "انتهت",
     "minute": null,
     "score": {
-     "غازي عنتاب": -1,
-     "بشكتاش": -1
+     "غازي عنتاب": 1,
+     "بشكتاش": 3
     },
-    "events": []
+    "events": [
+     {
+      "minute": "26'",
+      "min": 26.0,
+      "type": "yellow",
+      "team": "غازي عنتاب",
+      "player": "مينتي ابينا",
+      "detail": null
+     },
+     {
+      "minute": "57'",
+      "min": 57.0,
+      "type": "other",
+      "team": "بشكتاش",
+      "player": "ميلوت ريشكا",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "57'",
+      "min": 57.0,
+      "type": "other",
+      "team": "بشكتاش",
+      "player": "فابيو ميريتي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "69'",
+      "min": 69.0,
+      "type": "other",
+      "team": "غازي عنتاب",
+      "player": "دريسا كامارا",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "69'",
+      "min": 69.0,
+      "type": "other",
+      "team": "بشكتاش",
+      "player": "أوه هيون جيو",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "70'",
+      "min": 70.0,
+      "type": "other",
+      "team": "غازي عنتاب",
+      "player": "كاسبر كوزلوفسكي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "74'",
+      "min": 74.0,
+      "type": "goal",
+      "team": "بشكتاش",
+      "player": "أوه هيون جيو",
+      "detail": "0-1 · هدف ميداني"
+     },
+     {
+      "minute": "78'",
+      "min": 78.0,
+      "type": "goal",
+      "team": "بشكتاش",
+      "player": "أوه هيون جيو",
+      "detail": "0-2 · هدف ميداني"
+     },
+     {
+      "minute": "82'",
+      "min": 82.0,
+      "type": "other",
+      "team": "بشكتاش",
+      "player": "رضوان يلماز",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "82'",
+      "min": 82.0,
+      "type": "other",
+      "team": "بشكتاش",
+      "player": "أوميت أكداغ",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "84'",
+      "min": 84.0,
+      "type": "other",
+      "team": "غازي عنتاب",
+      "player": "سونتيي هانسن",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "85'",
+      "min": 84.0,
+      "type": "other",
+      "team": "غازي عنتاب",
+      "player": "كريم جال خان أوغلي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "85'",
+      "min": 84.0,
+      "type": "other",
+      "team": "غازي عنتاب",
+      "player": "فيكتور جيدادو",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "87'",
+      "min": 87.0,
+      "type": "goal",
+      "team": "غازي عنتاب",
+      "player": "سونتيي هانسن",
+      "detail": "1-2 · هدف ميداني"
+     },
+     {
+      "minute": "89'",
+      "min": 89.0,
+      "type": "yellow",
+      "team": "بشكتاش",
+      "player": "أوركون كوكو",
+      "detail": null
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "goal",
+      "team": "بشكتاش",
+      "player": "دوشان فلاهوفيتش",
+      "detail": "1-3 · هدف ميداني · صناعة أوركون كوكو"
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "yellow",
+      "team": "غازي عنتاب",
+      "player": "سونتيي هانسن",
+      "detail": null
+     }
+    ]
    }
   },
   "7|هال سيتي|توتنهام هوتسبر": {
@@ -136,19 +273,156 @@
    "comp": "17",
    "home": "أتالانتا",
    "away": "جنوى",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 3,
+   "score_away": 0,
+   "status": "finished",
    "gid": 4732600,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
+    "status": "finished",
+    "statusText": "انتهت للتو",
     "minute": null,
     "score": {
-     "أتالانتا": -1,
-     "جنوى": -1
+     "أتالانتا": 3,
+     "جنوى": 0
     },
-    "events": []
+    "events": [
+     {
+      "minute": "28'",
+      "min": 28.0,
+      "type": "goal",
+      "team": "أتالانتا",
+      "player": "إليف إلماس",
+      "detail": "1-0 · هدف ميداني"
+     },
+     {
+      "minute": "31'",
+      "min": 31.0,
+      "type": "yellow",
+      "team": "جنوى",
+      "player": "ماريو ميتاي",
+      "detail": null
+     },
+     {
+      "minute": "45'",
+      "min": 45.0,
+      "type": "yellow",
+      "team": "أتالانتا",
+      "player": "جيورجيو سكالفيني",
+      "detail": null
+     },
+     {
+      "minute": "54'",
+      "min": 54.0,
+      "type": "other",
+      "team": "أتالانتا",
+      "player": "ماريو بازاليتش",
+      "detail": "Woodwork"
+     },
+     {
+      "minute": "56'",
+      "min": 56.0,
+      "type": "goal",
+      "team": "أتالانتا",
+      "player": "نيكولا كرستوفيتش",
+      "detail": "2-0 · هدف ميداني"
+     },
+     {
+      "minute": "60'",
+      "min": 60.0,
+      "type": "other",
+      "team": "جنوى",
+      "player": "ستيفان الشعراوي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "66'",
+      "min": 66.0,
+      "type": "other",
+      "team": "أتالانتا",
+      "player": "إيديرسون",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "72'",
+      "min": 72.0,
+      "type": "other",
+      "team": "جنوى",
+      "player": "توماسو بالدانزي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "72'",
+      "min": 72.0,
+      "type": "other",
+      "team": "جنوى",
+      "player": "لورينزو فينتورينو",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "75'",
+      "min": 75.0,
+      "type": "other",
+      "team": "أتالانتا",
+      "player": "سياد كولاسيناك",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "75'",
+      "min": 75.0,
+      "type": "other",
+      "team": "أتالانتا",
+      "player": "لازار ساماردزيتش",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "75'",
+      "min": 75.0,
+      "type": "other",
+      "team": "أتالانتا",
+      "player": "جوناثان رووي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "82'",
+      "min": 82.0,
+      "type": "other",
+      "team": "أتالانتا",
+      "player": "لازار ساماردزيتش",
+      "detail": "Woodwork"
+     },
+     {
+      "minute": "84'",
+      "min": 84.0,
+      "type": "other",
+      "team": "جنوى",
+      "player": "فيتينيا",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "84'",
+      "min": 84.0,
+      "type": "other",
+      "team": "جنوى",
+      "player": "إيثان ميشتري",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "87'",
+      "min": 87.0,
+      "type": "other",
+      "team": "أتالانتا",
+      "player": "جانلوكا سكاماكا",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "goal",
+      "team": "أتالانتا",
+      "player": "جانلوكا سكاماكا",
+      "detail": "3-0 · هدف ميداني · صناعة جوناثان رووي"
+     }
+    ]
    }
   },
   "17|يوفنتوس|مونزا": {
@@ -200,16 +474,16 @@
    "comp": "552",
    "home": "سموحة",
    "away": "الزمالك",
-   "score_home": 0,
+   "score_home": 1,
    "score_away": 0,
-   "status": "live",
+   "status": "finished",
    "gid": 4804782,
    "live": {
-    "status": "live",
-    "statusText": "الشوط الثاني",
-    "minute": "51'",
+    "status": "finished",
+    "statusText": "انتهت",
+    "minute": null,
     "score": {
-     "سموحة": 0,
+     "سموحة": 1,
      "الزمالك": 0
     },
     "events": [
@@ -244,6 +518,86 @@
       "team": "سموحة",
       "player": "محمد مكرونة",
       "detail": "Substitution"
+     },
+     {
+      "minute": "69'",
+      "min": 68.0,
+      "type": "other",
+      "team": "الزمالك",
+      "player": "أحمد عبد الرحيم إيشو",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "69'",
+      "min": 69.0,
+      "type": "other",
+      "team": "الزمالك",
+      "player": "محمد أحمد حمد",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "70'",
+      "min": 70.0,
+      "type": "other",
+      "team": "سموحة",
+      "player": "محمد كونيه",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "74'",
+      "min": 74.0,
+      "type": "goal",
+      "team": "سموحة",
+      "player": "محمد مكرونة",
+      "detail": "1-0 · هدف ميداني"
+     },
+     {
+      "minute": "79'",
+      "min": 79.0,
+      "type": "yellow",
+      "team": "سموحة",
+      "player": "محمد رجب",
+      "detail": null
+     },
+     {
+      "minute": "82'",
+      "min": 82.0,
+      "type": "other",
+      "team": "الزمالك",
+      "player": "حسام أشرف",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "87'",
+      "min": 87.0,
+      "type": "other",
+      "team": "سموحة",
+      "player": "علي جمال",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "87'",
+      "min": 87.0,
+      "type": "other",
+      "team": "سموحة",
+      "player": "عبدالغني محمد",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "89'",
+      "min": 89.0,
+      "type": "other",
+      "team": "الزمالك",
+      "player": "السيد أسامة",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "yellow",
+      "team": "سموحة",
+      "player": "عبدالغني محمد",
+      "detail": null
      }
     ]
    }
@@ -265,17 +619,17 @@
    "comp": "552",
    "home": "زد",
    "away": "منتخب السويس بتروجت",
-   "score_home": 1,
-   "score_away": 1,
-   "status": "live",
+   "score_home": 5,
+   "score_away": 2,
+   "status": "finished",
    "gid": 4804784,
    "live": {
-    "status": "live",
-    "statusText": "الشوط الثاني",
-    "minute": "46'",
+    "status": "finished",
+    "statusText": "انتهت",
+    "minute": null,
     "score": {
-     "زد": 1,
-     "منتخب السويس بتروجت": 1
+     "زد": 5,
+     "منتخب السويس بتروجت": 2
     },
     "events": [
      {
@@ -301,6 +655,142 @@
       "team": "زد",
       "player": "أحمد عاطف",
       "detail": "1-1 · هدف ميداني"
+     },
+     {
+      "minute": "51'",
+      "min": 51.0,
+      "type": "goal",
+      "team": "زد",
+      "player": "عبدالرحمن جودة",
+      "detail": "2-1 · هدف ميداني · صناعة أحمد الصغيري"
+     },
+     {
+      "minute": "54'",
+      "min": 54.0,
+      "type": "other",
+      "team": "منتخب السويس بتروجت",
+      "player": "أبوبكر ليادي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "54'",
+      "min": 54.0,
+      "type": "other",
+      "team": "منتخب السويس بتروجت",
+      "player": "أدهم حامد",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "57'",
+      "min": 57.0,
+      "type": "yellow",
+      "team": "منتخب السويس بتروجت",
+      "player": "عمر ضياء",
+      "detail": null
+     },
+     {
+      "minute": "68'",
+      "min": 67.0,
+      "type": "other",
+      "team": "زد",
+      "player": "محمد عز",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "67'",
+      "min": 68.0,
+      "type": "other",
+      "team": "زد",
+      "player": "عبد الرحمن البانوبي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "70'",
+      "min": 70.0,
+      "type": "other",
+      "team": "منتخب السويس بتروجت",
+      "player": "فريدي مايكل كوابلان",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "75'",
+      "min": 75.0,
+      "type": "goal",
+      "team": "زد",
+      "player": "عبد الرحمن البانوبي",
+      "detail": "3-1 · هدف ميداني · صناعة أحمد عاطف"
+     },
+     {
+      "minute": "80'",
+      "min": 80.0,
+      "type": "other",
+      "team": "زد",
+      "player": "عبد الرحمن البانوبي",
+      "detail": "Woodwork"
+     },
+     {
+      "minute": "81'",
+      "min": 81.0,
+      "type": "goal",
+      "team": "زد",
+      "player": "عبد الرحمن البانوبي",
+      "detail": "4-1 · هدف ميداني · صناعة أحمد عاطف"
+     },
+     {
+      "minute": "83'",
+      "min": 83.0,
+      "type": "other",
+      "team": "زد",
+      "player": "محمود سيد أوكا",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "85'",
+      "min": 84.0,
+      "type": "other",
+      "team": "منتخب السويس بتروجت",
+      "player": "مصطفى البدري",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "54'",
+      "min": 84.0,
+      "type": "other",
+      "team": "منتخب السويس بتروجت",
+      "player": "عبدالرحمن رمضان",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "85'",
+      "min": 85.0,
+      "type": "other",
+      "team": "زد",
+      "player": "محمد ابراهيم",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "85'",
+      "min": 85.0,
+      "type": "other",
+      "team": "زد",
+      "player": "رأفت خليل",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "89'",
+      "min": 89.0,
+      "type": "goal",
+      "team": "زد",
+      "player": "طارق علاء",
+      "detail": "5-1 · هدف ميداني · صناعة محمد ابراهيم"
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "goal",
+      "team": "منتخب السويس بتروجت",
+      "player": "أبوبكر ليادي",
+      "detail": "5-2 · هدف ميداني · صناعة مصطفى البدري"
      }
     ]
    }
@@ -322,19 +812,68 @@
    "comp": "552",
    "home": "بيراميدز",
    "away": "البنك الاهلي",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 1,
+   "score_away": 0,
+   "status": "live",
    "gid": 4804783,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": "63'",
     "score": {
-     "بيراميدز": -1,
-     "البنك الاهلي": -1
+     "بيراميدز": 1,
+     "البنك الاهلي": 0
     },
-    "events": []
+    "events": [
+     {
+      "minute": "30'",
+      "min": 30.0,
+      "type": "goal",
+      "team": "بيراميدز",
+      "player": "مصطفى زيكو",
+      "detail": "1-0 · هدف ميداني · صناعة ناصر ماهر"
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "البنك الاهلي",
+      "player": "صلاح بوشامة",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "56'",
+      "min": 56.0,
+      "type": "other",
+      "team": "البنك الاهلي",
+      "player": "أحمد أمين أوفا",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "60'",
+      "min": 60.0,
+      "type": "other",
+      "team": "بيراميدز",
+      "player": "وليد الكرتي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "60'",
+      "min": 60.0,
+      "type": "other",
+      "team": "بيراميدز",
+      "player": "مهند لاشين",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "61'",
+      "min": 61.0,
+      "type": "other",
+      "team": "البنك الاهلي",
+      "player": "أحمد مدبولى",
+      "detail": "Substitution"
+     }
+    ]
    }
   },
   "552|الأهلي|بترول اسيوط": {
@@ -354,21 +893,78 @@
    "comp": "552",
    "home": "الأهلي",
    "away": "بترول اسيوط",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 2,
+   "score_away": 0,
+   "status": "live",
    "gid": 4804786,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": "61'",
     "score": {
-     "الأهلي": -1,
-     "بترول اسيوط": -1
+     "الأهلي": 2,
+     "بترول اسيوط": 0
     },
-    "events": []
+    "events": [
+     {
+      "minute": "5'",
+      "min": 5.0,
+      "type": "yellow",
+      "team": "بترول اسيوط",
+      "player": "زياد طارق",
+      "detail": null
+     },
+     {
+      "minute": "7'",
+      "min": 7.0,
+      "type": "other",
+      "team": "الأهلي",
+      "player": "أشرف بنشرقي",
+      "detail": "إضاعة الضّربات الجّزائيّة"
+     },
+     {
+      "minute": "7'",
+      "min": 7.0,
+      "type": "goal",
+      "team": "الأهلي",
+      "player": "أشرف بنشرقي",
+      "detail": "1-0 · هدف ميداني"
+     },
+     {
+      "minute": "9'",
+      "min": 9.0,
+      "type": "yellow",
+      "team": "بترول اسيوط",
+      "player": "جوشوا إيغاجي",
+      "detail": null
+     },
+     {
+      "minute": "15'",
+      "min": 15.0,
+      "type": "yellow",
+      "team": "بترول اسيوط",
+      "player": "أحمد شكري",
+      "detail": null
+     },
+     {
+      "minute": "45+1'",
+      "min": 46.0,
+      "type": "other",
+      "team": "الأهلي",
+      "player": "أقطاي عبدالله",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "61'",
+      "min": 61.0,
+      "type": "goal",
+      "team": "الأهلي",
+      "player": "",
+      "detail": "2-0 · هدف ميداني"
+     }
+    ]
    }
   }
  },
- "updated": "2026-12-14T16:12:14Z"
+ "updated": "2026-12-14T19:24:45Z"
 }
