@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T13:13:00.674Z",
+ "generated": "2026-12-14T16:13:09.664Z",
  "day": "2026-12-14",
  "fixtures": {
   "78|غازي عنتاب|بشكتاش": {
@@ -200,19 +200,52 @@
    "comp": "552",
    "home": "سموحة",
    "away": "الزمالك",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 0,
+   "score_away": 0,
+   "status": "live",
    "gid": 4804782,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": "51'",
     "score": {
-     "سموحة": -1,
-     "الزمالك": -1
+     "سموحة": 0,
+     "الزمالك": 0
     },
-    "events": []
+    "events": [
+     {
+      "minute": "26'",
+      "min": 26.0,
+      "type": "yellow",
+      "team": "سموحة",
+      "player": "عمرو السيسي",
+      "detail": null
+     },
+     {
+      "minute": "32'",
+      "min": 32.0,
+      "type": "yellow",
+      "team": "سموحة",
+      "player": "كليمنت نييجينا",
+      "detail": null
+     },
+     {
+      "minute": "45+1'",
+      "min": 46.0,
+      "type": "other",
+      "team": "سموحة",
+      "player": "محمد رجب",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "سموحة",
+      "player": "محمد مكرونة",
+      "detail": "Substitution"
+     }
+    ]
    }
   },
   "552|زد|منتخب السويس بتروجت": {
@@ -232,19 +265,44 @@
    "comp": "552",
    "home": "زد",
    "away": "منتخب السويس بتروجت",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 1,
+   "score_away": 1,
+   "status": "live",
    "gid": 4804784,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": "46'",
     "score": {
-     "زد": -1,
-     "منتخب السويس بتروجت": -1
+     "زد": 1,
+     "منتخب السويس بتروجت": 1
     },
-    "events": []
+    "events": [
+     {
+      "minute": "4'",
+      "min": 4.0,
+      "type": "yellow",
+      "team": "زد",
+      "player": "عبدالله بكري",
+      "detail": null
+     },
+     {
+      "minute": "10'",
+      "min": 10.0,
+      "type": "goal",
+      "team": "منتخب السويس بتروجت",
+      "player": "بدر موسى",
+      "detail": "0-1 · هدف ميداني · صناعة عمر ضياء"
+     },
+     {
+      "minute": "36'",
+      "min": 36.0,
+      "type": "goal",
+      "team": "زد",
+      "player": "أحمد عاطف",
+      "detail": "1-1 · هدف ميداني"
+     }
+    ]
    }
   },
   "552|بيراميدز|البنك الاهلي": {
@@ -312,5 +370,5 @@
    }
   }
  },
- "updated": "2026-12-14T13:12:23Z"
+ "updated": "2026-12-14T16:12:14Z"
 }
