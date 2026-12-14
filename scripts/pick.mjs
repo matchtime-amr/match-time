@@ -1,3 +1,4 @@
+// v6: the score must match the card in home-away order; a reversed score is rejected (parent, 14 Dec).
 // v5: AD Sports (أبوظبي الرياضية) added as an official broadcaster on the parent's approval (13 Dec).
 // v4: reject interview/statement clips in Arabic and German too (يتحدث / تصريح / Stimmen).
 // v3: official broadcaster channels (NBC/USA/CBS/TNT/Sky/DAZN/ESPN...) count as candidates, BUT every picked video still has to pass the human playability check before it is linked. BLOCKED stays permanent.
@@ -63,10 +64,10 @@ function candidates(m, kind) {
         if (!(hExtra && aExtra)) continue;
       }
     }
-    // STRICT: the score must be in the title and must match this match (either order).
+    // STRICT: the score must be in the title in HOME-AWAY order and equal the card (v6: reversed scores are rejected).
     const sc = (v.t || '').match(/(?<!\d)(\d{1,2})\s*[-–:\/]\s*(\d{1,2})(?!\d)/);
     if (!sc) continue;
-    { const a = +sc[1], b = +sc[2]; if (!((a === m.hs && b === m.as) || (a === m.as && b === m.hs))) continue; }
+    { const a = +sc[1], b = +sc[2]; if (a !== m.hs || b !== m.as) continue; }
     const scoreOk = 2;
     const d = dsec(v.dur); if (d < 45 || d > 1800) continue;
     const pubAt = now - ageMs(v.pub); if (pubAt < m.t - 12 * 3600e3 || pubAt > m.t + 12 * 3600e3) continue;
