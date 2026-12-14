@@ -65,9 +65,16 @@ function candidates(m, kind) {
       }
     }
     // STRICT: the score must be in the title in HOME-AWAY order and equal the card (v6: reversed scores are rejected).
+    // v7 (parent, 15 Dec 01:04): ON Sport's Egyptian-league graphics lay the score bar out right-to-left, so a card
+    // "Smouha 1-0 Zamalek" shows on screen as "0 - 1" with the scorer on the right. For ON Sport / ON TV / ORA only,
+    // accept the swapped digits as a match; the real score is still checked against the 365 card, and teams are matched
+    // separately above. Do not widen this to other channels: reversed scores there stay rejected.
     const sc = (v.t || '').match(/(?<!\d)(\d{1,2})\s*[-–:\/]\s*(\d{1,2})(?!\d)/);
     if (!sc) continue;
-    { const a = +sc[1], b = +sc[2]; if (a !== m.hs || b !== m.as) continue; }
+    { const a = +sc[1], b = +sc[2];
+      const rtl = /\bON ?Sport\b|\bON ?TV\b|\bORA\b/i.test(v.ch || '');
+      const ok = (a === m.hs && b === m.as) || (rtl && a === m.as && b === m.hs);
+      if (!ok) continue; }
     const scoreOk = 2;
     const d = dsec(v.dur); if (d < 45 || d > 1800) continue;
     const pubAt = now - ageMs(v.pub); if (pubAt < m.t - 12 * 3600e3 || pubAt > m.t + 12 * 3600e3) continue;
