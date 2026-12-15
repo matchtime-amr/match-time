@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T22:08:50.269Z",
+ "generated": "2026-12-15T16:14:33.203Z",
  "day": "2026-12-15",
  "fixtures": {
   "649|الحزم|القادسية": {
@@ -7,31 +7,72 @@
    "from": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "chs": [
     {
-     "n": "ثمانية",
+     "n": "ثمانية 2",
      "enc": null,
      "lbl": null,
      "sat": null,
      "unv": false
     }
    ],
-   "commentator": null,
-   "commentator_src": null,
+   "commentator": "ماهر المصطفى",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "649",
    "home": "الحزم",
    "away": "القادسية",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 1,
+   "score_away": 3,
+   "status": "live",
    "gid": 4789398,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": "63'",
     "score": {
-     "الحزم": -1,
-     "القادسية": -1
+     "الحزم": 1,
+     "القادسية": 3
     },
-    "events": []
+    "events": [
+     {
+      "minute": "4'",
+      "min": 4.0,
+      "type": "goal",
+      "team": "القادسية",
+      "player": "جوليان كينيونيس",
+      "detail": "0-1 · هدف ميداني · صناعة محمد القحطاني"
+     },
+     {
+      "minute": "6'",
+      "min": 6.0,
+      "type": "goal",
+      "team": "القادسية",
+      "player": "ماتيو ريتيجي",
+      "detail": "0-2 · هدف ميداني"
+     },
+     {
+      "minute": "24'",
+      "min": 24.0,
+      "type": "yellow",
+      "team": "القادسية",
+      "player": "محمد القحطاني",
+      "detail": null
+     },
+     {
+      "minute": "30'",
+      "min": 30.0,
+      "type": "goal",
+      "team": "الحزم",
+      "player": "أبو بكر دياكيتي",
+      "detail": "1-2 · هدف ميداني · صناعة عبدالعزيز الضويحي"
+     },
+     {
+      "minute": "38'",
+      "min": 38.0,
+      "type": "goal",
+      "team": "القادسية",
+      "player": "جوليان كينيونيس",
+      "detail": "1-3 · هدف ميداني · صناعة ياسر الشهراني"
+     }
+    ]
    }
   },
   "649|الأهلي|الاتفاق": {
@@ -39,15 +80,15 @@
    "from": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "chs": [
     {
-     "n": "ثمانية",
+     "n": "ثمانية 1",
      "enc": null,
      "lbl": null,
      "sat": null,
      "unv": false
     }
    ],
-   "commentator": null,
-   "commentator_src": null,
+   "commentator": "سليمان الشريف",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "649",
    "home": "الأهلي",
    "away": "الاتفاق",
@@ -83,19 +124,68 @@
    "comp": "552",
    "home": "الجونة",
    "away": "ابو قير للاسمدة",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 1,
+   "score_away": 0,
+   "status": "live",
    "gid": 4804785,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": "48'",
     "score": {
-     "الجونة": -1,
-     "ابو قير للاسمدة": -1
+     "الجونة": 1,
+     "ابو قير للاسمدة": 0
     },
-    "events": []
+    "events": [
+     {
+      "minute": "13'",
+      "min": 13.0,
+      "type": "yellow",
+      "team": "ابو قير للاسمدة",
+      "player": "محمد علاء",
+      "detail": null
+     },
+     {
+      "minute": "14'",
+      "min": 14.0,
+      "type": "goal",
+      "team": "الجونة",
+      "player": "نور السيد",
+      "detail": "1-0 · ركلة جزاء"
+     },
+     {
+      "minute": "23'",
+      "min": 23.0,
+      "type": "yellow",
+      "team": "الجونة",
+      "player": "مايكل إيغبيما",
+      "detail": null
+     },
+     {
+      "minute": "45'",
+      "min": 45.0,
+      "type": "yellow",
+      "team": "ابو قير للاسمدة",
+      "player": "أحمد داهش",
+      "detail": null
+     },
+     {
+      "minute": "45+1'",
+      "min": 46.0,
+      "type": "other",
+      "team": "الجونة",
+      "player": "محمود حسونه",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "45+1'",
+      "min": 46.0,
+      "type": "other",
+      "team": "ابو قير للاسمدة",
+      "player": "زياد فرج",
+      "detail": "Substitution"
+     }
+    ]
    }
   },
   "552|القناة|الاتحاد السكندري": {
@@ -163,5 +253,5 @@
    }
   }
  },
- "updated": "2026-12-14T22:08:38Z"
+ "updated": "2026-12-15T16:13:59Z"
 }
