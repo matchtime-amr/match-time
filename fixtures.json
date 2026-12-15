@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T16:14:33.203Z",
+ "generated": "2026-12-15T19:12:43.692Z",
  "day": "2026-12-15",
  "fixtures": {
   "649|الحزم|القادسية": {
@@ -20,16 +20,16 @@
    "home": "الحزم",
    "away": "القادسية",
    "score_home": 1,
-   "score_away": 3,
-   "status": "live",
+   "score_away": 6,
+   "status": "finished",
    "gid": 4789398,
    "live": {
-    "status": "live",
-    "statusText": "الشوط الثاني",
-    "minute": "63'",
+    "status": "finished",
+    "statusText": "انتهت",
+    "minute": null,
     "score": {
      "الحزم": 1,
-     "القادسية": 3
+     "القادسية": 6
     },
     "events": [
      {
@@ -71,6 +71,110 @@
       "team": "القادسية",
       "player": "جوليان كينيونيس",
       "detail": "1-3 · هدف ميداني · صناعة ياسر الشهراني"
+     },
+     {
+      "minute": "64'",
+      "min": 64.0,
+      "type": "goal",
+      "team": "القادسية",
+      "player": "جوليان كينيونيس",
+      "detail": "1-4 · هدف ميداني"
+     },
+     {
+      "minute": "70'",
+      "min": 70.0,
+      "type": "other",
+      "team": "الحزم",
+      "player": "أفيميكو بولولو",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "70'",
+      "min": 70.0,
+      "type": "other",
+      "team": "الحزم",
+      "player": "محمد تركي الحمداني",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "70'",
+      "min": 70.0,
+      "type": "other",
+      "team": "القادسية",
+      "player": "تركي العمار",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "70'",
+      "min": 70.0,
+      "type": "other",
+      "team": "القادسية",
+      "player": "عبدالملك الجابر",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "73'",
+      "min": 73.0,
+      "type": "goal",
+      "team": "القادسية",
+      "player": "ناتشو فيرنانديز",
+      "detail": "1-5 · هدف ميداني"
+     },
+     {
+      "minute": "75'",
+      "min": 75.0,
+      "type": "other",
+      "team": "القادسية",
+      "player": "عبدالله آل سالم",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "75'",
+      "min": 75.0,
+      "type": "other",
+      "team": "القادسية",
+      "player": "محمد سنغاري",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "76'",
+      "min": 76.0,
+      "type": "goal",
+      "team": "القادسية",
+      "player": "عبدالله آل سالم",
+      "detail": "1-6 · هدف ميداني"
+     },
+     {
+      "minute": "78'",
+      "min": 78.0,
+      "type": "other",
+      "team": "الحزم",
+      "player": "موري كوناتي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "78'",
+      "min": 78.0,
+      "type": "other",
+      "team": "الحزم",
+      "player": "جاسر عتيق",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "78'",
+      "min": 78.0,
+      "type": "other",
+      "team": "القادسية",
+      "player": "عبدالعزيز العليوة",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "82'",
+      "min": 82.0,
+      "type": "other",
+      "team": "الحزم",
+      "player": "خالد عبدالجواد",
+      "detail": "Substitution"
      }
     ]
    }
@@ -92,19 +196,188 @@
    "comp": "649",
    "home": "الأهلي",
    "away": "الاتفاق",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 3,
+   "score_away": 1,
+   "status": "finished",
    "gid": 4789401,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
+    "status": "finished",
+    "statusText": "انتهت للتو",
     "minute": null,
     "score": {
-     "الأهلي": -1,
-     "الاتفاق": -1
+     "الأهلي": 3,
+     "الاتفاق": 1
     },
-    "events": []
+    "events": [
+     {
+      "minute": "19'",
+      "min": 19.0,
+      "type": "goal",
+      "team": "الأهلي",
+      "player": "ماثيوس غونسالفيس",
+      "detail": "1-0 · هدف ميداني · صناعة زكريا هوساوي"
+     },
+     {
+      "minute": "41'",
+      "min": 41.0,
+      "type": "goal",
+      "team": "الأهلي",
+      "player": "ويندرسون جالينو",
+      "detail": "2-0 · هدف ميداني"
+     },
+     {
+      "minute": "43'",
+      "min": 43.0,
+      "type": "yellow",
+      "team": "الأهلي",
+      "player": "نايف مسعود",
+      "detail": null
+     },
+     {
+      "minute": "45'",
+      "min": 45.0,
+      "type": "goal",
+      "team": "الاتفاق",
+      "player": "جاك هندري",
+      "detail": "2-1 · هدف ميداني"
+     },
+     {
+      "minute": "48'",
+      "min": 48.0,
+      "type": "other",
+      "team": "الأهلي",
+      "player": "زكريا هوساوي",
+      "detail": "Woodwork"
+     },
+     {
+      "minute": "59'",
+      "min": 59.0,
+      "type": "yellow",
+      "team": "الأهلي",
+      "player": "إدوارد سبيرتسيان",
+      "detail": null
+     },
+     {
+      "minute": "65'",
+      "min": 65.0,
+      "type": "other",
+      "team": "الاتفاق",
+      "player": "تركي المدني",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "69'",
+      "min": 69.0,
+      "type": "other",
+      "team": "الأهلي",
+      "player": "صالح أبوالشامات",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "69'",
+      "min": 69.0,
+      "type": "other",
+      "team": "الأهلي",
+      "player": "محمد سليمان بكر",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "70'",
+      "min": 70.0,
+      "type": "other",
+      "team": "الاتفاق",
+      "player": "سلطان هارون",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "71'",
+      "min": 71.0,
+      "type": "yellow",
+      "team": "الأهلي",
+      "player": "ميريح ديميرال",
+      "detail": null
+     },
+     {
+      "minute": "75'",
+      "min": 75.0,
+      "type": "other",
+      "team": "الأهلي",
+      "player": "فراس البريكان",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "80'",
+      "min": 80.0,
+      "type": "other",
+      "team": "الأهلي",
+      "player": "سعد بالعبيد",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "80'",
+      "min": 80.0,
+      "type": "other",
+      "team": "الاتفاق",
+      "player": "عبدالإله هوساوي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "81'",
+      "min": 81.0,
+      "type": "other",
+      "team": "الاتفاق",
+      "player": "وافي شريف",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "83'",
+      "min": 83.0,
+      "type": "yellow",
+      "team": "الاتفاق",
+      "player": "جاك هندري",
+      "detail": null
+     },
+     {
+      "minute": "89'",
+      "min": 89.0,
+      "type": "goal",
+      "team": "الاتفاق",
+      "player": "عبدالإله هوساوي",
+      "detail": "2-2 · Var"
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "yellow",
+      "team": "الاتفاق",
+      "player": "ماريك روداك",
+      "detail": null
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "goal",
+      "team": "الأهلي",
+      "player": "ايفان توني",
+      "detail": "3-2 · ركلة جزاء"
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "yellow",
+      "team": "الأهلي",
+      "player": "ايفان توني",
+      "detail": null
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "other",
+      "team": "الأهلي",
+      "player": "ايفان توني",
+      "detail": "Woodwork"
+     }
+    ]
    }
   },
   "552|الجونة|ابو قير للاسمدة": {
@@ -125,16 +398,16 @@
    "home": "الجونة",
    "away": "ابو قير للاسمدة",
    "score_home": 1,
-   "score_away": 0,
-   "status": "live",
+   "score_away": 1,
+   "status": "finished",
    "gid": 4804785,
    "live": {
-    "status": "live",
-    "statusText": "الشوط الثاني",
-    "minute": "48'",
+    "status": "finished",
+    "statusText": "انتهت",
+    "minute": null,
     "score": {
      "الجونة": 1,
-     "ابو قير للاسمدة": 0
+     "ابو قير للاسمدة": 1
     },
     "events": [
      {
@@ -170,7 +443,7 @@
       "detail": null
      },
      {
-      "minute": "45+1'",
+      "minute": "46'",
       "min": 46.0,
       "type": "other",
       "team": "الجونة",
@@ -178,12 +451,108 @@
       "detail": "Substitution"
      },
      {
-      "minute": "45+1'",
+      "minute": "46'",
       "min": 46.0,
       "type": "other",
       "team": "ابو قير للاسمدة",
       "player": "زياد فرج",
       "detail": "Substitution"
+     },
+     {
+      "minute": "55'",
+      "min": 55.0,
+      "type": "other",
+      "team": "الجونة",
+      "player": "عبدالجواد تعلب",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "56'",
+      "min": 56.0,
+      "type": "other",
+      "team": "الجونة",
+      "player": "أوجو صامويل",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "65'",
+      "min": 65.0,
+      "type": "yellow",
+      "team": "الجونة",
+      "player": "ألفا توراي",
+      "detail": null
+     },
+     {
+      "minute": "69'",
+      "min": 69.0,
+      "type": "yellow",
+      "team": "ابو قير للاسمدة",
+      "player": "أحمد عوض",
+      "detail": null
+     },
+     {
+      "minute": "70'",
+      "min": 70.0,
+      "type": "yellow",
+      "team": "ابو قير للاسمدة",
+      "player": "هيثم شعبان",
+      "detail": null
+     },
+     {
+      "minute": "74'",
+      "min": 74.0,
+      "type": "other",
+      "team": "الجونة",
+      "player": "إسلام أبوسليمة",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "74'",
+      "min": 74.0,
+      "type": "other",
+      "team": "ابو قير للاسمدة",
+      "player": "محمد دبش",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "84'",
+      "min": 84.0,
+      "type": "other",
+      "team": "ابو قير للاسمدة",
+      "player": "سيف شيكا",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "88'",
+      "min": 88.0,
+      "type": "other",
+      "team": "الجونة",
+      "player": "صلاح زايد",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "88'",
+      "min": 88.0,
+      "type": "other",
+      "team": "ابو قير للاسمدة",
+      "player": "محمد مجدي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "goal",
+      "team": "ابو قير للاسمدة",
+      "player": "زياد فرج",
+      "detail": "1-1 · هدف ميداني"
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "yellow",
+      "team": "ابو قير للاسمدة",
+      "player": "زياد فرج",
+      "detail": null
      }
     ]
    }
@@ -205,19 +574,68 @@
    "comp": "552",
    "home": "القناة",
    "away": "الاتحاد السكندري",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 0,
+   "score_away": 1,
+   "status": "live",
    "gid": 4804787,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": "49'",
     "score": {
-     "القناة": -1,
-     "الاتحاد السكندري": -1
+     "القناة": 0,
+     "الاتحاد السكندري": 1
     },
-    "events": []
+    "events": [
+     {
+      "minute": "10'",
+      "min": 10.0,
+      "type": "goal",
+      "team": "الاتحاد السكندري",
+      "player": "نور علاء",
+      "detail": "0-1 · هدف ميداني · صناعة يسري وحيد"
+     },
+     {
+      "minute": "27'",
+      "min": 27.0,
+      "type": "yellow",
+      "team": "القناة",
+      "player": "مؤمن مهدي",
+      "detail": null
+     },
+     {
+      "minute": "36'",
+      "min": 36.0,
+      "type": "yellow",
+      "team": "الاتحاد السكندري",
+      "player": "حسام حسن",
+      "detail": null
+     },
+     {
+      "minute": "45'",
+      "min": 45.0,
+      "type": "yellow",
+      "team": "الاتحاد السكندري",
+      "player": "محمد فخري",
+      "detail": null
+     },
+     {
+      "minute": "45+1'",
+      "min": 46.0,
+      "type": "other",
+      "team": "القناة",
+      "player": "محمد عنتر",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "other",
+      "team": "القناة",
+      "player": "إبراهيم سامي",
+      "detail": "Substitution"
+     }
+    ]
    }
   },
   "552|وادي دجلة|سيراميكا كليوباترا": {
@@ -237,21 +655,46 @@
    "comp": "552",
    "home": "وادي دجلة",
    "away": "سيراميكا كليوباترا",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 0,
+   "score_away": 0,
+   "status": "live",
    "gid": 4804789,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": "51'",
     "score": {
-     "وادي دجلة": -1,
-     "سيراميكا كليوباترا": -1
+     "وادي دجلة": 0,
+     "سيراميكا كليوباترا": 0
     },
-    "events": []
+    "events": [
+     {
+      "minute": "9'",
+      "min": 9.0,
+      "type": "yellow",
+      "team": "وادي دجلة",
+      "player": "إبراهيم البهنسي",
+      "detail": null
+     },
+     {
+      "minute": "26'",
+      "min": 26.0,
+      "type": "other",
+      "team": "سيراميكا كليوباترا",
+      "player": "سمير العراقي",
+      "detail": "Substitution"
+     },
+     {
+      "minute": "38'",
+      "min": 38.0,
+      "type": "yellow",
+      "team": "سيراميكا كليوباترا",
+      "player": "أحمد بلحاج",
+      "detail": null
+     }
+    ]
    }
   }
  },
- "updated": "2026-12-15T16:13:59Z"
+ "updated": "2026-12-15T19:12:20Z"
 }
