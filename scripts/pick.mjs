@@ -1,3 +1,4 @@
+// v8: id-level rejections from scripts/strip.json + scripts/rejected.json are never proposed again (parent, 17 Dec).
 // v6: the score must match the card in home-away order; a reversed score is rejected (parent, 14 Dec).
 // v5: AD Sports (أبوظبي الرياضية) added as an official broadcaster on the parent's approval (13 Dec).
 // v4: reject interview/statement clips in Arabic and German too (يتحدث / تصريح / Stimmen).
@@ -43,11 +44,16 @@ const GOALS = /\b(all|every|the)\s+(the\s+)?goals?\b|goals? (compilation|only)|�
 const HLRE = /highlights?|resumen|résumé|resume|summary|özet|ملخص|extended|buts/i;
 const isGoalsTitle = t => GOALS.test(t) && !HLRE.test(t);
 const now = Date.now();
+// Permanent id-level rejections: geo-blocked ids and candidates that never got a real playback verdict
+// within two cycles (parent, 17 Dec). Kept in the repo so a workspace reset cannot lose them.
+let STRIP = new Set();
+try { STRIP = new Set(JSON.parse(fs.readFileSync('/downloads/mv/strip.json', 'utf8'))); } catch {}
+try { for (const r of JSON.parse(fs.readFileSync('/downloads/mv/rejected.json', 'utf8'))) if (r && r.id) STRIP.add(r.id); } catch {}
 
 function candidates(m, kind) {
   const out = [];
   for (const r of results.filter(r => String(r.id) === String(m.id))) for (const v of (r.res || [])) {
-    if (!v || !v.v || out.some(c => c.v === v.v)) continue;
+    if (!v || !v.v || STRIP.has(v.v) || out.some(c => c.v === v.v)) continue;
     if (BLOCKED.test(v.ch || '')) continue;
     if (BAD.test(v.t || '')) continue;
     if (kind === 'highlights' && isGoalsTitle(v.t || '')) continue;

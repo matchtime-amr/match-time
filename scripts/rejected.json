@@ -1,0 +1,16 @@
+[
+ {
+  "id": "nwG9TSyoJH4",
+  "match": "Juventus 1-2 Monza",
+  "ch": "AD Sports",
+  "why": "Egypt playability check returned LOGIN_REQUIRED, no real playback verdict (parent, 17 Dec)",
+  "date": "2026-12-17"
+ },
+ {
+  "id": "pmlMUy9iemU",
+  "match": "Al Masry 2-2 Ghazl El-Mehalla",
+  "ch": "ON Sport",
+  "why": "Egypt playability check returned LOGIN_REQUIRED, no real playback verdict (parent, 17 Dec)",
+  "date": "2026-12-17"
+ }
+]

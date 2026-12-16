@@ -47,3 +47,10 @@ re-download these scripts, and carry on. Nothing else is required.
 - **ON Sport / ON TV / ORA** lay the score bar RTL, so swapped digits on their graphics are not reversed.
 - **beIN**: TV channels are allowed and required on UCL cards; beIN's YouTube videos stay blocked.
 - Commentators only from the Kooora article, never typed. Unknown field → `null`, never a guess.
+
+## Rejections (parent, 17 Dec 2026)
+- `scripts/strip.json` = ids that must never appear again (geo-blocked, or replaced on the parent's decision).
+  `scripts/rejected.json` = candidates that never got a real playback verdict, with match, channel, why and date.
+  `pick.mjs` (v8) reads both and never proposes a listed id again; `merge.mjs` drops listed ids from items and clears them from match links.
+- Rule: a candidate that is not confirmed by real playback from Egypt within two cycles is rejected permanently and goes on the list.
+- Never run `pick.mjs` just to test it: it writes `highlights.json`. Copy the file aside first, or point it at a scratch copy.
