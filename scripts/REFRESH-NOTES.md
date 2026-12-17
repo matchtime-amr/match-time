@@ -54,3 +54,12 @@ re-download these scripts, and carry on. Nothing else is required.
   `pick.mjs` (v8) reads both and never proposes a listed id again; `merge.mjs` drops listed ids from items and clears them from match links.
 - Rule: a candidate that is not confirmed by real playback from Egypt within two cycles is rejected permanently and goes on the list.
 - Never run `pick.mjs` just to test it: it writes `highlights.json`. Copy the file aside first, or point it at a scratch copy.
+
+## When Kooora's own article is late (17 Dec 2026 midnight)
+- At 00:05 Kooora's article for the new day may not exist yet. Mirrors republish the whole table verbatim
+  (they state the original is Kooora) — e.g. nabdn.com / sa24.co. `scripts/kooora_mirror.py <url>` parses that
+  plain-text table ("match / time / channel / commentator") and adds today's 365 fixtures that are missing.
+- If a match's channel still cannot be confirmed, publish the fixture with a chs entry `{n:"لسه مش متأكدة", unv:true}`:
+  app.js keeps the "القنوات الناقلة" button (an empty chs hides it) and lists the row under "قنوات ناقلة غير مؤكدة".
+  Never leave a match out of the day and never invent a channel name.
+- refresh.mjs does not write `gid`; set it from 365 before running events.py or that fixture gets no live block.
