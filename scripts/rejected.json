@@ -12,5 +12,12 @@
   "ch": "ON Sport",
   "why": "Egypt playability check returned LOGIN_REQUIRED, no real playback verdict (parent, 17 Dec)",
   "date": "2026-12-17"
+ },
+ {
+  "id": "yVV4tFtR0qM",
+  "match": "Juventus 1-2 Monza",
+  "ch": "(unknown)",
+  "why": "Egypt playability check: UNPLAYABLE (geo-blocked)",
+  "date": "2026-12-17"
  }
 ]
