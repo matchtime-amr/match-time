@@ -1,5 +1,4 @@
 {
- "generated": "2026-12-18T16:31:51Z",
  "day": "2026-12-18",
  "src": "365scores.com",
  "api": {
@@ -337,7 +336,30 @@
     }
    ],
    "as": 0,
-   "start": "2026-12-18T16:45:00+02:00"
+   "start": "2026-12-18T16:45:00+02:00",
+   "stats": {
+    "src": "ESPN",
+    "home": {
+     "possession": 44.5,
+     "shots": 9,
+     "shotsOnTarget": 3,
+     "corners": 4,
+     "fouls": 16,
+     "offsides": 0,
+     "yellow": 2,
+     "red": 1
+    },
+    "away": {
+     "possession": 55.5,
+     "shots": 17,
+     "shotsOnTarget": 3,
+     "corners": 7,
+     "fouls": 7,
+     "offsides": 2,
+     "yellow": 1,
+     "red": 0
+    }
+   }
   },
   "17|فروزينوني|لاتسيو": {
    "gid": 4732588,
@@ -407,5 +429,6 @@
    "as": -1,
    "start": "2026-12-18T19:00:00+02:00"
   }
- }
+ },
+ "generated": "2026-12-18T16:39:08Z"
 }
