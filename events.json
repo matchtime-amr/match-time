@@ -1,1 +1,411 @@
-{"generated":"2026-12-18T13:11:54Z","day":"2026-12-18","src":"365scores.com","api":{"game":"https://webws.365scores.com/web/game/?appTypeId=5&langId=27&timezoneName=Egypt%20Standard%20Time&userCountryId=59&gameId=<gid>","cors":"access-control-allow-origin: *"},"matches":{"78|قاسم باشا|فنربخشة":{"gid":4764335,"comp":"78","home":null,"away":null,"hs":-1,"status":"upcoming","statusText":"لم تبدأ","minute":null,"score":{"null":-1},"events":[],"as":-1,"start":"2026-12-18T19:00:00+02:00"},"649|الخليج|الدرعية":{"gid":4789396,"comp":"649","home":"الخليج","away":"الدرعية","hs":1,"status":"finished","statusText":"انتهت","minute":90.0,"score":{"الخليج":1,"الدرعية":5},"events":[{"minute":"2'","min":2.0,"type":"goal","team":"الدرعية","player":"إنزو ميو","detail":"0-1 · هدف ميداني"},{"minute":"4'","min":4.0,"type":"yellow","team":"الخليج","player":"أحمد حسن عسيري","detail":null},{"minute":"15'","min":15.0,"type":"red","team":"الخليج","player":"ماجد كنبه","detail":null},{"minute":"17'","min":17.0,"type":"yellow","team":"الدرعية","player":"إنزو ميو","detail":null},{"minute":"31'","min":31.0,"type":"yellow","team":"الخليج","player":"جوشوا كينج","detail":null},{"minute":"37'","min":37.0,"type":"woodwork","team":"الخليج","player":"جوشوا كينج","detail":null},{"minute":"37'","min":37.0,"type":"goal","team":"الدرعية","player":"داروين نونيز","detail":"0-2 · هدف ميداني"},{"minute":"39'","min":39.0,"type":"goal","team":"الدرعية","player":"داروين نونيز","detail":"0-3 · هدف ميداني"},{"minute":"46'","min":46.0,"type":"sub","team":"الخليج","player":"ماتيو بينيغاس","detail":null},{"minute":"53'","min":53.0,"type":"goal","team":"الخليج","player":"جوشوا كينج","detail":"1-3 · هدف ميداني"},{"minute":"59'","min":59.0,"type":"goal","team":"الدرعية","player":"ادريسا غاي","detail":"1-4 · هدف ميداني"},{"minute":"64'","min":64.0,"type":"goal","team":"الدرعية","player":"داروين نونيز","detail":"1-5 · هدف ميداني"},{"minute":"67'","min":67.0,"type":"yellow","team":"الخليج","player":"ماتيو بينيغاس","detail":null},{"minute":"70'","min":70.0,"type":"sub","team":"الخليج","player":"عبدولاي مبوج","detail":null},{"minute":"70'","min":70.0,"type":"sub","team":"الدرعية","player":"عبدالإله المالكي","detail":null},{"minute":"70'","min":70.0,"type":"sub","team":"الدرعية","player":"حسين القحطاني","detail":null},{"minute":"74'","min":74.0,"type":"yellow","team":"الخليج","player":"منصور حمزي","detail":null},{"minute":"75'","min":75.0,"type":"sub","team":"الدرعية","player":"مشاري النمر","detail":null},{"minute":"76'","min":76.0,"type":"sub","team":"الدرعية","player":"كلايتون دياندي","detail":null},{"minute":"80'","min":80.0,"type":"sub","team":"الخليج","player":"حسين العيسى","detail":null},{"minute":"80'","min":80.0,"type":"sub","team":"الخليج","player":"ثامر فتحي الخيبري","detail":null},{"minute":"82'","min":82.0,"type":"sub","team":"الدرعية","player":"عبدالله الزيد","detail":null}],"as":5,"start":"2026-12-18T15:00:00+02:00"},"649|التعاون|الفيصلي":{"gid":4789393,"comp":"649","home":"التعاون","away":"الفيصلي","hs":2,"status":"live","statusText":"الشوط الثاني","minute":81.0,"score":{"التعاون":2,"الفيصلي":0},"events":[{"minute":"3'","min":3.0,"type":"woodwork","team":"الفيصلي","player":"ألكسندر نويل ميندي","detail":null},{"minute":"12'","min":12.0,"type":"yellow","team":"الفيصلي","player":"خايمي سيواني","detail":null},{"minute":"15'","min":15.0,"type":"yellow","team":"التعاون","player":"فارس الغامدي","detail":null},{"minute":"26'","min":26.0,"type":"sub","team":"الفيصلي","player":"عبدالله المقرن","detail":null},{"minute":"26'","min":26.0,"type":"sub","team":"الفيصلي","player":"عبدالله بن سبيت","detail":null},{"minute":"45'","min":45.0,"type":"goal","team":"التعاون","player":"يونس البحراوي","detail":"1-0 · هدف ميداني"},{"minute":"49'","min":49.0,"type":"goal","team":"التعاون","player":"يونس البحراوي","detail":"2-0 · هدف ميداني"},{"minute":"51'","min":51.0,"type":"yellow","team":"التعاون","player":"بارفيه غياغون","detail":null},{"minute":"52'","min":52.0,"type":"red","team":"التعاون","player":"بسام محمد الحريجي","detail":null},{"minute":"58'","min":58.0,"type":"sub","team":"التعاون","player":"ناصر عبدالله الهليل","detail":null},{"minute":"76'","min":76.0,"type":"sub","team":"الفيصلي","player":"يوسف المزيريب","detail":null},{"minute":"76'","min":76.0,"type":"sub","team":"الفيصلي","player":"عبدالرحمن الشريف","detail":null},{"minute":"79'","min":79.0,"type":"sub","team":"التعاون","player":"مارين بيتكوف","detail":null}],"as":0,"start":"2026-12-18T16:45:00+02:00"},"17|فروزينوني|لاتسيو":{"gid":4732588,"comp":"17","home":"فروزينوني","away":"لاتسيو","hs":-1,"status":"upcoming","statusText":"لم تبدأ","minute":null,"score":{"فروزينوني":-1,"لاتسيو":-1},"events":[],"as":-1,"start":"2026-12-18T19:30:00+02:00"},"17|ليتشي|إنتر ميلان":{"gid":4732586,"comp":"17","home":"ليتشي","away":"إنتر ميلان","hs":-1,"status":"upcoming","statusText":"لم تبدأ","minute":null,"score":{"ليتشي":-1,"إنتر ميلان":-1},"events":[],"as":-1,"start":"2026-12-18T21:45:00+02:00"},"25|بايرن ميونخ|فيردر بريمن":{"gid":4755309,"comp":"25","home":"بايرن ميونخ","away":"فيردر بريمن","hs":-1,"status":"upcoming","statusText":"لم تبدأ","minute":null,"score":{"بايرن ميونخ":-1,"فيردر بريمن":-1},"events":[],"as":-1,"start":"2026-12-18T21:30:00+02:00"},"78|آمد سبور|غوز تبة":{"gid":4764337,"comp":"78","home":"آمد سبور","away":"غوز تبة","hs":-1,"status":"upcoming","statusText":"لم تبدأ","minute":null,"score":{"آمد سبور":-1,"غوز تبة":-1},"events":[],"as":-1,"start":"2026-12-18T19:00:00+02:00"}}}
+{
+ "generated": "2026-12-18T16:31:51Z",
+ "day": "2026-12-18",
+ "src": "365scores.com",
+ "api": {
+  "game": "https://webws.365scores.com/web/game/?appTypeId=5&langId=27&timezoneName=Egypt%20Standard%20Time&userCountryId=59&gameId=<gid>",
+  "cors": "access-control-allow-origin: *"
+ },
+ "matches": {
+  "78|قاسم باشا|فنربخشة": {
+   "gid": 4764335,
+   "comp": "78",
+   "home": null,
+   "away": null,
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "null": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-18T19:00:00+02:00"
+  },
+  "649|الخليج|الدرعية": {
+   "gid": 4789396,
+   "comp": "649",
+   "home": "الخليج",
+   "away": "الدرعية",
+   "hs": 1,
+   "status": "finished",
+   "statusText": "انتهت",
+   "minute": 90.0,
+   "score": {
+    "الخليج": 1,
+    "الدرعية": 5
+   },
+   "events": [
+    {
+     "minute": "2'",
+     "min": 2.0,
+     "type": "goal",
+     "team": "الدرعية",
+     "player": "إنزو ميو",
+     "detail": "0-1 · هدف ميداني"
+    },
+    {
+     "minute": "4'",
+     "min": 4.0,
+     "type": "yellow",
+     "team": "الخليج",
+     "player": "أحمد حسن عسيري",
+     "detail": null
+    },
+    {
+     "minute": "15'",
+     "min": 15.0,
+     "type": "red",
+     "team": "الخليج",
+     "player": "ماجد كنبه",
+     "detail": null
+    },
+    {
+     "minute": "17'",
+     "min": 17.0,
+     "type": "yellow",
+     "team": "الدرعية",
+     "player": "إنزو ميو",
+     "detail": null
+    },
+    {
+     "minute": "31'",
+     "min": 31.0,
+     "type": "yellow",
+     "team": "الخليج",
+     "player": "جوشوا كينج",
+     "detail": null
+    },
+    {
+     "minute": "37'",
+     "min": 37.0,
+     "type": "woodwork",
+     "team": "الخليج",
+     "player": "جوشوا كينج",
+     "detail": null
+    },
+    {
+     "minute": "37'",
+     "min": 37.0,
+     "type": "goal",
+     "team": "الدرعية",
+     "player": "داروين نونيز",
+     "detail": "0-2 · هدف ميداني"
+    },
+    {
+     "minute": "39'",
+     "min": 39.0,
+     "type": "goal",
+     "team": "الدرعية",
+     "player": "داروين نونيز",
+     "detail": "0-3 · هدف ميداني"
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "sub",
+     "team": "الخليج",
+     "player": "ماتيو بينيغاس",
+     "detail": null
+    },
+    {
+     "minute": "53'",
+     "min": 53.0,
+     "type": "goal",
+     "team": "الخليج",
+     "player": "جوشوا كينج",
+     "detail": "1-3 · هدف ميداني"
+    },
+    {
+     "minute": "59'",
+     "min": 59.0,
+     "type": "goal",
+     "team": "الدرعية",
+     "player": "ادريسا غاي",
+     "detail": "1-4 · هدف ميداني"
+    },
+    {
+     "minute": "64'",
+     "min": 64.0,
+     "type": "goal",
+     "team": "الدرعية",
+     "player": "داروين نونيز",
+     "detail": "1-5 · هدف ميداني"
+    },
+    {
+     "minute": "67'",
+     "min": 67.0,
+     "type": "yellow",
+     "team": "الخليج",
+     "player": "ماتيو بينيغاس",
+     "detail": null
+    },
+    {
+     "minute": "70'",
+     "min": 70.0,
+     "type": "sub",
+     "team": "الخليج",
+     "player": "عبدولاي مبوج",
+     "detail": null
+    },
+    {
+     "minute": "70'",
+     "min": 70.0,
+     "type": "sub",
+     "team": "الدرعية",
+     "player": "عبدالإله المالكي",
+     "detail": null
+    },
+    {
+     "minute": "70'",
+     "min": 70.0,
+     "type": "sub",
+     "team": "الدرعية",
+     "player": "حسين القحطاني",
+     "detail": null
+    },
+    {
+     "minute": "74'",
+     "min": 74.0,
+     "type": "yellow",
+     "team": "الخليج",
+     "player": "منصور حمزي",
+     "detail": null
+    },
+    {
+     "minute": "75'",
+     "min": 75.0,
+     "type": "sub",
+     "team": "الدرعية",
+     "player": "مشاري النمر",
+     "detail": null
+    },
+    {
+     "minute": "76'",
+     "min": 76.0,
+     "type": "sub",
+     "team": "الدرعية",
+     "player": "كلايتون دياندي",
+     "detail": null
+    },
+    {
+     "minute": "80'",
+     "min": 80.0,
+     "type": "sub",
+     "team": "الخليج",
+     "player": "حسين العيسى",
+     "detail": null
+    },
+    {
+     "minute": "80'",
+     "min": 80.0,
+     "type": "sub",
+     "team": "الخليج",
+     "player": "ثامر فتحي الخيبري",
+     "detail": null
+    },
+    {
+     "minute": "82'",
+     "min": 82.0,
+     "type": "sub",
+     "team": "الدرعية",
+     "player": "عبدالله الزيد",
+     "detail": null
+    }
+   ],
+   "as": 5,
+   "start": "2026-12-18T15:00:00+02:00"
+  },
+  "649|التعاون|الفيصلي": {
+   "gid": 4789393,
+   "comp": "649",
+   "home": "التعاون",
+   "away": "الفيصلي",
+   "hs": 2,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": 81.0,
+   "score": {
+    "التعاون": 2,
+    "الفيصلي": 0
+   },
+   "events": [
+    {
+     "minute": "3'",
+     "min": 3.0,
+     "type": "woodwork",
+     "team": "الفيصلي",
+     "player": "ألكسندر نويل ميندي",
+     "detail": null
+    },
+    {
+     "minute": "12'",
+     "min": 12.0,
+     "type": "yellow",
+     "team": "الفيصلي",
+     "player": "خايمي سيواني",
+     "detail": null
+    },
+    {
+     "minute": "15'",
+     "min": 15.0,
+     "type": "yellow",
+     "team": "التعاون",
+     "player": "فارس الغامدي",
+     "detail": null
+    },
+    {
+     "minute": "26'",
+     "min": 26.0,
+     "type": "sub",
+     "team": "الفيصلي",
+     "player": "عبدالله المقرن",
+     "detail": null
+    },
+    {
+     "minute": "26'",
+     "min": 26.0,
+     "type": "sub",
+     "team": "الفيصلي",
+     "player": "عبدالله بن سبيت",
+     "detail": null
+    },
+    {
+     "minute": "45'",
+     "min": 45.0,
+     "type": "goal",
+     "team": "التعاون",
+     "player": "يونس البحراوي",
+     "detail": "1-0 · هدف ميداني"
+    },
+    {
+     "minute": "49'",
+     "min": 49.0,
+     "type": "goal",
+     "team": "التعاون",
+     "player": "يونس البحراوي",
+     "detail": "2-0 · هدف ميداني"
+    },
+    {
+     "minute": "51'",
+     "min": 51.0,
+     "type": "yellow",
+     "team": "التعاون",
+     "player": "بارفيه غياغون",
+     "detail": null
+    },
+    {
+     "minute": "52'",
+     "min": 52.0,
+     "type": "red",
+     "team": "التعاون",
+     "player": "بسام محمد الحريجي",
+     "detail": null
+    },
+    {
+     "minute": "58'",
+     "min": 58.0,
+     "type": "sub",
+     "team": "التعاون",
+     "player": "ناصر عبدالله الهليل",
+     "detail": null
+    },
+    {
+     "minute": "76'",
+     "min": 76.0,
+     "type": "sub",
+     "team": "الفيصلي",
+     "player": "يوسف المزيريب",
+     "detail": null
+    },
+    {
+     "minute": "76'",
+     "min": 76.0,
+     "type": "sub",
+     "team": "الفيصلي",
+     "player": "عبدالرحمن الشريف",
+     "detail": null
+    },
+    {
+     "minute": "79'",
+     "min": 79.0,
+     "type": "sub",
+     "team": "التعاون",
+     "player": "مارين بيتكوف",
+     "detail": null
+    }
+   ],
+   "as": 0,
+   "start": "2026-12-18T16:45:00+02:00"
+  },
+  "17|فروزينوني|لاتسيو": {
+   "gid": 4732588,
+   "comp": "17",
+   "home": "فروزينوني",
+   "away": "لاتسيو",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "فروزينوني": -1,
+    "لاتسيو": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-18T19:30:00+02:00"
+  },
+  "17|ليتشي|إنتر ميلان": {
+   "gid": 4732586,
+   "comp": "17",
+   "home": "ليتشي",
+   "away": "إنتر ميلان",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "ليتشي": -1,
+    "إنتر ميلان": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-18T21:45:00+02:00"
+  },
+  "25|بايرن ميونخ|فيردر بريمن": {
+   "gid": 4755309,
+   "comp": "25",
+   "home": "بايرن ميونخ",
+   "away": "فيردر بريمن",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "بايرن ميونخ": -1,
+    "فيردر بريمن": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-18T21:30:00+02:00"
+  },
+  "78|آمد سبور|غوز تبة": {
+   "gid": 4764337,
+   "comp": "78",
+   "home": "آمد سبور",
+   "away": "غوز تبة",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "آمد سبور": -1,
+    "غوز تبة": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-18T19:00:00+02:00"
+  }
+ }
+}
