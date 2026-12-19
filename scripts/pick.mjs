@@ -1,3 +1,4 @@
+// v9: strip.json is loaded from cwd first (robust to a workspace reset); see the rule in the comment below.
 // v8: id-level rejections from scripts/strip.json + scripts/rejected.json are never proposed again (parent, 17 Dec).
 // v6: the score must match the card in home-away order; a reversed score is rejected (parent, 14 Dec).
 // v5: AD Sports (أبوظبي الرياضية) added as an official broadcaster on the parent's approval (13 Dec).
@@ -46,9 +47,12 @@ const isGoalsTitle = t => GOALS.test(t) && !HLRE.test(t);
 const now = Date.now();
 // Permanent id-level rejections: geo-blocked ids and candidates that never got a real playback verdict
 // within two cycles (parent, 17 Dec). Kept in the repo so a workspace reset cannot lose them.
-let STRIP = new Set();
-try { STRIP = new Set(JSON.parse(fs.readFileSync('/downloads/mv/strip.json', 'utf8'))); } catch {}
-try { for (const r of JSON.parse(fs.readFileSync('/downloads/mv/rejected.json', 'utf8'))) if (r && r.id) STRIP.add(r.id); } catch {}
+// v9 (parent, 19 Dec): the strip list is read from the script's own cwd first, then /downloads/mv, so a
+// workspace reset cannot silently drop it. Rule going forward: every id the human check rejects goes into
+// strip.json in the same report, so the next cycle never proposes it again.
+const readJson = p => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return null; } };
+let STRIP = new Set(readJson('strip.json') || readJson('/downloads/mv/strip.json') || []);
+for (const r of (readJson('rejected.json') || readJson('/downloads/mv/rejected.json') || [])) if (r && r.id) STRIP.add(r.id);
 
 function candidates(m, kind) {
   const out = [];
@@ -104,13 +108,15 @@ const added = []; const miss = [];
 for (const m of plan) {
   const label = `${m.he} ${m.hs}-${m.as} ${m.ae}`;
   const ent = hl.matches[m.id] = { ...(hl.matches[m.id] || {}), he: m.he, ae: m.ae, hs: m.hs, as: m.as, t: m.t };
-  if (m.hv && !ent.highlights_video) ent.highlights_video = m.hv;
+  if (m.hv && !ent.highlights_video && !STRIP.has(m.hv)) ent.highlights_video = m.hv; // never revive a stripped id
   const all = candidates(m, 'highlights');
   const long = all.filter(c => dsec(c.dur) >= 240), short = all.filter(c => dsec(c.dur) < 240 && dsec(c.dur) >= 45);
   const best = long[0] || all[0];
   if (best) {
     const prev = ent.highlights_video;
-    ent.highlights_video = best.v;
+    // v9 (parent, 19 Dec): a link that is already published and not stripped is an APPROVED link.
+    // Never replace it with a fresh suggestion; only fill an empty slot or replace a stripped one.
+    if (!prev || STRIP.has(prev)) ent.highlights_video = best.v;
     const sv = short.find(c => c.v !== best.v) || all.find(c => c.v !== best.v && dsec(c.dur) < dsec(best.dur));
     if (sv && sv.v !== best.v) ent.short_video = sv.v;
     if (ent.short_video === ent.highlights_video) delete ent.short_video;
