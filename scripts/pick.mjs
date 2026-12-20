@@ -1,3 +1,5 @@
+// v13 (20 Dec, parent 04:14): "رياضة ثمانية" accepted as a known Saudi sports outlet (same class as beIN/AD Sports),
+// not a re-upload channel. Score with no dash ("Brentford 1 Newcastle United 4") + club channels like "U.S. Sassuolo Calcio".
 // v12: never publish a stripped id inside items (auto-pick would use it).
 // v10: no synthetic feed items (no invented titles or publish times).
 // v9: strip.json is loaded from cwd first (robust to a workspace reset); see the rule in the comment below.
@@ -31,7 +33,7 @@ const teamHit = (m, set) => { const p = [...prim(m.he), ...primAr(m.ha || '')]; 
 const teamHitA = (m, set) => { const p = [...prim(m.ae), ...primAr(m.aa || '')]; return p.some(x => near(x, set)); };
 
 const BAD = /classic|best of|top \d|top goals|preview|press conference|\blive\b|training|inside|fantasy|fpl|reaction|interview|trailer|promo|build-?up|lineups?|behind the scenes|mic'?d|fifa|efootball|ea fc|simulation|prediction|watch ?along|full match|post-?match|analysis|مؤتمر|تحليل|توقعات|بث مباشر|رده فعل|رد فعل|ردود فعل|ردود أفعال|ردة فعل|يتحدث|تصريح(ات)?|Stimmen|primavera|\bu-?(1\d|2[0-3])\b|youth|women|femenin|femminile|academy|reserves|\b(19|20)(0\d|1\d|2[0-5])\b|\d\d\/\d\d\/(19|20)(0\d|1\d|2[0-5])/i;
-const OFFICIAL = /NBC ?Sports|USA ?Sports|CBS ?Sports|TNT ?Sports|Sky ?Sports?|DAZN|ESPN|Movistar|Canal\+|Paramount\+|Amazon Prime|AD ?Sports|أبوظبي الرياضية|Sportsnet|\bTSN\b|Ziggo|\bTF1\b|\bRTL\b|Mediaset|\bRAI\b|\bON ?Sport\b|\bON ?TV\b|Premier League|LALIGA|La Liga|Serie A|Bundesliga|Ligue 1|Saudi Pro League|\bSPL\b|S\u00fcper Lig|UEFA|TFF|DFB|FIFA|Eredivisie|Liga Portugal|MLS|CONMEBOL|CONCACAF|CAF|AFC|الدوري|رابطة|الكأس|Egyptian Pro League|\bORA\b/i;
+const OFFICIAL = /NBC ?Sports|USA ?Sports|CBS ?Sports|TNT ?Sports|Sky ?Sports?|DAZN|ESPN|Movistar|Canal\+|Paramount\+|Amazon Prime|AD ?Sports|أبوظبي الرياضية|Sportsnet|\bTSN\b|Ziggo|\bTF1\b|\bRTL\b|Mediaset|\bRAI\b|\bON ?Sport\b|\bON ?TV\b|Premier League|LALIGA|La Liga|Serie A|Bundesliga|Ligue 1|Saudi Pro League|\bSPL\b|S\u00fcper Lig|UEFA|TFF|DFB|FIFA|Eredivisie|Liga Portugal|MLS|CONMEBOL|CONCACAF|CAF|AFC|الدوري|رابطة|الكأس|Egyptian Pro League|ثمانية|Thmanyah|\bORA\b/i;
 // Permanently blocked channels: geo-blocked in Egypt or reported as not playing. A channel that blocks ONCE goes here for good.
 const BLOCKED = /beIN/i;
 const AGG = /highlights? (hd|zone|hub|tv|channel|world|city)|goals? (zone|tv|hub|show)|football (highlights|zone|tv|world|mania|daily)|sport ?hd|sports? (zone|hub|tv|world)|best ?goals|كل الاهداف|ملخصات|كوره (عربيه|مصر)|re-?upload|archive|fans?|army|compilation/i;
@@ -61,6 +63,9 @@ function candidates(m, kind) {
   for (const r of results.filter(r => String(r.id) === String(m.id))) for (const v of (r.res || [])) {
     if (!v || !v.v || STRIP.has(v.v) || out.some(c => c.v === v.v)) continue;
     if (BLOCKED.test(v.ch || '')) continue;
+    // v13: Arabic re-upload/aggregator channel names ("مباريات الدوري السعودي", "ملخصات كورة") are never a source,
+    // even when the name happens to contain a league word.
+    if (/مباريات|ملخصات|كورة|كوره|أهداف|اهداف|highlights?[ ]*(zone|tv|hub)/i.test(v.ch || '')) continue;
     if (BAD.test(v.t || '')) continue;
     if (kind === 'highlights' && isGoalsTitle(v.t || '')) continue;
     const set = titleToks(v.t || '');
@@ -82,20 +87,35 @@ function candidates(m, kind) {
     // accept the swapped digits as a match; the real score is still checked against the 365 card, and teams are matched
     // separately above. Do not widen this to other channels: reversed scores there stay rejected.
     const sc = (v.t || '').match(/(?<!\d)(\d{1,2})\s*[-–:\/]\s*(\d{1,2})(?!\d)/);
-    if (!sc) continue;
-    { const a = +sc[1], b = +sc[2];
+    // v13 (20 Dec 04:2x): club and broadcaster titles often write the score with no dash
+    // ("Brentford 1 Newcastle United 4"). When there is no "a-b" form, read the standalone numbers
+    // in order and accept the first consecutive pair that equals the card. Season/date numbers
+    // ("26/27", "2026") are skipped by the digit scan.
+    let pair = sc ? [+sc[1], +sc[2]] : null;
+    if (!pair) {
+      const nums=[]; const t0=String(v.t||''); for(let i=0;i<t0.length;i++){ if(t0[i]<'0'||t0[i]>'9') continue; const pv=i?t0[i-1]:' '; if(pv>='0'&&pv<='9') continue; if(pv==='/'||t0[i+1]==='/') continue; let j=i; while(j<t0.length&&t0[j]>='0'&&t0[j]<='9') j++; const num=t0.slice(i,j); if(num.length<=2) nums.push(+num); i=j; }
+      for (let i = 0; i + 1 < nums.length; i++) if (nums[i] === m.hs && nums[i + 1] === m.as) { pair = [nums[i], nums[i + 1]]; break; }
+    }
+    if (!pair) continue;
+    { const a = pair[0], b = pair[1];
       const rtl = /\bON ?Sport\b|\bON ?TV\b|\bORA\b/i.test(v.ch || '');
       const ok = (a === m.hs && b === m.as) || (rtl && a === m.as && b === m.hs);
       if (!ok) continue; }
     const scoreOk = 2;
     const d = dsec(v.dur); if (d < 45 || d > 1800) continue;
-    const pubAt = now - ageMs(v.pub); if (pubAt < m.t - 12 * 3600e3 || pubAt > m.t + 12 * 3600e3) continue;
+    // v13: YouTube only gives a coarse age ("قبل يوم واحد"), so for day/week/month ages the publish
+    // time is a guess within +/-12h. Accept when that interval overlaps the match window instead of
+    // dropping a real summary published just after the final whistle.
+    const pubAt = now - ageMs(v.pub);
+    const coarse = /يوم|أيام|أسبوع|شهر|سنة|day|week|month|year/.test(v.pub || '');
+    const jit = coarse ? 12 * 3600e3 : 0;
+    if (pubAt - jit < m.t - 12 * 3600e3 || pubAt - jit > m.t + 24 * 3600e3) continue;
     const ct = LAT(v.ch || '').flatMap(x => [ALIAS[x] || x]);
     const ctAr = ARN(v.ch || '').map(x => x.replace(/^ال/, ''));
     const chanSet = new Set([...ct, ...ctAr]);
     const teamChan = [...prim(m.he), ...prim(m.ae), ...primAr(m.ha || ''), ...primAr(m.aa || '')].some(x => chanSet.has(x));
     const named = OFFICIAL.test(v.ch || '');
-    const looksClub = teamChan && (v.ver || /official|club|fc|نادي|الرسمي|channel|tv/i.test(v.ch || ''));
+    const looksClub = teamChan && (v.ver || /official|club|fc|calcio|نادي|الرسمي|channel|tv|sport/i.test(v.ch || ''));
     if (AGG.test(v.ch || '') && !named) continue;
     if (!(named || looksClub)) continue;
     if (named && d < 180) continue; // broadcaster clips under 3 min are single moments, not a match summary
