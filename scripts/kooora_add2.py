@@ -13,7 +13,9 @@ G365 = ('https://webws.365scores.com/web/games/?appTypeId=5&langId=27'
         '&timezoneName=Egypt%20Standard%20Time&userCountryId=59'
         '&competitions=552,7,11,17,25,35,572,573,649,78'
         '&startDate=<d>&endDate=<d>')
-ALIAS = {'لو افر': 'لوهافر', 'ابسويتش تاون': 'ايبسويتش تاون'}
+ALIAS = {'لو افر': 'لوهافر', 'ابسويتش تاون': 'ايبسويتش تاون',
+         'فينيسا': 'فينيزيا', 'فينيسيا': 'فينيزيا',
+         'اونيون برلين': 'يونيون برلين', 'أونيون برلين': 'يونيون برلين'}
 
 
 def get(u):
@@ -48,10 +50,12 @@ def article_rows(html):
     for row in re.findall(r'<tr[^>]*>(.*?)</tr>', html, re.S):
         cells = [re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', c)).strip()
                  for c in re.findall(r'<t[dh][^>]*>(.*?)</t[dh]>', row, re.S)]
-        if len(cells) < 4:
+        if len(cells) < 3:
             continue
         if cells[0] in ('المباراة', '') or 'شاهد' in cells[2]:
             continue
+        if len(cells) == 3:
+            cells = cells + ['']
         m = re.split(r'\s+-\s+|\s+–\s+', cells[0])
         if len(m) != 2:
             continue
