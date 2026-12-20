@@ -105,28 +105,34 @@ function candidates(m, kind) {
   return out;
 }
 
-const added = []; const miss = [];
+const added = []; const miss = []; const proposals = [];
 for (const m of plan) {
   const label = `${m.he} ${m.hs}-${m.as} ${m.ae}`;
   const ent = hl.matches[m.id] = { ...(hl.matches[m.id] || {}), he: m.he, ae: m.ae, hs: m.hs, as: m.as, t: m.t };
-  if (m.hv && !ent.highlights_video && !STRIP.has(m.hv)) ent.highlights_video = m.hv; // never revive a stripped id
+  // v11 (parent, 20 Dec 02:20): a video is linked ONLY after the Egyptian playback check says it works.
+  // pick never writes a link itself; it reports candidates and keeps already-approved links.
+  if (ent.highlights_video && STRIP.has(ent.highlights_video)) { delete ent.highlights_video; delete ent.short_video; }
   const all = candidates(m, 'highlights');
   const long = all.filter(c => dsec(c.dur) >= 240), short = all.filter(c => dsec(c.dur) < 240 && dsec(c.dur) >= 45);
   const best = long[0] || all[0];
   if (best) {
     const prev = ent.highlights_video;
-    // v9 (parent, 19 Dec): a link that is already published and not stripped is an APPROVED link.
-    // Never replace it with a fresh suggestion; only fill an empty slot or replace a stripped one.
-    if (!prev || STRIP.has(prev)) ent.highlights_video = best.v;
-    const sv = short.find(c => c.v !== best.v) || all.find(c => c.v !== best.v && dsec(c.dur) < dsec(best.dur));
-    if (sv && sv.v !== best.v) ent.short_video = sv.v;
-    if (ent.short_video === ent.highlights_video) delete ent.short_video;
+    // approved links are never touched; an empty slot only produces a CANDIDATE for the checker
+    if (!prev) {
+      const sv = short.find(c => c.v !== best.v) || all.find(c => c.v !== best.v && dsec(c.dur) < dsec(best.dur));
+      proposals.push({ id: String(m.id), match: label, v: best.v, ch: best.ch, dur: best.dur, title: best.t, short: sv ? sv.v : null, url: 'https://youtu.be/' + best.v });
+    }
     // v10 (parent, 20 Dec): do NOT fabricate a feed item for a new link. The app resolves an id that is
     // not in `items` as-is, so a made-up title/publish time added nothing except invented metadata.
     if (prev !== best.v) added.push(`${label} [${best.dur} ${best.official}] <- ${best.ch} | ${best.t} | https://youtu.be/${best.v}` + (ent.short_video ? ` | short ${ent.short_video}` : ''));
   } else if (!ent.highlights_video) miss.push(label);
 }
 hl.items.sort((a, b) => new Date(b.p) - new Date(a.p));
+try { fs.writeFileSync('candidates.json', JSON.stringify(proposals, null, 1)); } catch {}
+if (proposals.length) {
+  console.log('CANDIDATES (not linked, need the Egyptian check):');
+  for (const p of proposals) console.log(`  ${p.match} | ${p.v} | ${p.ch} | ${p.dur} | ${p.url}` + (p.short ? ` | short ${p.short}` : ''));
+}
 fs.writeFileSync(hlFile, JSON.stringify(hl));
 console.log('added', added.length, 'missing', miss.length);
 console.log(added.join('\n'));
