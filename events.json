@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T13:20:05Z",
+ "generated": "2026-12-20T16:26:12Z",
  "day": "2026-12-20",
  "src": "365scores.com",
  "api": {
@@ -13,12 +13,12 @@
    "home": "فيورنتينا",
    "away": "بولونيا",
    "hs": 1,
-   "status": "live",
-   "statusText": "الشوط الثاني",
-   "minute": 86.0,
+   "status": "finished",
+   "statusText": "انتهت",
+   "minute": 90.0,
    "score": {
     "فيورنتينا": 1,
-    "بولونيا": 2
+    "بولونيا": 3
    },
    "events": [
     {
@@ -188,28 +188,44 @@
      "team": "بولونيا",
      "player": "فيديريكو بيرنارديسكي",
      "detail": null
+    },
+    {
+     "minute": "87'",
+     "min": 87.0,
+     "type": "goal",
+     "team": "بولونيا",
+     "player": "ينز أودجارد",
+     "detail": "1-3 · هدف ميداني"
+    },
+    {
+     "minute": "88'",
+     "min": 88.0,
+     "type": "sub",
+     "team": "بولونيا",
+     "player": "أيفيند هيلاند",
+     "detail": null
     }
    ],
-   "as": 2,
+   "as": 3,
    "start": "2026-12-20T13:30:00+02:00",
    "stats": {
     "src": "ESPN",
     "home": {
-     "possession": 45.1,
-     "shots": 11,
-     "shotsOnTarget": 6,
-     "corners": 4,
-     "fouls": 11,
+     "possession": 47.5,
+     "shots": 13,
+     "shotsOnTarget": 7,
+     "corners": 5,
+     "fouls": 13,
      "offsides": 4,
      "yellow": 2,
      "red": 1
     },
     "away": {
-     "possession": 54.9,
-     "shots": 11,
-     "shotsOnTarget": 6,
+     "possession": 52.5,
+     "shots": 12,
+     "shotsOnTarget": 7,
      "corners": 5,
-     "fouls": 11,
+     "fouls": 13,
      "offsides": 3,
      "yellow": 4,
      "red": 0
@@ -221,34 +237,378 @@
    "comp": "17",
    "home": "تورينو",
    "away": "كالياري",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 1,
+   "status": "finished",
+   "statusText": "انتهت",
+   "minute": 90.0,
    "score": {
-    "تورينو": -1,
-    "كالياري": -1
+    "تورينو": 1,
+    "كالياري": 0
    },
-   "events": [],
-   "as": -1,
-   "start": "2026-12-20T16:00:00+02:00"
+   "events": [
+    {
+     "minute": "11'",
+     "min": 11.0,
+     "type": "yellow",
+     "team": "تورينو",
+     "player": "ناثان باترسون",
+     "detail": null
+    },
+    {
+     "minute": "30'",
+     "min": 30.0,
+     "type": "yellow",
+     "team": "كالياري",
+     "player": "ياري مينا",
+     "detail": null
+    },
+    {
+     "minute": "31'",
+     "min": 31.0,
+     "type": "goal",
+     "team": "تورينو",
+     "player": "رولاندو ماندراجورا",
+     "detail": "1-0 · ركلة جزاء"
+    },
+    {
+     "minute": "43'",
+     "min": 43.0,
+     "type": "sub",
+     "team": "كالياري",
+     "player": "ألكسندر رومانو",
+     "detail": null
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "sub",
+     "team": "كالياري",
+     "player": "أليو فاديرا",
+     "detail": null
+    },
+    {
+     "minute": "51'",
+     "min": 51.0,
+     "type": "sub",
+     "team": "تورينو",
+     "player": "إراي كيومارت",
+     "detail": null
+    },
+    {
+     "minute": "57'",
+     "min": 57.0,
+     "type": "goal",
+     "team": "تورينو",
+     "player": "جيوفاني سيموني",
+     "detail": "2-0 · Var"
+    },
+    {
+     "minute": "63'",
+     "min": 63.0,
+     "type": "sub",
+     "team": "تورينو",
+     "player": "زكريا أبوخلال",
+     "detail": null
+    },
+    {
+     "minute": "63'",
+     "min": 63.0,
+     "type": "sub",
+     "team": "تورينو",
+     "player": "أليسيو كاتشياماني",
+     "detail": null
+    },
+    {
+     "minute": "66'",
+     "min": 66.0,
+     "type": "sub",
+     "team": "كالياري",
+     "player": "يانيس ماسولين",
+     "detail": null
+    },
+    {
+     "minute": "76'",
+     "min": 76.0,
+     "type": "sub",
+     "team": "تورينو",
+     "player": "بيترو بيلجري",
+     "detail": null
+    },
+    {
+     "minute": "77'",
+     "min": 77.0,
+     "type": "sub",
+     "team": "تورينو",
+     "player": "نيكولا فلاسيتش",
+     "detail": null
+    },
+    {
+     "minute": "79'",
+     "min": 79.0,
+     "type": "sub",
+     "team": "كالياري",
+     "player": "جاكوبو فادسيني",
+     "detail": null
+    },
+    {
+     "minute": "79'",
+     "min": 79.0,
+     "type": "sub",
+     "team": "كالياري",
+     "player": "أليساندرو سوغاميلي",
+     "detail": null
+    },
+    {
+     "minute": "83'",
+     "min": 83.0,
+     "type": "yellow",
+     "team": "تورينو",
+     "player": "تشيزاري كاسادي",
+     "detail": null
+    },
+    {
+     "minute": "86'",
+     "min": 86.0,
+     "type": "yellow",
+     "team": "تورينو",
+     "player": "إجنازيو أباتي",
+     "detail": null
+    },
+    {
+     "minute": "88'",
+     "min": 88.0,
+     "type": "yellow",
+     "team": "تورينو",
+     "player": "زكريا أبوخلال",
+     "detail": null
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "yellow",
+     "team": "تورينو",
+     "player": "لوكاس بيري",
+     "detail": null
+    }
+   ],
+   "as": 0,
+   "start": "2026-12-20T16:00:00+02:00",
+   "stats": {
+    "src": "ESPN",
+    "home": {
+     "possession": 51.6,
+     "shots": 13,
+     "shotsOnTarget": 5,
+     "corners": 6,
+     "fouls": 14,
+     "offsides": 4,
+     "yellow": 4,
+     "red": 0
+    },
+    "away": {
+     "possession": 48.4,
+     "shots": 12,
+     "shotsOnTarget": 5,
+     "corners": 6,
+     "fouls": 11,
+     "offsides": 5,
+     "yellow": 1,
+     "red": 0
+    }
+   }
   },
   "17|فينيزيا|مونزا": {
    "gid": 4732581,
    "comp": "17",
    "home": "فينيزيا",
    "away": "مونزا",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 1,
+   "status": "finished",
+   "statusText": "انتهت",
+   "minute": 90.0,
    "score": {
-    "فينيزيا": -1,
-    "مونزا": -1
+    "فينيزيا": 1,
+    "مونزا": 2
    },
-   "events": [],
-   "as": -1,
-   "start": "2026-12-20T16:00:00+02:00"
+   "events": [
+    {
+     "minute": "21'",
+     "min": 21.0,
+     "type": "goal",
+     "team": "فينيزيا",
+     "player": "اكور أدامز",
+     "detail": "1-0 · هدف ميداني"
+    },
+    {
+     "minute": "27'",
+     "min": 27.0,
+     "type": "yellow",
+     "team": "فينيزيا",
+     "player": "أنطوان هينو",
+     "detail": null
+    },
+    {
+     "minute": "28'",
+     "min": 28.0,
+     "type": "goal",
+     "team": "مونزا",
+     "player": "إبنيزر أكينساميرو",
+     "detail": "1-1 · هدف ميداني"
+    },
+    {
+     "minute": "35'",
+     "min": 35.0,
+     "type": "yellow",
+     "team": "مونزا",
+     "player": "ليوناردو كولومبو",
+     "detail": null
+    },
+    {
+     "minute": "45'",
+     "min": 45.0,
+     "type": "yellow",
+     "team": "فينيزيا",
+     "player": "اكور أدامز",
+     "detail": null
+    },
+    {
+     "minute": "52'",
+     "min": 52.0,
+     "type": "sub",
+     "team": "فينيزيا",
+     "player": "أندريا أدورانتي",
+     "detail": null
+    },
+    {
+     "minute": "53'",
+     "min": 53.0,
+     "type": "sub",
+     "team": "مونزا",
+     "player": "داني موتا",
+     "detail": null
+    },
+    {
+     "minute": "63'",
+     "min": 63.0,
+     "type": "goal",
+     "team": "مونزا",
+     "player": "غوستافو فاريلا",
+     "detail": "1-2 · هدف ميداني"
+    },
+    {
+     "minute": "63'",
+     "min": 63.0,
+     "type": "yellow",
+     "team": "مونزا",
+     "player": "غوستافو فاريلا",
+     "detail": null
+    },
+    {
+     "minute": "64'",
+     "min": 64.0,
+     "type": "yellow",
+     "team": "فينيزيا",
+     "player": "فيليب ستانكوفيتش",
+     "detail": null
+    },
+    {
+     "minute": "75'",
+     "min": 74.0,
+     "type": "sub",
+     "team": "فينيزيا",
+     "player": "باسكوالي ماززوكي",
+     "detail": null
+    },
+    {
+     "minute": "75'",
+     "min": 74.0,
+     "type": "sub",
+     "team": "فينيزيا",
+     "player": "ثورير يوهان هيلجاسون",
+     "detail": null
+    },
+    {
+     "minute": "74'",
+     "min": 74.0,
+     "type": "sub",
+     "team": "مونزا",
+     "player": "إكسيكويل زيبالوس",
+     "detail": null
+    },
+    {
+     "minute": "75'",
+     "min": 74.0,
+     "type": "sub",
+     "team": "مونزا",
+     "player": "مانغا فوي أوندوا",
+     "detail": null
+    },
+    {
+     "minute": "81'",
+     "min": 81.0,
+     "type": "yellow",
+     "team": "فينيزيا",
+     "player": "خوان جيسوس",
+     "detail": null
+    },
+    {
+     "minute": "82'",
+     "min": 82.0,
+     "type": "sub",
+     "team": "فينيزيا",
+     "player": "تيري كوريا",
+     "detail": null
+    },
+    {
+     "minute": "82'",
+     "min": 82.0,
+     "type": "sub",
+     "team": "فينيزيا",
+     "player": "ألبيون رحماني",
+     "detail": null
+    },
+    {
+     "minute": "85'",
+     "min": 85.0,
+     "type": "sub",
+     "team": "مونزا",
+     "player": "آدم باكون",
+     "detail": null
+    },
+    {
+     "minute": "85'",
+     "min": 85.0,
+     "type": "sub",
+     "team": "مونزا",
+     "player": "سابا جوجليتشيدزه",
+     "detail": null
+    }
+   ],
+   "as": 2,
+   "start": "2026-12-20T16:00:00+02:00",
+   "stats": {
+    "src": "ESPN",
+    "home": {
+     "possession": 52.8,
+     "shots": 6,
+     "shotsOnTarget": 3,
+     "corners": 2,
+     "fouls": 4,
+     "offsides": 4,
+     "yellow": 4,
+     "red": 0
+    },
+    "away": {
+     "possession": 47.2,
+     "shots": 17,
+     "shotsOnTarget": 4,
+     "corners": 3,
+     "fouls": 7,
+     "offsides": 1,
+     "yellow": 2,
+     "red": 0
+    }
+   }
   },
   "17|جنوى|أودينيزي": {
    "gid": 4732587,
@@ -289,17 +649,169 @@
    "comp": "25",
    "home": "فرايبورج",
    "away": "شتوتجارت",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 2,
+   "status": "finished",
+   "statusText": "انتهت للتو",
+   "minute": 90.0,
    "score": {
-    "فرايبورج": -1,
-    "شتوتجارت": -1
+    "فرايبورج": 2,
+    "شتوتجارت": 1
    },
-   "events": [],
-   "as": -1,
-   "start": "2026-12-20T16:30:00+02:00"
+   "events": [
+    {
+     "minute": "16'",
+     "min": 16.0,
+     "type": "goal",
+     "team": "فرايبورج",
+     "player": "يويتو سوزوكي",
+     "detail": "1-0 · هدف ميداني"
+    },
+    {
+     "minute": "36'",
+     "min": 36.0,
+     "type": "yellow",
+     "team": "شتوتجارت",
+     "player": "أنجيلو ستيلر",
+     "detail": null
+    },
+    {
+     "minute": "48'",
+     "min": 48.0,
+     "type": "goal",
+     "team": "شتوتجارت",
+     "player": "ماكسيميليان ميتلشتيت",
+     "detail": "1-1 · هدف ميداني"
+    },
+    {
+     "minute": "61'",
+     "min": 61.0,
+     "type": "goal",
+     "team": "فرايبورج",
+     "player": "لوكاس كوبلير",
+     "detail": "2-1 · Var"
+    },
+    {
+     "minute": "65'",
+     "min": 65.0,
+     "type": "sub",
+     "team": "فرايبورج",
+     "player": "إيجور ماتانوفيتش",
+     "detail": null
+    },
+    {
+     "minute": "66'",
+     "min": 65.0,
+     "type": "sub",
+     "team": "فرايبورج",
+     "player": "ماكس روزنفيلدر",
+     "detail": null
+    },
+    {
+     "minute": "70'",
+     "min": 70.0,
+     "type": "sub",
+     "team": "شتوتجارت",
+     "player": "دان أكسيل زاجادو",
+     "detail": null
+    },
+    {
+     "minute": "70'",
+     "min": 70.0,
+     "type": "sub",
+     "team": "شتوتجارت",
+     "player": "دينيز أونداف",
+     "detail": null
+    },
+    {
+     "minute": "70'",
+     "min": 70.0,
+     "type": "sub",
+     "team": "شتوتجارت",
+     "player": "جينان بييتشينوفيتش",
+     "detail": null
+    },
+    {
+     "minute": "80'",
+     "min": 80.0,
+     "type": "sub",
+     "team": "فرايبورج",
+     "player": "كريستيان جونتر",
+     "detail": null
+    },
+    {
+     "minute": "86'",
+     "min": 86.0,
+     "type": "sub",
+     "team": "فرايبورج",
+     "player": "سيرياك إيري كالو",
+     "detail": null
+    },
+    {
+     "minute": "87'",
+     "min": 87.0,
+     "type": "sub",
+     "team": "فرايبورج",
+     "player": "كيسوكي غوتو",
+     "detail": null
+    },
+    {
+     "minute": "89'",
+     "min": 89.0,
+     "type": "red",
+     "team": "شتوتجارت",
+     "player": "أنجيلو ستيلر",
+     "detail": "Second Yellow Card"
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "sub",
+     "team": "شتوتجارت",
+     "player": "جريشا برومل",
+     "detail": null
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "sub",
+     "team": "شتوتجارت",
+     "player": "جيمي لويلينج",
+     "detail": null
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "goal",
+     "team": "فرايبورج",
+     "player": "كيسوكي غوتو",
+     "detail": "3-1 · هدف ميداني"
+    }
+   ],
+   "as": 1,
+   "start": "2026-12-20T16:30:00+02:00",
+   "stats": {
+    "src": "ESPN",
+    "home": {
+     "possession": 48.7,
+     "shots": 20,
+     "shotsOnTarget": 8,
+     "corners": 5,
+     "fouls": 6,
+     "offsides": 2,
+     "yellow": 0,
+     "red": 0
+    },
+    "away": {
+     "possession": 51.3,
+     "shots": 14,
+     "shotsOnTarget": 5,
+     "corners": 9,
+     "fouls": 4,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 1
+    }
+   }
   },
   "25|شالكة|بوروسيا مونشنجلادباخ": {
    "gid": 4755301,
@@ -524,13 +1036,13 @@
    "comp": "78",
    "home": "سامسون سبور",
    "away": "غازي عنتاب",
-   "hs": 0,
-   "status": "live",
-   "statusText": "الشوط الأول",
-   "minute": 20.0,
+   "hs": 1,
+   "status": "finished",
+   "statusText": "انتهت",
+   "minute": 90.0,
    "score": {
-    "سامسون سبور": 0,
-    "غازي عنتاب": 0
+    "سامسون سبور": 1,
+    "غازي عنتاب": 1
    },
    "events": [
     {
@@ -548,30 +1060,174 @@
      "team": "غازي عنتاب",
      "player": "Efe Sarıkaya",
      "detail": null
+    },
+    {
+     "minute": "29'",
+     "min": 29.0,
+     "type": "goal",
+     "team": "سامسون سبور",
+     "player": "أفونسو سوزا",
+     "detail": "1-0 · هدف ميداني"
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "sub",
+     "team": "غازي عنتاب",
+     "player": "خليل درويش أوغلو",
+     "detail": null
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "sub",
+     "team": "غازي عنتاب",
+     "player": "كريم جال خان أوغلي",
+     "detail": null
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "woodwork",
+     "team": "سامسون سبور",
+     "player": "مصطفى تان",
+     "detail": null
+    },
+    {
+     "minute": "52'",
+     "min": 52.0,
+     "type": "yellow",
+     "team": "غازي عنتاب",
+     "player": "كريم جال خان أوغلي",
+     "detail": null
+    },
+    {
+     "minute": "55'",
+     "min": 55.0,
+     "type": "goal",
+     "team": "سامسون سبور",
+     "player": "محمد بايو",
+     "detail": "2-0 · Var"
+    },
+    {
+     "minute": "60'",
+     "min": 60.0,
+     "type": "woodwork",
+     "team": "غازي عنتاب",
+     "player": "سونتيي هانسن",
+     "detail": null
+    },
+    {
+     "minute": "64'",
+     "min": 64.0,
+     "type": "sub",
+     "team": "غازي عنتاب",
+     "player": "دريسا كامارا",
+     "detail": null
+    },
+    {
+     "minute": "73'",
+     "min": 73.0,
+     "type": "sub",
+     "team": "سامسون سبور",
+     "player": "إمري كلنتش",
+     "detail": null
+    },
+    {
+     "minute": "73'",
+     "min": 73.0,
+     "type": "sub",
+     "team": "سامسون سبور",
+     "player": "أوسكار أولينشليغر",
+     "detail": null
+    },
+    {
+     "minute": "74'",
+     "min": 74.0,
+     "type": "sub",
+     "team": "غازي عنتاب",
+     "player": "كارامبا غاساما",
+     "detail": null
+    },
+    {
+     "minute": "76'",
+     "min": 76.0,
+     "type": "yellow",
+     "team": "سامسون سبور",
+     "player": "مصطفى تان",
+     "detail": null
+    },
+    {
+     "minute": "78'",
+     "min": 78.0,
+     "type": "yellow",
+     "team": "غازي عنتاب",
+     "player": "فيكتور جيدادو",
+     "detail": null
+    },
+    {
+     "minute": "80'",
+     "min": 80.0,
+     "type": "sub",
+     "team": "غازي عنتاب",
+     "player": "جونينيو باكونا",
+     "detail": null
+    },
+    {
+     "minute": "83'",
+     "min": 83.0,
+     "type": "sub",
+     "team": "سامسون سبور",
+     "player": "فاتح كايا",
+     "detail": null
+    },
+    {
+     "minute": "83'",
+     "min": 83.0,
+     "type": "sub",
+     "team": "سامسون سبور",
+     "player": "إلايس تافسان",
+     "detail": null
+    },
+    {
+     "minute": "89'",
+     "min": 89.0,
+     "type": "goal",
+     "team": "غازي عنتاب",
+     "player": "مينتي ابينا",
+     "detail": "2-1 · هدف ميداني"
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "yellow",
+     "team": "غازي عنتاب",
+     "player": "لوبادي أباكار سيلا",
+     "detail": null
     }
    ],
-   "as": 0,
+   "as": 1,
    "start": "2026-12-20T15:00:00+02:00",
    "stats": {
     "src": "ESPN",
     "home": {
-     "possession": 70,
-     "shots": 1,
-     "shotsOnTarget": 0,
-     "corners": 1,
-     "fouls": 5,
+     "possession": 59.9,
+     "shots": 12,
+     "shotsOnTarget": 5,
+     "corners": 6,
+     "fouls": 13,
      "offsides": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0
     },
     "away": {
-     "possession": 30,
-     "shots": 2,
-     "shotsOnTarget": 0,
-     "corners": 1,
-     "fouls": 4,
-     "offsides": 1,
-     "yellow": 1,
+     "possession": 40.1,
+     "shots": 8,
+     "shotsOnTarget": 2,
+     "corners": 3,
+     "fouls": 18,
+     "offsides": 5,
+     "yellow": 4,
      "red": 0
     }
    }
