@@ -1,3 +1,4 @@
+// v10: no synthetic feed items (no invented titles or publish times).
 // v9: strip.json is loaded from cwd first (robust to a workspace reset); see the rule in the comment below.
 // v8: id-level rejections from scripts/strip.json + scripts/rejected.json are never proposed again (parent, 17 Dec).
 // v6: the score must match the card in home-away order; a reversed score is rejected (parent, 14 Dec).
@@ -120,7 +121,8 @@ for (const m of plan) {
     const sv = short.find(c => c.v !== best.v) || all.find(c => c.v !== best.v && dsec(c.dur) < dsec(best.dur));
     if (sv && sv.v !== best.v) ent.short_video = sv.v;
     if (ent.short_video === ent.highlights_video) delete ent.short_video;
-    if (!hl.items.some(i => i.v === best.v)) hl.items.push({ v: best.v, t: `${m.he} ${m.hs}-${m.as} ${m.ae} highlights`, p: new Date(Math.max(best.pubAt, m.t + 2 * 3600e3)).toISOString(), ch: best.ch, o: best.t, m: 1 });
+    // v10 (parent, 20 Dec): do NOT fabricate a feed item for a new link. The app resolves an id that is
+    // not in `items` as-is, so a made-up title/publish time added nothing except invented metadata.
     if (prev !== best.v) added.push(`${label} [${best.dur} ${best.official}] <- ${best.ch} | ${best.t} | https://youtu.be/${best.v}` + (ent.short_video ? ` | short ${ent.short_video}` : ''));
   } else if (!ent.highlights_video) miss.push(label);
 }
