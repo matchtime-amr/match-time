@@ -1,1 +1,597 @@
-{"generated":"2026-12-19T22:08:41Z","day":"2026-12-20","src":"365scores.com","api":{"game":"https://webws.365scores.com/web/game/?appTypeId=5&langId=27&timezoneName=Egypt%20Standard%20Time&userCountryId=59&gameId=<gid>","cors":"access-control-allow-origin: *"},"matches":{"78|غنتشلربيرليغي|كورام بيليديسبور":{"gid":4764338,"comp":"78","home":"غنتشلربيرليغي","away":"كورام بيليديسبور","hs":-1,"status":"upcoming","statusText":"لم تبدأ","minute":null,"score":{"غنتشلربيرليغي":-1,"كورام بيليديسبور":-1},"events":[],"as":-1,"start":"2026-12-20T12:30:00+02:00"},"17|فيورنتينا|بولونيا":{"gid":4732589,"comp":"17","home":"فيورنتينا","away":"بولونيا","hs":-1,"status":"upcoming","statusText":"لم تبدأ","minute":null,"score":{"فيورنتينا":-1,"بولونيا":-1},"events":[],"as":-1,"start":"2026-12-20T13:30:00+02:00"},"78|سامسون سبور|غازي عنتاب":{"gid":4764342,"comp":"78","home":"سامسون سبور","away":"غازي عنتاب","hs":-1,"status":"upcoming","statusText":"لم تبدأ","minute":null,"score":{"سامسون سبور":-1,"غازي عنتاب":-1},"events":[],"as":-1,"start":"2026-12-20T15:00:00+02:00"},"17|فينيزيا|مونزا":{"gid":4732581,"comp":"17","home":"فينيزيا","away":"مونزا","hs":-1,"status":"upcoming","statusText":"لم تبدأ","minute":null,"score":{"فينيزيا":-1,"مونزا":-1},"events":[],"as":-1,"start":"2026-12-20T16:00:00+02:00"},"17|تورينو|كالياري":{"gid":4732582,"comp":"17","home":"تورينو","away":"كالياري","hs":-1,"status":"upcoming","statusText":"لم تبدأ","minute":null,"score":{"تورينو":-1,"كالياري":-1},"events":[],"as":-1,"start":"2026-12-20T16:00:00+02:00"},"25|فرايبورج|شتوتجارت":{"gid":4755305,"comp":"25","home":"فرايبورج","away":"شتوتجارت","hs":-1,"status":"upcoming","statusText":"لم تبدأ","minute":null,"score":{"فرايبورج":-1,"شتوتجارت":-1},"events":[],"as":-1,"start":"2026-12-20T16:30:00+02:00"},"25|يونيون برلين|هوفنهايم":{"gid":4755302,"comp":"25","home":"يونيون برلين","away":"هوفنهايم","hs":-1,"status":"upcoming","statusText":"لم تبدأ","minute":null,"score":{"يونيون برلين":-1,"هوفنهايم":-1},"events":[],"as":-1,"start":"2026-12-20T18:30:00+02:00"},"17|جنوى|أودينيزي":{"gid":4732587,"comp":"17","home":"جنوى","away":"أودينيزي","hs":-1,"status":"upcoming","statusText":"لم تبدأ","minute":null,"score":{"جنوى":-1,"أودينيزي":-1},"events":[],"as":-1,"start":"2026-12-20T19:00:00+02:00"},"25|شالكة|بوروسيا مونشنجلادباخ":{"gid":4755301,"comp":"25","home":"شالكة","away":"بوروسيا مونشنجلادباخ","hs":-1,"status":"upcoming","statusText":"لم تبدأ","minute":null,"score":{"شالكة":-1,"بوروسيا مونشنجلادباخ":-1},"events":[],"as":-1,"start":"2026-12-20T20:30:00+02:00"},"17|أتالانتا|نابولي":{"gid":4732590,"comp":"17","home":"أتالانتا","away":"نابولي","hs":-1,"status":"upcoming","statusText":"لم تبدأ","minute":null,"score":{"أتالانتا":-1,"نابولي":-1},"events":[],"as":-1,"start":"2026-12-20T21:45:00+02:00"}}}
+{
+ "generated": "2026-12-20T13:20:05Z",
+ "day": "2026-12-20",
+ "src": "365scores.com",
+ "api": {
+  "game": "https://webws.365scores.com/web/game/?appTypeId=5&langId=27&timezoneName=Egypt%20Standard%20Time&userCountryId=59&gameId=<gid>",
+  "cors": "access-control-allow-origin: *"
+ },
+ "matches": {
+  "17|فيورنتينا|بولونيا": {
+   "gid": 4732589,
+   "comp": "17",
+   "home": "فيورنتينا",
+   "away": "بولونيا",
+   "hs": 1,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": 86.0,
+   "score": {
+    "فيورنتينا": 1,
+    "بولونيا": 2
+   },
+   "events": [
+    {
+     "minute": "12'",
+     "min": 12.0,
+     "type": "goal",
+     "team": "فيورنتينا",
+     "player": "ماتيو بيليجرينو",
+     "detail": "1-0 · هدف ميداني"
+    },
+    {
+     "minute": "13'",
+     "min": 13.0,
+     "type": "sub",
+     "team": "فيورنتينا",
+     "player": "جواو ماريو",
+     "detail": null
+    },
+    {
+     "minute": "19'",
+     "min": 19.0,
+     "type": "yellow",
+     "team": "فيورنتينا",
+     "player": "رادو دراجوشين",
+     "detail": null
+    },
+    {
+     "minute": "29'",
+     "min": 29.0,
+     "type": "woodwork",
+     "team": "فيورنتينا",
+     "player": "آرثر عطا",
+     "detail": null
+    },
+    {
+     "minute": "34'",
+     "min": 34.0,
+     "type": "yellow",
+     "team": "بولونيا",
+     "player": "أسامة العزوزي",
+     "detail": null
+    },
+    {
+     "minute": "37'",
+     "min": 37.0,
+     "type": "yellow",
+     "team": "فيورنتينا",
+     "player": "فييري",
+     "detail": null
+    },
+    {
+     "minute": "41'",
+     "min": 41.0,
+     "type": "yellow",
+     "team": "بولونيا",
+     "player": "نادر زورتيا",
+     "detail": null
+    },
+    {
+     "minute": "45'",
+     "min": 45.0,
+     "type": "yellow",
+     "team": "فيورنتينا",
+     "player": "كريست إيناو أولاي",
+     "detail": null
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "sub",
+     "team": "بولونيا",
+     "player": "روبيرتو بيكولي",
+     "detail": null
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "sub",
+     "team": "بولونيا",
+     "player": "ميكيل أموندارين",
+     "detail": null
+    },
+    {
+     "minute": "51'",
+     "min": 51.0,
+     "type": "goal",
+     "team": "بولونيا",
+     "player": "ماتيو دارميان",
+     "detail": "1-1 · هدف ميداني"
+    },
+    {
+     "minute": "54'",
+     "min": 54.0,
+     "type": "red",
+     "team": "فيورنتينا",
+     "player": "كريست إيناو أولاي",
+     "detail": "Second Yellow Card"
+    },
+    {
+     "minute": "59'",
+     "min": 59.0,
+     "type": "yellow",
+     "team": "بولونيا",
+     "player": "ماتيو دارميان",
+     "detail": null
+    },
+    {
+     "minute": "60'",
+     "min": 60.0,
+     "type": "sub",
+     "team": "فيورنتينا",
+     "player": "نوربيرتو بيتو",
+     "detail": null
+    },
+    {
+     "minute": "60'",
+     "min": 60.0,
+     "type": "sub",
+     "team": "فيورنتينا",
+     "player": "شير ندور",
+     "detail": null
+    },
+    {
+     "minute": "62'",
+     "min": 62.0,
+     "type": "sub",
+     "team": "بولونيا",
+     "player": "توربيورن هيغيم",
+     "detail": null
+    },
+    {
+     "minute": "66'",
+     "min": 66.0,
+     "type": "goal",
+     "team": "بولونيا",
+     "player": "روبيرتو بيكولي",
+     "detail": "1-2 · ركلة جزاء"
+    },
+    {
+     "minute": "73'",
+     "min": 73.0,
+     "type": "sub",
+     "team": "فيورنتينا",
+     "player": "نيكولو فاجيولي",
+     "detail": null
+    },
+    {
+     "minute": "74'",
+     "min": 74.0,
+     "type": "sub",
+     "team": "فيورنتينا",
+     "player": "فرانكو ماستانتونو",
+     "detail": null
+    },
+    {
+     "minute": "79'",
+     "min": 79.0,
+     "type": "yellow",
+     "team": "بولونيا",
+     "player": "خوان ميراندا",
+     "detail": null
+    },
+    {
+     "minute": "81'",
+     "min": 81.0,
+     "type": "sub",
+     "team": "بولونيا",
+     "player": "فيديريكو بيرنارديسكي",
+     "detail": null
+    }
+   ],
+   "as": 2,
+   "start": "2026-12-20T13:30:00+02:00",
+   "stats": {
+    "src": "ESPN",
+    "home": {
+     "possession": 45.1,
+     "shots": 11,
+     "shotsOnTarget": 6,
+     "corners": 4,
+     "fouls": 11,
+     "offsides": 4,
+     "yellow": 2,
+     "red": 1
+    },
+    "away": {
+     "possession": 54.9,
+     "shots": 11,
+     "shotsOnTarget": 6,
+     "corners": 5,
+     "fouls": 11,
+     "offsides": 3,
+     "yellow": 4,
+     "red": 0
+    }
+   }
+  },
+  "17|تورينو|كالياري": {
+   "gid": 4732582,
+   "comp": "17",
+   "home": "تورينو",
+   "away": "كالياري",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "تورينو": -1,
+    "كالياري": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-20T16:00:00+02:00"
+  },
+  "17|فينيزيا|مونزا": {
+   "gid": 4732581,
+   "comp": "17",
+   "home": "فينيزيا",
+   "away": "مونزا",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "فينيزيا": -1,
+    "مونزا": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-20T16:00:00+02:00"
+  },
+  "17|جنوى|أودينيزي": {
+   "gid": 4732587,
+   "comp": "17",
+   "home": "جنوى",
+   "away": "أودينيزي",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "جنوى": -1,
+    "أودينيزي": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-20T19:00:00+02:00"
+  },
+  "17|أتالانتا|نابولي": {
+   "gid": 4732590,
+   "comp": "17",
+   "home": "أتالانتا",
+   "away": "نابولي",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "أتالانتا": -1,
+    "نابولي": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-20T21:45:00+02:00"
+  },
+  "25|فرايبورج|شتوتجارت": {
+   "gid": 4755305,
+   "comp": "25",
+   "home": "فرايبورج",
+   "away": "شتوتجارت",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "فرايبورج": -1,
+    "شتوتجارت": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-20T16:30:00+02:00"
+  },
+  "25|شالكة|بوروسيا مونشنجلادباخ": {
+   "gid": 4755301,
+   "comp": "25",
+   "home": "شالكة",
+   "away": "بوروسيا مونشنجلادباخ",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "شالكة": -1,
+    "بوروسيا مونشنجلادباخ": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-20T20:30:00+02:00"
+  },
+  "78|غنتشلربيرليغي|كورام بيليديسبور": {
+   "gid": 4764338,
+   "comp": "78",
+   "home": "غنتشلربيرليغي",
+   "away": "كورام بيليديسبور",
+   "hs": 2,
+   "status": "finished",
+   "statusText": "انتهت",
+   "minute": 90.0,
+   "score": {
+    "غنتشلربيرليغي": 2,
+    "كورام بيليديسبور": 1
+   },
+   "events": [
+    {
+     "minute": "15'",
+     "min": 15.0,
+     "type": "yellow",
+     "team": "غنتشلربيرليغي",
+     "player": "ثاليسون كيلفن",
+     "detail": null
+    },
+    {
+     "minute": "19'",
+     "min": 19.0,
+     "type": "goal",
+     "team": "غنتشلربيرليغي",
+     "player": "سيكو كويتا",
+     "detail": "1-0 · هدف ميداني"
+    },
+    {
+     "minute": "22'",
+     "min": 22.0,
+     "type": "goal",
+     "team": "كورام بيليديسبور",
+     "player": "ألكسندروس كيزيريديس",
+     "detail": "1-1 · هدف ميداني"
+    },
+    {
+     "minute": "27'",
+     "min": 27.0,
+     "type": "yellow",
+     "team": "كورام بيليديسبور",
+     "player": "غوكهان سازداغي",
+     "detail": null
+    },
+    {
+     "minute": "31'",
+     "min": 31.0,
+     "type": "yellow",
+     "team": "كورام بيليديسبور",
+     "player": "دايموند",
+     "detail": null
+    },
+    {
+     "minute": "37'",
+     "min": 37.0,
+     "type": "yellow",
+     "team": "غنتشلربيرليغي",
+     "player": "أداما تراوري",
+     "detail": null
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "sub",
+     "team": "كورام بيليديسبور",
+     "player": "إرمين مهميك",
+     "detail": null
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "sub",
+     "team": "كورام بيليديسبور",
+     "player": "أردا شنغول",
+     "detail": null
+    },
+    {
+     "minute": "48'",
+     "min": 48.0,
+     "type": "yellow",
+     "team": "غنتشلربيرليغي",
+     "player": "فرانكو تونغيا",
+     "detail": null
+    },
+    {
+     "minute": "54'",
+     "min": 54.0,
+     "type": "goal",
+     "team": "غنتشلربيرليغي",
+     "player": "صالح أوكان",
+     "detail": "2-1 · هدف ميداني"
+    },
+    {
+     "minute": "59'",
+     "min": 59.0,
+     "type": "sub",
+     "team": "كورام بيليديسبور",
+     "player": "مامي ثيام",
+     "detail": null
+    },
+    {
+     "minute": "68'",
+     "min": 68.0,
+     "type": "yellow",
+     "team": "كورام بيليديسبور",
+     "player": "غوكتان غوروبوز",
+     "detail": null
+    },
+    {
+     "minute": "72'",
+     "min": 72.0,
+     "type": "sub",
+     "team": "كورام بيليديسبور",
+     "player": "فريدي",
+     "detail": null
+    },
+    {
+     "minute": "73'",
+     "min": 73.0,
+     "type": "yellow",
+     "team": "غنتشلربيرليغي",
+     "player": "سيكو كويتا",
+     "detail": null
+    },
+    {
+     "minute": "74'",
+     "min": 74.0,
+     "type": "sub",
+     "team": "غنتشلربيرليغي",
+     "player": "فيكتور أوراكبو",
+     "detail": null
+    },
+    {
+     "minute": "75'",
+     "min": 75.0,
+     "type": "sub",
+     "team": "غنتشلربيرليغي",
+     "player": "رافائيل لويس",
+     "detail": null
+    },
+    {
+     "minute": "80'",
+     "min": 80.0,
+     "type": "sub",
+     "team": "كورام بيليديسبور",
+     "player": "حسين بولوت",
+     "detail": null
+    },
+    {
+     "minute": "84'",
+     "min": 84.0,
+     "type": "sub",
+     "team": "غنتشلربيرليغي",
+     "player": "بيدرو مينديز",
+     "detail": null
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "sub",
+     "team": "غنتشلربيرليغي",
+     "player": "فيراتجان أوزم",
+     "detail": null
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "yellow",
+     "team": "كورام بيليديسبور",
+     "player": "حسين بولوت",
+     "detail": null
+    }
+   ],
+   "as": 1,
+   "start": "2026-12-20T12:30:00+02:00",
+   "stats": {
+    "src": "ESPN",
+    "home": {
+     "possession": 49.5,
+     "shots": 24,
+     "shotsOnTarget": 7,
+     "corners": 5,
+     "fouls": 11,
+     "offsides": 2,
+     "yellow": 4,
+     "red": 0
+    },
+    "away": {
+     "possession": 50.5,
+     "shots": 11,
+     "shotsOnTarget": 4,
+     "corners": 5,
+     "fouls": 15,
+     "offsides": 1,
+     "yellow": 4,
+     "red": 0
+    }
+   }
+  },
+  "78|سامسون سبور|غازي عنتاب": {
+   "gid": 4764342,
+   "comp": "78",
+   "home": "سامسون سبور",
+   "away": "غازي عنتاب",
+   "hs": 0,
+   "status": "live",
+   "statusText": "الشوط الأول",
+   "minute": 20.0,
+   "score": {
+    "سامسون سبور": 0,
+    "غازي عنتاب": 0
+   },
+   "events": [
+    {
+     "minute": "13'",
+     "min": 13.0,
+     "type": "woodwork",
+     "team": "غازي عنتاب",
+     "player": "الكيساندرو ماكسيم",
+     "detail": null
+    },
+    {
+     "minute": "13'",
+     "min": 13.0,
+     "type": "yellow",
+     "team": "غازي عنتاب",
+     "player": "Efe Sarıkaya",
+     "detail": null
+    }
+   ],
+   "as": 0,
+   "start": "2026-12-20T15:00:00+02:00",
+   "stats": {
+    "src": "ESPN",
+    "home": {
+     "possession": 70,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "corners": 1,
+     "fouls": 5,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0
+    },
+    "away": {
+     "possession": 30,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "corners": 1,
+     "fouls": 4,
+     "offsides": 1,
+     "yellow": 1,
+     "red": 0
+    }
+   }
+  },
+  "25|يونيون برلين|هوفنهايم": {
+   "gid": 4755302,
+   "comp": "25",
+   "home": "يونيون برلين",
+   "away": "هوفنهايم",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "يونيون برلين": -1,
+    "هوفنهايم": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-20T18:30:00+02:00"
+  }
+ }
+}
