@@ -1,3 +1,4 @@
+// v12: never publish a stripped id inside items (auto-pick would use it).
 // v10: no synthetic feed items (no invented titles or publish times).
 // v9: strip.json is loaded from cwd first (robust to a workspace reset); see the rule in the comment below.
 // v8: id-level rejections from scripts/strip.json + scripts/rejected.json are never proposed again (parent, 17 Dec).
@@ -128,6 +129,11 @@ for (const m of plan) {
   } else if (!ent.highlights_video) miss.push(label);
 }
 hl.items.sort((a, b) => new Date(b.p) - new Date(a.p));
+// v12 (parent, 20 Dec 04:00): the app AUTO-PICKS a video for any finished match with no explicit link,
+// so a blocked id left in `items` still shows a button that lands on a geo-block. Never publish one.
+const _before = hl.items.length;
+hl.items = hl.items.filter(i => i && !STRIP.has(i.v));
+if (hl.items.length !== _before) console.log('items stripped of blocked ids:', _before - hl.items.length);
 try { fs.writeFileSync('candidates.json', JSON.stringify(proposals, null, 1)); } catch {}
 if (proposals.length) {
   console.log('CANDIDATES (not linked, need the Egyptian check):');
