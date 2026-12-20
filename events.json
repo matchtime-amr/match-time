@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T16:26:12Z",
+ "generated": "2026-12-20T19:31:35Z",
  "day": "2026-12-20",
  "src": "365scores.com",
  "api": {
@@ -512,7 +512,7 @@
      "detail": null
     },
     {
-     "minute": "75'",
+     "minute": "74'",
      "min": 74.0,
      "type": "sub",
      "team": "فينيزيا",
@@ -520,7 +520,7 @@
      "detail": null
     },
     {
-     "minute": "75'",
+     "minute": "74'",
      "min": 74.0,
      "type": "sub",
      "team": "فينيزيا",
@@ -536,7 +536,7 @@
      "detail": null
     },
     {
-     "minute": "75'",
+     "minute": "74'",
      "min": 74.0,
      "type": "sub",
      "team": "مونزا",
@@ -615,17 +615,161 @@
    "comp": "17",
    "home": "جنوى",
    "away": "أودينيزي",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 0,
+   "status": "finished",
+   "statusText": "انتهت",
+   "minute": 90.0,
    "score": {
-    "جنوى": -1,
-    "أودينيزي": -1
+    "جنوى": 0,
+    "أودينيزي": 2
    },
-   "events": [],
-   "as": -1,
-   "start": "2026-12-20T19:00:00+02:00"
+   "events": [
+    {
+     "minute": "24'",
+     "min": 24.0,
+     "type": "yellow",
+     "team": "جنوى",
+     "player": "دانييلي دي روسي",
+     "detail": null
+    },
+    {
+     "minute": "59'",
+     "min": 59.0,
+     "type": "sub",
+     "team": "جنوى",
+     "player": "توماسو بالدانزي",
+     "detail": null
+    },
+    {
+     "minute": "61'",
+     "min": 61.0,
+     "type": "sub",
+     "team": "أودينيزي",
+     "player": "اوير زاراجا",
+     "detail": null
+    },
+    {
+     "minute": "68'",
+     "min": 68.0,
+     "type": "goal",
+     "team": "أودينيزي",
+     "player": "اوير زاراجا",
+     "detail": "0-1 · هدف ميداني"
+    },
+    {
+     "minute": "74'",
+     "min": 73.0,
+     "type": "sub",
+     "team": "جنوى",
+     "player": "ستيفان الشعراوي",
+     "detail": null
+    },
+    {
+     "minute": "74'",
+     "min": 73.0,
+     "type": "sub",
+     "team": "جنوى",
+     "player": "لورينزو فينتورينو",
+     "detail": null
+    },
+    {
+     "minute": "76'",
+     "min": 76.0,
+     "type": "sub",
+     "team": "أودينيزي",
+     "player": "إدريسا غاي",
+     "detail": null
+    },
+    {
+     "minute": "77'",
+     "min": 77.0,
+     "type": "goal",
+     "team": "أودينيزي",
+     "player": "إدريسا غاي",
+     "detail": "0-2 · هدف ميداني"
+    },
+    {
+     "minute": "81'",
+     "min": 81.0,
+     "type": "sub",
+     "team": "جنوى",
+     "player": "فيتينيا",
+     "detail": null
+    },
+    {
+     "minute": "81'",
+     "min": 81.0,
+     "type": "sub",
+     "team": "جنوى",
+     "player": "سامويل ويافي",
+     "detail": null
+    },
+    {
+     "minute": "83'",
+     "min": 83.0,
+     "type": "yellow",
+     "team": "أودينيزي",
+     "player": "اوير زاراجا",
+     "detail": null
+    },
+    {
+     "minute": "85'",
+     "min": 85.0,
+     "type": "sub",
+     "team": "أودينيزي",
+     "player": "دافيد ألابا",
+     "detail": null
+    },
+    {
+     "minute": "85'",
+     "min": 85.0,
+     "type": "sub",
+     "team": "أودينيزي",
+     "player": "إنزو إيبوس",
+     "detail": null
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "yellow",
+     "team": "أودينيزي",
+     "player": "إنزو إيبوس",
+     "detail": null
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "yellow",
+     "team": "جنوى",
+     "player": "فيتينيا",
+     "detail": null
+    }
+   ],
+   "as": 2,
+   "start": "2026-12-20T19:00:00+02:00",
+   "stats": {
+    "src": "ESPN",
+    "home": {
+     "possession": 56.8,
+     "shots": 9,
+     "shotsOnTarget": 2,
+     "corners": 3,
+     "fouls": 15,
+     "offsides": 3,
+     "yellow": 1,
+     "red": 0
+    },
+    "away": {
+     "possession": 43.2,
+     "shots": 13,
+     "shotsOnTarget": 8,
+     "corners": 4,
+     "fouls": 12,
+     "offsides": 2,
+     "yellow": 2,
+     "red": 0
+    }
+   }
   },
   "17|أتالانتا|نابولي": {
    "gid": 4732590,
@@ -651,7 +795,7 @@
    "away": "شتوتجارت",
    "hs": 2,
    "status": "finished",
-   "statusText": "انتهت للتو",
+   "statusText": "انتهت",
    "minute": 90.0,
    "score": {
     "فرايبورج": 2,
@@ -699,7 +843,7 @@
      "detail": null
     },
     {
-     "minute": "66'",
+     "minute": "65'",
      "min": 65.0,
      "type": "sub",
      "team": "فرايبورج",
@@ -792,7 +936,7 @@
    "stats": {
     "src": "ESPN",
     "home": {
-     "possession": 48.7,
+     "possession": 48.5,
      "shots": 20,
      "shotsOnTarget": 8,
      "corners": 5,
@@ -802,11 +946,11 @@
      "red": 0
     },
     "away": {
-     "possession": 51.3,
+     "possession": 51.5,
      "shots": 14,
      "shotsOnTarget": 5,
      "corners": 9,
-     "fouls": 4,
+     "fouls": 5,
      "offsides": 0,
      "yellow": 0,
      "red": 1
@@ -818,17 +962,65 @@
    "comp": "25",
    "home": "شالكة",
    "away": "بوروسيا مونشنجلادباخ",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 1,
+   "status": "live",
+   "statusText": "شوط",
+   "minute": 45.0,
    "score": {
-    "شالكة": -1,
-    "بوروسيا مونشنجلادباخ": -1
+    "شالكة": 1,
+    "بوروسيا مونشنجلادباخ": 0
    },
-   "events": [],
-   "as": -1,
-   "start": "2026-12-20T20:30:00+02:00"
+   "events": [
+    {
+     "minute": "17'",
+     "min": 17.0,
+     "type": "yellow",
+     "team": "بوروسيا مونشنجلادباخ",
+     "player": "فلوريان نوهاوس",
+     "detail": null
+    },
+    {
+     "minute": "30'",
+     "min": 30.0,
+     "type": "goal",
+     "team": "شالكة",
+     "player": "هوانج هي تشان",
+     "detail": "1-0 · هدف ميداني"
+    },
+    {
+     "minute": "33'",
+     "min": 33.0,
+     "type": "yellow",
+     "team": "شالكة",
+     "player": "أدريان جانتنباين",
+     "detail": null
+    }
+   ],
+   "as": 0,
+   "start": "2026-12-20T20:30:00+02:00",
+   "stats": {
+    "src": "ESPN",
+    "home": {
+     "possession": 51.1,
+     "shots": 3,
+     "shotsOnTarget": 2,
+     "corners": 3,
+     "fouls": 5,
+     "offsides": 2,
+     "yellow": 1,
+     "red": 0
+    },
+    "away": {
+     "possession": 48.9,
+     "shots": 6,
+     "shotsOnTarget": 2,
+     "corners": 3,
+     "fouls": 6,
+     "offsides": 1,
+     "yellow": 1,
+     "red": 0
+    }
+   }
   },
   "78|غنتشلربيرليغي|كورام بيليديسبور": {
    "gid": 4764338,
@@ -1054,8 +1246,8 @@
      "detail": null
     },
     {
-     "minute": "13'",
-     "min": 13.0,
+     "minute": "14'",
+     "min": 14.0,
      "type": "yellow",
      "team": "غازي عنتاب",
      "player": "Efe Sarıkaya",
@@ -1237,17 +1429,217 @@
    "comp": "25",
    "home": "يونيون برلين",
    "away": "هوفنهايم",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 1,
+   "status": "finished",
+   "statusText": "انتهت",
+   "minute": 90.0,
    "score": {
-    "يونيون برلين": -1,
-    "هوفنهايم": -1
+    "يونيون برلين": 1,
+    "هوفنهايم": 5
    },
-   "events": [],
-   "as": -1,
-   "start": "2026-12-20T18:30:00+02:00"
+   "events": [
+    {
+     "minute": "6'",
+     "min": 6.0,
+     "type": "woodwork",
+     "team": "هوفنهايم",
+     "player": "ادم هلوتشيك",
+     "detail": null
+    },
+    {
+     "minute": "6'",
+     "min": 6.0,
+     "type": "goal",
+     "team": "هوفنهايم",
+     "player": "آدم داغيم",
+     "detail": "0-1 · هدف ميداني"
+    },
+    {
+     "minute": "14'",
+     "min": 14.0,
+     "type": "goal",
+     "team": "هوفنهايم",
+     "player": "ادم هلوتشيك",
+     "detail": "0-2 · هدف ميداني"
+    },
+    {
+     "minute": "43'",
+     "min": 43.0,
+     "type": "goal",
+     "team": "هوفنهايم",
+     "player": "آدم داغيم",
+     "detail": "0-3 · هدف ميداني"
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "sub",
+     "team": "يونيون برلين",
+     "player": "أندراس شافير",
+     "detail": null
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "sub",
+     "team": "يونيون برلين",
+     "player": "أوليفر بوركي",
+     "detail": null
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "sub",
+     "team": "يونيون برلين",
+     "player": "ليفان بوركو",
+     "detail": null
+    },
+    {
+     "minute": "47'",
+     "min": 47.0,
+     "type": "yellow",
+     "team": "هوفنهايم",
+     "player": "بامباسي كونتي",
+     "detail": null
+    },
+    {
+     "minute": "52'",
+     "min": 52.0,
+     "type": "yellow",
+     "team": "يونيون برلين",
+     "player": "زينو فان دن بوش",
+     "detail": null
+    },
+    {
+     "minute": "63'",
+     "min": 63.0,
+     "type": "yellow",
+     "team": "يونيون برلين",
+     "player": "أندراس شافير",
+     "detail": null
+    },
+    {
+     "minute": "64'",
+     "min": 64.0,
+     "type": "goal",
+     "team": "هوفنهايم",
+     "player": "فلاديمير كوفال",
+     "detail": "0-4 · هدف ميداني"
+    },
+    {
+     "minute": "69'",
+     "min": 69.0,
+     "type": "yellow",
+     "team": "يونيون برلين",
+     "player": "كريستوفر تريميل",
+     "detail": null
+    },
+    {
+     "minute": "71'",
+     "min": 71.0,
+     "type": "sub",
+     "team": "هوفنهايم",
+     "player": "تيم ليمبيرل",
+     "detail": null
+    },
+    {
+     "minute": "72'",
+     "min": 72.0,
+     "type": "sub",
+     "team": "يونيون برلين",
+     "player": "جانيك هابيرير",
+     "detail": null
+    },
+    {
+     "minute": "72'",
+     "min": 72.0,
+     "type": "sub",
+     "team": "هوفنهايم",
+     "player": "ناتنايل أبراها",
+     "detail": null
+    },
+    {
+     "minute": "72'",
+     "min": 72.0,
+     "type": "sub",
+     "team": "هوفنهايم",
+     "player": "اندريج كراماريتش\t",
+     "detail": null
+    },
+    {
+     "minute": "74'",
+     "min": 74.0,
+     "type": "yellow",
+     "team": "هوفنهايم",
+     "player": "كوكي ماتشيدا",
+     "detail": null
+    },
+    {
+     "minute": "78'",
+     "min": 78.0,
+     "type": "sub",
+     "team": "هوفنهايم",
+     "player": "فالنتين لاسيج",
+     "detail": null
+    },
+    {
+     "minute": "79'",
+     "min": 79.0,
+     "type": "sub",
+     "team": "يونيون برلين",
+     "player": "تيم سكاركه",
+     "detail": null
+    },
+    {
+     "minute": "79'",
+     "min": 79.0,
+     "type": "goal",
+     "team": "يونيون برلين",
+     "player": "ليوبولد كويرفيلد",
+     "detail": "1-4 · هدف ميداني"
+    },
+    {
+     "minute": "87'",
+     "min": 87.0,
+     "type": "sub",
+     "team": "هوفنهايم",
+     "player": "أليكساندر براس",
+     "detail": null
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "goal",
+     "team": "هوفنهايم",
+     "player": "فالنتين لاسيج",
+     "detail": "1-5 · هدف ميداني"
+    }
+   ],
+   "as": 5,
+   "start": "2026-12-20T18:30:00+02:00",
+   "stats": {
+    "src": "ESPN",
+    "home": {
+     "possession": 37.3,
+     "shots": 13,
+     "shotsOnTarget": 4,
+     "corners": 5,
+     "fouls": 17,
+     "offsides": 2,
+     "yellow": 3,
+     "red": 0
+    },
+    "away": {
+     "possession": 62.7,
+     "shots": 19,
+     "shotsOnTarget": 11,
+     "corners": 4,
+     "fouls": 6,
+     "offsides": 2,
+     "yellow": 2,
+     "red": 0
+    }
+   }
   }
  }
 }
