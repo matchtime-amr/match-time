@@ -15,7 +15,8 @@ G365 = ('https://webws.365scores.com/web/games/?appTypeId=5&langId=27'
         '&startDate=<d>&endDate=<d>')
 ALIAS = {'لو افر': 'لوهافر', 'ابسويتش تاون': 'ايبسويتش تاون',
          'فينيسا': 'فينيزيا', 'فينيسيا': 'فينيزيا',
-         'اونيون برلين': 'يونيون برلين', 'أونيون برلين': 'يونيون برلين', 'اتلتيك بلباو': 'اتلتيك بيلباو', 'وداي دجله': 'وادي دجله'}
+         'اونيون برلين': 'يونيون برلين', 'أونيون برلين': 'يونيون برلين', 'اتلتيك بلباو': 'اتلتيك بيلباو', 'وداي دجله': 'وادي دجله',
+         'السويس بتروجيت': 'منتخب السويس بتروجت', 'بتروجيت': 'بتروجت'}
 
 
 def get(u):
@@ -36,7 +37,7 @@ def toksub(a, b):
     if not A or not B:
         return False
     S, L = (A, B) if len(A) <= len(B) else (B, A)
-    if len(' '.join(S)) < 3:
+    if len(' '.join(S)) < 2:
         return False
     return all(any(t == u or (len(t) > 3 and (u.startswith(t) or t.startswith(u))) for u in L) for t in S)
 
