@@ -1,521 +1,62 @@
 {
- "generated": "2026-12-23T20:23:05Z",
- "day": "2026-12-23",
+ "generated": "2026-12-23T22:12:07Z",
+ "day": "2026-12-24",
  "src": "365scores.com",
  "api": {
   "game": "https://webws.365scores.com/web/game/?appTypeId=5&langId=27&timezoneName=Egypt%20Standard%20Time&userCountryId=59&gameId=<gid>",
   "cors": "access-control-allow-origin: *"
  },
  "matches": {
-  "552|المصري|الجونة": {
-   "gid": 4804818,
+  "552|الاتحاد السكندري|زد": {
+   "gid": 4804821,
    "comp": "552",
-   "home": "المصري",
-   "away": "الجونة",
-   "hs": 5,
-   "status": "finished",
-   "statusText": "انتهت",
-   "minute": 90.0,
+   "home": "الاتحاد السكندري",
+   "away": "زد",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
    "score": {
-    "المصري": 5,
-    "الجونة": 2
+    "الاتحاد السكندري": -1,
+    "زد": -1
    },
-   "events": [
-    {
-     "minute": "17'",
-     "min": 17.0,
-     "type": "yellow",
-     "team": "الجونة",
-     "player": "علاء شعبان",
-     "detail": null
-    },
-    {
-     "minute": "26'",
-     "min": 26.0,
-     "type": "goal",
-     "team": "المصري",
-     "player": "عمرو السعدواي",
-     "detail": "1-0 · هدف ميداني"
-    },
-    {
-     "minute": "34'",
-     "min": 34.0,
-     "type": "goal",
-     "team": "المصري",
-     "player": "علي سليمان",
-     "detail": "2-0 · هدف ميداني"
-    },
-    {
-     "minute": "43'",
-     "min": 43.0,
-     "type": "yellow",
-     "team": "الجونة",
-     "player": "أحمد عيد",
-     "detail": null
-    },
-    {
-     "minute": "43'",
-     "min": 43.0,
-     "type": "yellow",
-     "team": "الجونة",
-     "player": "أحمد مسعود",
-     "detail": null
-    },
-    {
-     "minute": "46'",
-     "min": 46.0,
-     "type": "sub",
-     "team": "المصري",
-     "player": "عميد صوافطة",
-     "detail": null
-    },
-    {
-     "minute": "46'",
-     "min": 46.0,
-     "type": "sub",
-     "team": "الجونة",
-     "player": "أحمد جمال",
-     "detail": null
-    },
-    {
-     "minute": "46'",
-     "min": 46.0,
-     "type": "sub",
-     "team": "الجونة",
-     "player": "محمد رضا عطية",
-     "detail": null
-    },
-    {
-     "minute": "51'",
-     "min": 51.0,
-     "type": "goal",
-     "team": "المصري",
-     "player": "علي سليمان",
-     "detail": "3-0 · هدف ميداني"
-    },
-    {
-     "minute": "58'",
-     "min": 58.0,
-     "type": "goal",
-     "team": "الجونة",
-     "player": "محمد رضا عطية",
-     "detail": "3-1 · هدف ميداني"
-    },
-    {
-     "minute": "64'",
-     "min": 64.0,
-     "type": "goal",
-     "team": "الجونة",
-     "player": "رضا صلاح",
-     "detail": "3-2 · هدف ميداني"
-    },
-    {
-     "minute": "65'",
-     "min": 65.0,
-     "type": "sub",
-     "team": "المصري",
-     "player": "صلاح محسن",
-     "detail": null
-    },
-    {
-     "minute": "65'",
-     "min": 65.0,
-     "type": "sub",
-     "team": "المصري",
-     "player": "حسن علي",
-     "detail": null
-    },
-    {
-     "minute": "65'",
-     "min": 65.0,
-     "type": "sub",
-     "team": "المصري",
-     "player": "أحمد القرموطي",
-     "detail": null
-    },
-    {
-     "minute": "69'",
-     "min": 69.0,
-     "type": "goal",
-     "team": "المصري",
-     "player": "صلاح محسن",
-     "detail": "4-2 · ركلة جزاء"
-    },
-    {
-     "minute": "78'",
-     "min": 78.0,
-     "type": "sub",
-     "team": "المصري",
-     "player": "كريم العراقي",
-     "detail": null
-    },
-    {
-     "minute": "81'",
-     "min": 81.0,
-     "type": "yellow",
-     "team": "المصري",
-     "player": "محمد أحمد سيحا",
-     "detail": null
-    },
-    {
-     "minute": "82'",
-     "min": 82.0,
-     "type": "goal",
-     "team": "المصري",
-     "player": "حسن علي",
-     "detail": "5-2 · هدف ميداني"
-    },
-    {
-     "minute": "84'",
-     "min": 84.0,
-     "type": "sub",
-     "team": "الجونة",
-     "player": "نور السيد",
-     "detail": null
-    },
-    {
-     "minute": "84'",
-     "min": 84.0,
-     "type": "sub",
-     "team": "الجونة",
-     "player": "إسلام هشام",
-     "detail": null
-    },
-    {
-     "minute": "90'",
-     "min": 90.0,
-     "type": "woodwork",
-     "team": "المصري",
-     "player": "صلاح محسن",
-     "detail": null
-    },
-    {
-     "minute": "90'",
-     "min": 90.0,
-     "type": "sub",
-     "team": "الجونة",
-     "player": "يوسف عفيفي",
-     "detail": null
-    }
-   ],
-   "as": 2,
-   "start": "2026-12-23T17:00:00+02:00"
+   "events": [],
+   "as": -1,
+   "start": "2026-12-24T17:00:00+02:00"
   },
-  "552|سموحة|بيراميدز": {
-   "gid": 4804819,
+  "552|سيراميكا كليوباترا|الأهلي": {
+   "gid": 4804823,
    "comp": "552",
-   "home": "سموحة",
-   "away": "بيراميدز",
-   "hs": 0,
-   "status": "finished",
-   "statusText": "انتهت",
-   "minute": 90.0,
+   "home": "سيراميكا كليوباترا",
+   "away": "الأهلي",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
    "score": {
-    "سموحة": 0,
-    "بيراميدز": 0
+    "سيراميكا كليوباترا": -1,
+    "الأهلي": -1
    },
-   "events": [
-    {
-     "minute": "11'",
-     "min": 11.0,
-     "type": "yellow",
-     "team": "سموحة",
-     "player": "البابا بادجي",
-     "detail": null
-    },
-    {
-     "minute": "33'",
-     "min": 33.0,
-     "type": "yellow",
-     "team": "بيراميدز",
-     "player": "محمد الشيبي",
-     "detail": null
-    },
-    {
-     "minute": "44'",
-     "min": 44.0,
-     "type": "sub",
-     "team": "بيراميدز",
-     "player": "حامد حمدان",
-     "detail": null
-    },
-    {
-     "minute": "59'",
-     "min": 59.0,
-     "type": "sub",
-     "team": "بيراميدز",
-     "player": "ناصر ماهر",
-     "detail": null
-    },
-    {
-     "minute": "59'",
-     "min": 59.0,
-     "type": "sub",
-     "team": "بيراميدز",
-     "player": "مصطفى زيكو",
-     "detail": null
-    },
-    {
-     "minute": "74'",
-     "min": 74.0,
-     "type": "yellow",
-     "team": "سموحة",
-     "player": "محمد دسوقى",
-     "detail": null
-    },
-    {
-     "minute": "74'",
-     "min": 74.0,
-     "type": "yellow",
-     "team": "بيراميدز",
-     "player": "مصطفى زيكو",
-     "detail": null
-    },
-    {
-     "minute": "76'",
-     "min": 76.0,
-     "type": "sub",
-     "team": "بيراميدز",
-     "player": "يوسف أوباما",
-     "detail": null
-    },
-    {
-     "minute": "76'",
-     "min": 76.0,
-     "type": "sub",
-     "team": "بيراميدز",
-     "player": "نذير بن بوعلي",
-     "detail": null
-    },
-    {
-     "minute": "77'",
-     "min": 77.0,
-     "type": "sub",
-     "team": "سموحة",
-     "player": "خالد الغندور",
-     "detail": null
-    },
-    {
-     "minute": "77'",
-     "min": 77.0,
-     "type": "sub",
-     "team": "سموحة",
-     "player": "محمد مكرونة",
-     "detail": null
-    },
-    {
-     "minute": "88'",
-     "min": 88.0,
-     "type": "sub",
-     "team": "سموحة",
-     "player": "محمد عادل",
-     "detail": null
-    },
-    {
-     "minute": "88'",
-     "min": 88.0,
-     "type": "sub",
-     "team": "سموحة",
-     "player": "عبدالغني محمد",
-     "detail": null
-    },
-    {
-     "minute": "88'",
-     "min": 88.0,
-     "type": "sub",
-     "team": "سموحة",
-     "player": "عمر محسن",
-     "detail": null
-    }
-   ],
-   "as": 0,
-   "start": "2026-12-23T20:00:00+02:00"
+   "events": [],
+   "as": -1,
+   "start": "2026-12-24T20:00:00+02:00"
   },
-  "552|الزمالك|طلائع الجيش": {
-   "gid": 4804820,
+  "552|منتخب السويس بتروجت|مودرن سبورت": {
+   "gid": 4804822,
    "comp": "552",
-   "home": "الزمالك",
-   "away": "طلائع الجيش",
-   "hs": 1,
-   "status": "finished",
-   "statusText": "انتهت",
-   "minute": 90.0,
+   "home": "منتخب السويس بتروجت",
+   "away": "مودرن سبورت",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
    "score": {
-    "الزمالك": 1,
-    "طلائع الجيش": 0
+    "منتخب السويس بتروجت": -1,
+    "مودرن سبورت": -1
    },
-   "events": [
-    {
-     "minute": "12'",
-     "min": 12.0,
-     "type": "yellow",
-     "team": "الزمالك",
-     "player": "محمود بنتايك",
-     "detail": null
-    },
-    {
-     "minute": "14'",
-     "min": 14.0,
-     "type": "yellow",
-     "team": "طلائع الجيش",
-     "player": "زغلول محمد الدسوقي",
-     "detail": null
-    },
-    {
-     "minute": "22'",
-     "min": 22.0,
-     "type": "yellow",
-     "team": "الزمالك",
-     "player": "محمد شحاتة",
-     "detail": null
-    },
-    {
-     "minute": "32'",
-     "min": 32.0,
-     "type": "yellow",
-     "team": "الزمالك",
-     "player": "أحمد شريف",
-     "detail": null
-    },
-    {
-     "minute": "37'",
-     "min": 37.0,
-     "type": "goal",
-     "team": "الزمالك",
-     "player": "عدي الدباغ",
-     "detail": "1-0 · ركلة جزاء"
-    },
-    {
-     "minute": "39'",
-     "min": 39.0,
-     "type": "sub",
-     "team": "الزمالك",
-     "player": "السيد أسامة",
-     "detail": null
-    },
-    {
-     "minute": "39'",
-     "min": 39.0,
-     "type": "red",
-     "team": "الزمالك",
-     "player": "أحمد شريف",
-     "detail": "Second Yellow Card"
-    },
-    {
-     "minute": "44'",
-     "min": 44.0,
-     "type": "yellow",
-     "team": "طلائع الجيش",
-     "player": "مصطفي الخواجة",
-     "detail": null
-    },
-    {
-     "minute": "46'",
-     "min": 46.0,
-     "type": "sub",
-     "team": "طلائع الجيش",
-     "player": "احمد عبد الرحمن زولا",
-     "detail": null
-    },
-    {
-     "minute": "46'",
-     "min": 46.0,
-     "type": "sub",
-     "team": "طلائع الجيش",
-     "player": "إسماعيل أورو أوجورو",
-     "detail": null
-    },
-    {
-     "minute": "65'",
-     "min": 65.0,
-     "type": "sub",
-     "team": "طلائع الجيش",
-     "player": "محمد عاطف",
-     "detail": null
-    },
-    {
-     "minute": "66'",
-     "min": 66.0,
-     "type": "sub",
-     "team": "الزمالك",
-     "player": "عمر جابر",
-     "detail": null
-    },
-    {
-     "minute": "66'",
-     "min": 66.0,
-     "type": "sub",
-     "team": "الزمالك",
-     "player": "محمود جهاد",
-     "detail": null
-    },
-    {
-     "minute": "71'",
-     "min": 71.0,
-     "type": "woodwork",
-     "team": "طلائع الجيش",
-     "player": "محمد عاطف",
-     "detail": null
-    },
-    {
-     "minute": "72'",
-     "min": 72.0,
-     "type": "sub",
-     "team": "طلائع الجيش",
-     "player": "حامد الجابري",
-     "detail": null
-    },
-    {
-     "minute": "75'",
-     "min": 75.0,
-     "type": "yellow",
-     "team": "الزمالك",
-     "player": "شيكو بانزا",
-     "detail": null
-    },
-    {
-     "minute": "75'",
-     "min": 75.0,
-     "type": "yellow",
-     "team": "الزمالك",
-     "player": "عمر جابر",
-     "detail": null
-    },
-    {
-     "minute": "76'",
-     "min": 76.0,
-     "type": "red",
-     "team": "الزمالك",
-     "player": "معتمد جمال",
-     "detail": null
-    },
-    {
-     "minute": "78'",
-     "min": 78.0,
-     "type": "woodwork",
-     "team": "الزمالك",
-     "player": "عدي الدباغ",
-     "detail": null
-    },
-    {
-     "minute": "80'",
-     "min": 80.0,
-     "type": "sub",
-     "team": "طلائع الجيش",
-     "player": "خالد أبو زيادة",
-     "detail": null
-    },
-    {
-     "minute": "83'",
-     "min": 83.0,
-     "type": "sub",
-     "team": "الزمالك",
-     "player": "أحمد عبد الرحيم إيشو",
-     "detail": null
-    }
-   ],
-   "as": 0,
-   "start": "2026-12-23T20:00:00+02:00"
+   "events": [],
+   "as": -1,
+   "start": "2026-12-24T20:00:00+02:00"
   }
  }
 }
