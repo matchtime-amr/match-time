@@ -1,6 +1,6 @@
 import json, re, datetime, unicodedata
 
-STOP = {'fc','cf','ac','as','sc','afc','ss','ssc','us','club','de','the','cd','ud','rc','sv','fk','sk','og','a','s'}
+STOP = {'fc','cf','ac','as','sc','afc','ss','ssc','us','club','de','the','cd','ud','rc','sv','fk','sk','og','a','s','al','el','le','la','los','las'}
 
 
 def norm(s):
@@ -36,7 +36,7 @@ def same(a, b):
     hit = 0
     for t in s:
         for u in l:
-            if t == u or (len(t) > 4 and (u.startswith(t) or t.startswith(u))):
+            if t == u or (len(t) >= 4 and len(u) >= 4 and (u.startswith(t) or t.startswith(u))):
                 hit += 1
                 break
     if hit / len(s) >= 0.6:
