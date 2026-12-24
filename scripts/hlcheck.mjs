@@ -1,0 +1,34 @@
+// Guard: a refresh cycle must publish fixtures.json and highlights.json together.
+// Usage: node scripts/hlcheck.mjs [dir]        (dir defaults to '.')
+// Exit 1 = do not commit: highlights.json is missing or older than fixtures.json.
+// Why (24 Dec 2026): two evening cycles committed fixtures.json alone and left highlights.json from the
+// day before, so finished Egyptian-league matches sat on the site with no «شوف الملخص» button while the
+// official summaries were already on YouTube. Run this right before every commit, in the same folder.
+import fs from 'fs';
+const dir = process.argv[2] || '.';
+const rd = f => { try { return JSON.parse(fs.readFileSync(`${dir}/${f}`, 'utf8')); } catch { return null; } };
+const t = s => { const n = new Date(s || 0).getTime(); return isFinite(n) ? n : 0; };
+const hh = ms => ms ? new Date(ms).toISOString().replace('.000Z', 'Z') : 'never';
+const fx = rd('fixtures.json'), hl = rd('highlights.json');
+
+if (!hl) { console.error('FAIL: highlights.json missing or unreadable — run highlights.mjs before committing'); process.exit(1); }
+const hlGen = t(hl.generated);
+const items = hl.items || [], matches = hl.matches || {};
+console.log('highlights.json generated', hh(hlGen), '| items', items.length, '| linked matches', Object.values(matches).filter(m => m && m.highlights_video).length);
+
+if (!fx) { console.log('no fixtures.json here — nothing to compare, highlights-only commit is fine'); process.exit(0); }
+const fxGen = t(fx.generated);
+console.log('fixtures.json  generated', hh(fxGen), '| fixtures', Object.keys(fx.fixtures || {}).length);
+
+if (hlGen < fxGen) {
+  console.error(`FAIL: highlights.json (${hh(hlGen)}) is older than fixtures.json (${hh(fxGen)}).`);
+  console.error('      Refresh the highlights in this same cycle, then commit both files together.');
+  process.exit(1);
+}
+// Today's finished matches that still have no link are not a failure on their own (a summary may not exist
+// yet), but they must be visible in the cycle log so nobody reports a clean run over them.
+const day = fx.day;
+const today = new Date().toISOString().slice(0, 10);
+const stale = Object.entries(matches).filter(([, m]) => m && m.t && new Date(m.t).toISOString().slice(0, 10) === day && !m.highlights_video);
+console.log(`fixtures day ${day}${day === today ? ' (today)' : ''} | finished matches without a link in highlights.json: ${stale.length}`);
+console.log('OK: fixtures and highlights are from the same cycle');

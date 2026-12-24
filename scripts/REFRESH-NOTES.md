@@ -28,10 +28,15 @@ re-download these scripts, and carry on. Nothing else is required.
 3. Kooora article for today (web_search "جدول مباريات اليوم <weekday> <day> <month> <year> القنوات الناقلة والمعلقين site:kooora.com"),
    then `kooora_add2.py <url>` and `commentators.py <url>`.
 4. `events.py`, `teams.py`, `players.mjs --limit 500 --seconds 75` (repeat until remaining=0).
-5. Highlights: `highlights.mjs /tmp/hl-feed.json` → `merge.mjs /tmp/hl-feed.json` → `feedfilter.py highlights.json` →
+5. Highlights, **every cycle, never skipped** (24 Dec 2026): `highlights.mjs /tmp/hl-feed.json` → `merge.mjs /tmp/hl-feed.json` → `feedfilter.py highlights.json` →
    `plan.mjs` → `mkjs.mjs` → YouTube search on a youtube.com tab → `results.json` → `pick.mjs results.json highlights.json`.
-   Skip the YouTube pass when nothing has finished since the last run.
+   The old shortcut “skip the YouTube pass when nothing has finished” is gone: it is exactly what left two evening
+   cycles with a fresh `fixtures.json` and a day-old `highlights.json`. Finished match → search it, verify it, link it.
+   `highlights.mjs` now also reads **Sports United** (المتحدة للرياضة, Egyptian league rights holder) and **ON Sport**,
+   so Egyptian summaries reach the feed without a search pass.
 6. Stamp `generated` on every file whose content changed, in the same commit. Upload only changed files.
+7. Guard before the commit: `node scripts/hlcheck.mjs` must print OK. It fails when `highlights.json` is older
+   than `fixtures.json`, and it lists today's finished matches that still have no link — fix that before uploading.
 
 ## Rules that keep biting
 - **Compact JSON**: any file over ~250k chars must be dumped with `separators=(',',':')` or the commit silently fails.
@@ -44,6 +49,11 @@ re-download these scripts, and carry on. Nothing else is required.
 - **Verify**: blob sha from the git trees API must equal `git hash-object <local>`; then the deployment for that commit
   must reach `success`; then the published `https://matchtime-amr.github.io/match-time/<file>` must parse equal to local.
 - **Never link a video before the parent's checker approves it.** Unverified picks are reverted; the ids go to the parent.
+- **Fixtures and highlights ship together.** Run `node scripts/hlcheck.mjs` before every commit. A fresh `fixtures.json`
+  committed next to an older `highlights.json` is the defect that keeps coming back (twice in one evening, 24 Dec 2026).
+- **Time-box the hunt for a summary.** One search pass per finished match. If no summary is verified playable from Egypt
+  in that pass, publish the match with no link and move on — one more cycle at most, then `rejected.json`. Never hold
+  a cycle open hunting for a clip that does not exist.
 - **ON Sport / ON TV / ORA** lay the score bar RTL, so swapped digits on their graphics are not reversed.
 - **beIN**: TV channels are allowed and required on UCL cards; beIN's YouTube videos stay blocked.
 - Commentators only from the Kooora article, never typed. Unknown field → `null`, never a guess.

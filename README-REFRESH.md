@@ -30,8 +30,11 @@ Reload the upload page before each new batch (the listener is lost on navigation
 Edit src/, run node build.mjs, copy dist outputs into the flat file set, bump `V` in sw.js (cache name) so clients refresh, upload changed files the same way.
 
 ## Highlights (الملخص) refresh, every refresh
+Run this in the same cycle and the same commit as `fixtures.json`. Before committing, `node scripts/hlcheck.mjs`
+must print OK: it fails when `highlights.json` is older than `fixtures.json`, the exact defect that left finished
+Egyptian-league matches without a «شوف الملخص» button twice on 24 Dec 2026.
 The app reads highlights.json from its own origin (list of recent official-channel YouTube videos: id, title, publish time). Without refreshes clips go stale (the app only uses a clip published within 4 days after kickoff).
-1. Run in the workspace (Node 18+, no packages, no login, about 15 s): node highlights.mjs highlights.json   (the script is scripts/highlights.mjs in this repo; it reads the official YouTube RSS feeds of Premier League, LaLiga, Serie A, Bundesliga, UEFA and keeps only videos that pass the oembed check).
+1. Run in the workspace (Node 18+, no packages, no login, about 15 s): node highlights.mjs highlights.json   (the script is scripts/highlights.mjs in this repo; it reads the official YouTube RSS feeds of Premier League, LaLiga, Serie A, Bundesliga, UEFA, the Saudi league, the Süper Lig, the Egyptian league, **Sports United** (المتحدة للرياضة, the Egyptian rights holder that publishes the «ملخص مباراة» videos) and **ON Sport** (goals clips), and keeps only videos that pass the oembed check).
 2. Upload highlights.json to the repo root exactly like fixtures.json (same upload page, rename listener, each file twice).
 3. Verify: the live file https://matchtime-amr.github.io/match-time/highlights.json must be larger than 0 bytes and identical to the local one. Known quirk: a commit can land a file as 0 bytes. Recommit if so. Do this check for every file in the batch.
 4. If a channel prints FAIL, report it. If the script fails entirely, leave the old file (clips just disappear after 4 days).
