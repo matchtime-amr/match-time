@@ -83,7 +83,14 @@ def main():
             tables[cid] = {}
         try:
             s = get('stats/', competitions=cid).get('stats') or {}
-            tab = ((s.get('athletesStats') or {}).get('tables') or [])
+            a = s.get('athletesStats')
+            if isinstance(a, dict):
+                tab = a.get('tables') or []
+            elif isinstance(a, list):
+                g0 = next((x for x in a if isinstance(x, dict) and x.get('id') == 1), None) or {}
+                tab = [g0] if g0 else []
+            else:
+                tab = []
             rows = (tab[0].get('rows') if tab else None) or []
             out = []
             for r in rows[:5]:
