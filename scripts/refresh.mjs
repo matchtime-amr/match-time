@@ -1,6 +1,7 @@
 // Usage: node scripts/refresh.mjs rows.json  -> writes public/fixtures.json (per-match channels confirmed by beIN's official TV guide, today only).
 // rows.json = LIVE rows scraped from https://www.beinsports.com/en-mena/tv-guide with the browser: [[channelName, 'Home vs Away - competition - week'], ...]
 import fs from 'fs';
+import { linkFixtures } from './matchgid.mjs';
 
 const COMPS = [552, 7, 11, 17, 25, 35, 572, 573, 649, 78];
 const CHROME = process.env.CHROME_PATH || '/usr/bin/google-chrome';
@@ -51,29 +52,9 @@ const todayCairo = new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo' }
 
 const rows = JSON.parse(fs.readFileSync(process.argv[2], 'utf8')); // [[channel, title], ...] scraped from the beIN guide LIVE rows
 
-const byMatch = new Map();
-for (const [ch, title] of rows) {
-  const m = title.split(' - ')[0].split(' vs ');
-  if (m.length !== 2) continue;
-  const k = m[0].trim() + '|' + m[1].trim();
-  if (!byMatch.has(k)) byMatch.set(k, { home: m[0].trim(), away: m[1].trim(), chans: new Set() });
-  byMatch.get(k).chans.add(ch);
-}
 
-const fixtures = {};
-for (const g of ar) {
-  if (new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo' }).format(new Date(g.startTime)) !== todayCairo) continue;
-  const e = enById.get(g.id); if (!e) continue;
-  for (const v of byMatch.values()) {
-    if (same(e.homeCompetitor.name, v.home) && same(e.awayCompetitor.name, v.away)) {
-      const chs = [...v.chans].map(n => ({
-        n, enc: 'enc', lbl: 'مشفرة · Irdeto', sat: satFor(n),
-        unv: /4K|EN|FR/i.test(n) && !/^beIN SPORTS \d$/.test(n),
-      }));
-      fixtures[`${g.competitionId}|${g.homeCompetitor.name}|${g.awayCompetitor.name}`] = { src: 'official', from: 'جدول beIN الرسمي', chs };
-    }
-  }
-}
+const { fixtures, skipped, guideRows } = linkFixtures({ ar, enById, rows, todayCairo, same, satFor });
+for (const sk of skipped) console.error('ambiguous guide row skipped:', sk.key, 'matched', sk.matches, 'games');
 fs.mkdirSync('public', { recursive: true });
 fs.writeFileSync('public/fixtures.json', JSON.stringify({ generated: new Date().toISOString(), day: todayCairo, fixtures }, null, 1));
-console.log('usage: node scripts/refresh.mjs rows.json; beIN rows', rows.length, 'matches in guide', byMatch.size, 'fixtures matched', Object.keys(fixtures).length);
+console.log('usage: node scripts/refresh.mjs rows.json; beIN rows', rows.length, 'matches in guide', guideRows, 'fixtures matched', Object.keys(fixtures).length);
