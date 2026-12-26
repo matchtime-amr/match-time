@@ -28,8 +28,25 @@ NAMES = {
 }
 
 
+# Arabic spellings the press sources use for the same services (26 Dec: Kooora wrote
+# them in Arabic, so the Latin-only key() never matched and the rows lost their tuning data).
+ARABIC = {
+    'أون سبورت': 'ON Sport',
+    'اون سبورت': 'ON Sport',
+    'أون سبورت ماكس': 'ON Sport Max',
+    'اون سبورت ماكس': 'ON Sport Max',
+    'أون سبورت بلس': 'ON Sport Plus',
+    'اون سبورت بلس': 'ON Sport Plus',
+    'أون سبورت 1': 'ON Sport',
+    'أون سبورت 2': 'ON Sport Max',
+}
+
+
 def key(name):
-    s = re.sub(r'[^a-z0-9 ]', ' ', str(name or '').lower())
+    raw = str(name or '').strip()
+    if raw in ARABIC:
+        return ARABIC[raw].lower()
+    s = re.sub(r'[^a-z0-9 ]', ' ', raw.lower())
     s = re.sub(r'\bhd\b|\bsd\b', ' ', s)
     return ' '.join(s.split())
 
