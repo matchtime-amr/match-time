@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T19:22:03.734Z",
+ "generated": "2026-12-26T19:58:45.077Z",
  "day": "2026-12-26",
  "fixtures": {
   "7|أستون فيلا|ليدز يونايتد": {
@@ -352,9 +352,9 @@
    "commentator": "عامر الخوذيري",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "live": {
-    "status": "live",
-    "statusText": "الشوط الثاني",
-    "minute": 94.0,
+    "status": "finished",
+    "statusText": "انتهت",
+    "minute": 90.0,
     "score": {
      "null": 1
     },
@@ -499,7 +499,7 @@
    },
    "score_home": 1,
    "score_away": 1,
-   "status": "live"
+   "status": "finished"
   },
   "7|نيوكاسل يونايتد|مانشستر سيتي": {
    "src": "official",
@@ -968,5 +968,5 @@
    "status": "finished"
   }
  },
- "updated": "2026-12-26T19:21:45Z"
+ "updated": "2026-12-26T19:58:42Z"
 }
