@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T19:22:03.734Z",
+ "generated": "2026-12-26T19:58:45.077Z",
  "day": "2026-12-26",
  "src": "365scores.com",
  "api": {
@@ -295,9 +295,9 @@
    "home": null,
    "away": null,
    "hs": 1,
-   "status": "live",
-   "statusText": "الشوط الثاني",
-   "minute": 94.0,
+   "status": "finished",
+   "statusText": "انتهت",
+   "minute": 90.0,
    "score": {
     "null": 1
    },
