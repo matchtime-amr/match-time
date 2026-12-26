@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T13:22:18.797Z",
+ "generated": "2026-12-26T14:41:53.172Z",
  "day": "2026-12-26",
  "src": "365scores.com",
  "api": {
@@ -13,9 +13,9 @@
    "home": null,
    "away": null,
    "hs": 2,
-   "status": "live",
-   "statusText": "شوط",
-   "minute": 45.0,
+   "status": "finished",
+   "statusText": "انتهت",
+   "minute": 90.0,
    "score": {
     "null": 0
    },
@@ -50,6 +50,94 @@
      "type": "yellow",
      "team": "أستون فيلا",
      "player": "ماتي كاش",
+     "detail": null
+    },
+    {
+     "minute": "59'",
+     "min": 59.0,
+     "type": "yellow",
+     "team": "أستون فيلا",
+     "player": "أبوبكر كامارا",
+     "detail": null
+    },
+    {
+     "minute": "62'",
+     "min": 62.0,
+     "type": "sub",
+     "team": "ليدز يونايتد",
+     "player": "دانيال جيمس",
+     "detail": null
+    },
+    {
+     "minute": "62'",
+     "min": 62.0,
+     "type": "sub",
+     "team": "ليدز يونايتد",
+     "player": "نوا أوكافور",
+     "detail": null
+    },
+    {
+     "minute": "66'",
+     "min": 66.0,
+     "type": "sub",
+     "team": "أستون فيلا",
+     "player": "آرون وان بيساكا",
+     "detail": null
+    },
+    {
+     "minute": "66'",
+     "min": 66.0,
+     "type": "sub",
+     "team": "أستون فيلا",
+     "player": "إبراهيم مباي",
+     "detail": null
+    },
+    {
+     "minute": "74'",
+     "min": 74.0,
+     "type": "sub",
+     "team": "ليدز يونايتد",
+     "player": "لوكاس نميتشا",
+     "detail": null
+    },
+    {
+     "minute": "75'",
+     "min": 75.0,
+     "type": "yellow",
+     "team": "أستون فيلا",
+     "player": "روس باركلي",
+     "detail": null
+    },
+    {
+     "minute": "77'",
+     "min": 77.0,
+     "type": "sub",
+     "team": "أستون فيلا",
+     "player": "براين مادجو",
+     "detail": null
+    },
+    {
+     "minute": "78'",
+     "min": 78.0,
+     "type": "yellow",
+     "team": "ليدز يونايتد",
+     "player": "نوا أوكافور",
+     "detail": null
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "sub",
+     "team": "أستون فيلا",
+     "player": "ماتيو روجيري",
+     "detail": null
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "sub",
+     "team": "أستون فيلا",
+     "player": "جورج هيمينغز",
      "detail": null
     }
    ],
