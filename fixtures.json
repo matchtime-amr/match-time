@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T14:41:53.172Z",
+ "generated": "2026-12-26T16:21:47.056Z",
  "day": "2026-12-26",
  "fixtures": {
   "7|أستون فيلا|ليدز يونايتد": {
@@ -181,17 +181,58 @@
    "commentator": "محمد المبروكي",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": 65.0,
     "score": {
-     "null": -1
+     "null": 0
     },
-    "events": []
+    "events": [
+     {
+      "minute": "12'",
+      "min": 12.0,
+      "type": "goal",
+      "team": "توتنهام هوتسبر",
+      "player": "جيمس ماديسون",
+      "detail": "1-0 · هدف ميداني"
+     },
+     {
+      "minute": "35'",
+      "min": 35.0,
+      "type": "yellow",
+      "team": "توتنهام هوتسبر",
+      "player": "ساندرو تونالي",
+      "detail": null
+     },
+     {
+      "minute": "61'",
+      "min": 61.0,
+      "type": "yellow",
+      "team": "بورنموث",
+      "player": "أدريان تروفيرت",
+      "detail": null
+     },
+     {
+      "minute": "62'",
+      "min": 62.0,
+      "type": "sub",
+      "team": "بورنموث",
+      "player": "أمين عدلي",
+      "detail": null
+     },
+     {
+      "minute": "63'",
+      "min": 63.0,
+      "type": "sub",
+      "team": "بورنموث",
+      "player": "فرانشيسكو إيفانيلسون",
+      "detail": null
+     }
+    ]
    },
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming"
+   "score_home": 1,
+   "score_away": 0,
+   "status": "live"
   },
   "7|هال سيتي|ليفربول": {
    "src": "official",
@@ -286,17 +327,82 @@
    "commentator": "باسم الزير",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": 63.0,
     "score": {
-     "null": -1
+     "null": 3
     },
-    "events": []
+    "events": [
+     {
+      "minute": "6'",
+      "min": 6.0,
+      "type": "goal",
+      "team": "برايتون",
+      "player": "جاك هنشلوود",
+      "detail": "0-1 · هدف ميداني"
+     },
+     {
+      "minute": "33'",
+      "min": 33.0,
+      "type": "yellow",
+      "team": "برايتون",
+      "player": "دييغو غوميس",
+      "detail": null
+     },
+     {
+      "minute": "35'",
+      "min": 35.0,
+      "type": "yellow",
+      "team": "فولهام",
+      "player": "رودريغو مونيز",
+      "detail": null
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "sub",
+      "team": "فولهام",
+      "player": "توم كيرني",
+      "detail": null
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "sub",
+      "team": "فولهام",
+      "player": "سيزار بالاسيوس",
+      "detail": null
+     },
+     {
+      "minute": "50'",
+      "min": 50.0,
+      "type": "goal",
+      "team": "برايتون",
+      "player": "جاك هنشلوود",
+      "detail": "0-2 · هدف ميداني"
+     },
+     {
+      "minute": "57'",
+      "min": 57.0,
+      "type": "goal",
+      "team": "برايتون",
+      "player": "تشارالامبوس كوستولاس",
+      "detail": "0-3 · هدف ميداني"
+     },
+     {
+      "minute": "62'",
+      "min": 62.0,
+      "type": "sub",
+      "team": "فولهام",
+      "player": "جونزالو جارسيا",
+      "detail": null
+     }
+    ]
    },
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming"
+   "score_home": 0,
+   "score_away": 3,
+   "status": "live"
   },
   "7|إيفرتون|سندرلاند": {
    "src": "official",
@@ -314,17 +420,74 @@
    "commentator": "محمد بركات",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": 63.0,
     "score": {
-     "null": -1
+     "null": 1
     },
-    "events": []
+    "events": [
+     {
+      "minute": "31'",
+      "min": 31.0,
+      "type": "yellow",
+      "team": "إيفرتون",
+      "player": "جاك جريليش",
+      "detail": null
+     },
+     {
+      "minute": "37'",
+      "min": 37.0,
+      "type": "yellow",
+      "team": "سندرلاند",
+      "player": "نيلسون أنجولو",
+      "detail": null
+     },
+     {
+      "minute": "41'",
+      "min": 41.0,
+      "type": "goal",
+      "team": "سندرلاند",
+      "player": "نيلسون أنجولو",
+      "detail": "0-1 · هدف ميداني"
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "sub",
+      "team": "إيفرتون",
+      "player": "جيك أوبراين",
+      "detail": null
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "sub",
+      "team": "إيفرتون",
+      "player": "تيريك جورج",
+      "detail": null
+     },
+     {
+      "minute": "58'",
+      "min": 58.0,
+      "type": "yellow",
+      "team": "سندرلاند",
+      "player": "تراي هوم",
+      "detail": null
+     },
+     {
+      "minute": "63'",
+      "min": 63.0,
+      "type": "yellow",
+      "team": "إيفرتون",
+      "player": "جيك أوبراين",
+      "detail": null
+     }
+    ]
    },
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming"
+   "score_home": 0,
+   "score_away": 1,
+   "status": "live"
   },
   "7|إبسويتش تاون|برينتفورد": {
    "src": "official",
@@ -342,18 +505,43 @@
    "commentator": "محمد نضال",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": 63.0,
     "score": {
-     "null": -1
+     "null": 0
     },
-    "events": []
+    "events": [
+     {
+      "minute": "3'",
+      "min": 3.0,
+      "type": "yellow",
+      "team": "إبسويتش تاون",
+      "player": "ليف دافيس",
+      "detail": null
+     },
+     {
+      "minute": "59'",
+      "min": 59.0,
+      "type": "sub",
+      "team": "برينتفورد",
+      "player": "كيفن شادي",
+      "detail": null
+     },
+     {
+      "minute": "59'",
+      "min": 59.0,
+      "type": "sub",
+      "team": "برينتفورد",
+      "player": "مامادو سانغاري",
+      "detail": null
+     }
+    ]
    },
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming"
+   "score_home": 0,
+   "score_away": 0,
+   "status": "live"
   }
  },
- "updated": "2026-12-26T14:41:40Z"
+ "updated": "2026-12-26T16:21:41Z"
 }
