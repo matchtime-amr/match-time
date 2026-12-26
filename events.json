@@ -1,1 +1,156 @@
-{"generated":"2026-12-26T04:22:02Z","day":"2026-12-26","src":"365scores.com","api":{"game":"https://webws.365scores.com/web/game/?appTypeId=5&langId=27&timezoneName=Egypt%20Standard%20Time&userCountryId=59&gameId=<gid>","cors":"access-control-allow-origin: *"},"matches":{"7|أستون فيلا|ليدز يونايتد":{"gid":4741941,"comp":null,"home":null,"away":null,"hs":-1,"status":"upcoming","statusText":"لم تبدأ","minute":null,"score":{"null":-1},"events":[],"as":-1,"start":"2026-12-26T14:30:00+02:00"},"7|توتنهام هوتسبر|بورنموث":{"gid":4741932,"comp":null,"home":null,"away":null,"hs":-1,"status":"upcoming","statusText":"لم تبدأ","minute":null,"score":{"null":-1},"events":[],"as":-1,"start":"2026-12-26T17:00:00+02:00"},"7|هال سيتي|ليفربول":{"gid":4741936,"comp":null,"home":null,"away":null,"hs":-1,"status":"upcoming","statusText":"لم تبدأ","minute":null,"score":{"null":-1},"events":[],"as":-1,"start":"2026-12-26T19:30:00+02:00"},"7|نيوكاسل يونايتد|مانشستر سيتي":{"gid":4741933,"comp":null,"home":null,"away":null,"hs":-1,"status":"upcoming","statusText":"لم تبدأ","minute":null,"score":{"null":-1},"events":[],"as":-1,"start":"2026-12-26T22:00:00+02:00"},"7|فولهام|برايتون":{"gid":4741937,"comp":null,"home":null,"away":null,"hs":-1,"status":"upcoming","statusText":"لم تبدأ","minute":null,"score":{"null":-1},"events":[],"as":-1,"start":"2026-12-26T17:00:00+02:00"},"7|إيفرتون|سندرلاند":{"gid":4741938,"comp":null,"home":null,"away":null,"hs":-1,"status":"upcoming","statusText":"لم تبدأ","minute":null,"score":{"null":-1},"events":[],"as":-1,"start":"2026-12-26T17:00:00+02:00"},"7|إبسويتش تاون|برينتفورد":{"gid":4741935,"comp":null,"home":null,"away":null,"hs":-1,"status":"upcoming","statusText":"لم تبدأ","minute":null,"score":{"null":-1},"events":[],"as":-1,"start":"2026-12-26T17:00:00+02:00"}}}
+{
+ "generated": "2026-12-26T13:22:18.797Z",
+ "day": "2026-12-26",
+ "src": "365scores.com",
+ "api": {
+  "game": "https://webws.365scores.com/web/game/?appTypeId=5&langId=27&timezoneName=Egypt%20Standard%20Time&userCountryId=59&gameId=<gid>",
+  "cors": "access-control-allow-origin: *"
+ },
+ "matches": {
+  "7|أستون فيلا|ليدز يونايتد": {
+   "gid": 4741941,
+   "comp": null,
+   "home": null,
+   "away": null,
+   "hs": 2,
+   "status": "live",
+   "statusText": "شوط",
+   "minute": 45.0,
+   "score": {
+    "null": 0
+   },
+   "events": [
+    {
+     "minute": "16'",
+     "min": 16.0,
+     "type": "goal",
+     "team": "أستون فيلا",
+     "player": "نيكولاس جاكسون",
+     "detail": "1-0 · هدف ميداني"
+    },
+    {
+     "minute": "23'",
+     "min": 23.0,
+     "type": "yellow",
+     "team": "ليدز يونايتد",
+     "player": "ملفين بارد",
+     "detail": null
+    },
+    {
+     "minute": "28'",
+     "min": 28.0,
+     "type": "goal",
+     "team": "أستون فيلا",
+     "player": "إيليا جروف",
+     "detail": "2-0 · هدف ذاتي"
+    },
+    {
+     "minute": "31'",
+     "min": 31.0,
+     "type": "yellow",
+     "team": "أستون فيلا",
+     "player": "ماتي كاش",
+     "detail": null
+    }
+   ],
+   "as": 0,
+   "start": "2026-12-26T14:30:00+02:00"
+  },
+  "7|توتنهام هوتسبر|بورنموث": {
+   "gid": 4741932,
+   "comp": null,
+   "home": null,
+   "away": null,
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "null": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-26T17:00:00+02:00"
+  },
+  "7|هال سيتي|ليفربول": {
+   "gid": 4741936,
+   "comp": null,
+   "home": null,
+   "away": null,
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "null": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-26T19:30:00+02:00"
+  },
+  "7|نيوكاسل يونايتد|مانشستر سيتي": {
+   "gid": 4741933,
+   "comp": null,
+   "home": null,
+   "away": null,
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "null": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-26T22:00:00+02:00"
+  },
+  "7|فولهام|برايتون": {
+   "gid": 4741937,
+   "comp": null,
+   "home": null,
+   "away": null,
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "null": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-26T17:00:00+02:00"
+  },
+  "7|إيفرتون|سندرلاند": {
+   "gid": 4741938,
+   "comp": null,
+   "home": null,
+   "away": null,
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "null": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-26T17:00:00+02:00"
+  },
+  "7|إبسويتش تاون|برينتفورد": {
+   "gid": 4741935,
+   "comp": null,
+   "home": null,
+   "away": null,
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "null": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-26T17:00:00+02:00"
+  }
+ }
+}
