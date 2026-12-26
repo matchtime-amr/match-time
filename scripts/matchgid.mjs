@@ -56,7 +56,9 @@ export function linkFixtures({ ar, enById, rows, todayCairo, same, satFor }) {
     for (const k of usable) for (const c of byMatch.get(k).chans) chans.add(c);
     const chs = [...chans].map(n => ({
       n, enc: 'enc', lbl: 'مشفرة · Irdeto', sat: satFor(n),
-      unv: /4K|EN|FR/i.test(n) && !/^beIN SPORTS \d$/.test(n),
+      // 27 Dec (parent): a channel that comes from beIN's official guide is confirmed for the
+      // match, whatever the channel number - what can be uncertain is the tuning data, not the channel.
+      unv: false,
     }));
     const key = `${g.competitionId}|${g.homeCompetitor.name}|${g.awayCompetitor.name}`;
     if (!byKey.has(key)) byKey.set(key, []);
