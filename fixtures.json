@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T19:58:45.077Z",
+ "generated": "2026-12-26T22:15:47.407Z",
  "day": "2026-12-26",
  "fixtures": {
   "7|أستون فيلا|ليدز يونايتد": {
@@ -440,7 +440,7 @@
       "detail": null
      },
      {
-      "minute": "83'",
+      "minute": "82'",
       "min": 82.0,
       "type": "sub",
       "team": "ليفربول",
@@ -524,17 +524,122 @@
    "commentator": "علي سعيد الكعبي",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "finished",
+    "statusText": "انتهت",
+    "minute": 90.0,
     "score": {
-     "null": -1
+     "null": 2
     },
-    "events": []
+    "events": [
+     {
+      "minute": "17'",
+      "min": 17.0,
+      "type": "goal",
+      "team": "مانشستر سيتي",
+      "player": "إيرلينج هالاند",
+      "detail": "0-1 · هدف ميداني"
+     },
+     {
+      "minute": "41'",
+      "min": 41.0,
+      "type": "goal",
+      "team": "نيوكاسل يونايتد",
+      "player": "جاكوب ميرفي",
+      "detail": "1-1 · هدف ميداني"
+     },
+     {
+      "minute": "44'",
+      "min": 44.0,
+      "type": "goal",
+      "team": "مانشستر سيتي",
+      "player": "جيريمي دوكو",
+      "detail": "1-2 · هدف ميداني"
+     },
+     {
+      "minute": "63'",
+      "min": 63.0,
+      "type": "sub",
+      "team": "مانشستر سيتي",
+      "player": "إليمان ندياي",
+      "detail": null
+     },
+     {
+      "minute": "64'",
+      "min": 64.0,
+      "type": "sub",
+      "team": "مانشستر سيتي",
+      "player": "نيكو أوريلي",
+      "detail": null
+     },
+     {
+      "minute": "73'",
+      "min": 72.0,
+      "type": "sub",
+      "team": "نيوكاسل يونايتد",
+      "player": "فابيان شار",
+      "detail": null
+     },
+     {
+      "minute": "73'",
+      "min": 73.0,
+      "type": "sub",
+      "team": "نيوكاسل يونايتد",
+      "player": "جوزيف ويلوك",
+      "detail": null
+     },
+     {
+      "minute": "73'",
+      "min": 73.0,
+      "type": "sub",
+      "team": "نيوكاسل يونايتد",
+      "player": "عمار ديديتش",
+      "detail": null
+     },
+     {
+      "minute": "73'",
+      "min": 73.0,
+      "type": "sub",
+      "team": "نيوكاسل يونايتد",
+      "player": "أنثوني إيلانجا",
+      "detail": null
+     },
+     {
+      "minute": "81'",
+      "min": 81.0,
+      "type": "sub",
+      "team": "مانشستر سيتي",
+      "player": "ريان شرقي",
+      "detail": null
+     },
+     {
+      "minute": "85'",
+      "min": 85.0,
+      "type": "sub",
+      "team": "نيوكاسل يونايتد",
+      "player": "ويليام أوسولا",
+      "detail": null
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "woodwork",
+      "team": "مانشستر سيتي",
+      "player": "ريان شرقي",
+      "detail": null
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "yellow",
+      "team": "مانشستر سيتي",
+      "player": "ريان شرقي",
+      "detail": null
+     }
+    ]
    },
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming"
+   "score_home": 1,
+   "score_away": 2,
+   "status": "finished"
   },
   "7|فولهام|برايتون": {
    "src": "official",
@@ -968,5 +1073,5 @@
    "status": "finished"
   }
  },
- "updated": "2026-12-26T19:58:42Z"
+ "updated": "2026-12-26T22:13:41Z"
 }
