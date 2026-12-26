@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-26T22:15:47.407Z",
- "day": "2026-12-26",
+ "generated": "2026-12-26T22:34:02.763Z",
+ "day": "2026-12-27",
  "fixtures": {
-  "7|أستون فيلا|ليدز يونايتد": {
+  "7|كوفنتري سيتي|تشيلسي": {
    "src": "official",
    "from": "جدول beIN الرسمي",
    "chs": [
@@ -21,308 +21,23 @@
      "unv": true
     }
    ],
-   "gid": 4741941,
-   "commentator": "أحمد البلوشي",
+   "gid": 4741940,
+   "commentator": "علي سعيد الكعبي",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "live": {
-    "status": "finished",
-    "statusText": "انتهت",
-    "minute": 90.0,
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
     "score": {
-     "null": 0
+     "null": -1
     },
-    "events": [
-     {
-      "minute": "16'",
-      "min": 16.0,
-      "type": "goal",
-      "team": "أستون فيلا",
-      "player": "نيكولاس جاكسون",
-      "detail": "1-0 · هدف ميداني"
-     },
-     {
-      "minute": "23'",
-      "min": 23.0,
-      "type": "yellow",
-      "team": "ليدز يونايتد",
-      "player": "ملفين بارد",
-      "detail": null
-     },
-     {
-      "minute": "28'",
-      "min": 28.0,
-      "type": "goal",
-      "team": "أستون فيلا",
-      "player": "إيليا جروف",
-      "detail": "2-0 · هدف ذاتي"
-     },
-     {
-      "minute": "31'",
-      "min": 31.0,
-      "type": "yellow",
-      "team": "أستون فيلا",
-      "player": "ماتي كاش",
-      "detail": null
-     },
-     {
-      "minute": "59'",
-      "min": 59.0,
-      "type": "yellow",
-      "team": "أستون فيلا",
-      "player": "أبوبكر كامارا",
-      "detail": null
-     },
-     {
-      "minute": "62'",
-      "min": 62.0,
-      "type": "sub",
-      "team": "ليدز يونايتد",
-      "player": "دانيال جيمس",
-      "detail": null
-     },
-     {
-      "minute": "62'",
-      "min": 62.0,
-      "type": "sub",
-      "team": "ليدز يونايتد",
-      "player": "نوا أوكافور",
-      "detail": null
-     },
-     {
-      "minute": "66'",
-      "min": 66.0,
-      "type": "sub",
-      "team": "أستون فيلا",
-      "player": "آرون وان بيساكا",
-      "detail": null
-     },
-     {
-      "minute": "66'",
-      "min": 66.0,
-      "type": "sub",
-      "team": "أستون فيلا",
-      "player": "إبراهيم مباي",
-      "detail": null
-     },
-     {
-      "minute": "74'",
-      "min": 74.0,
-      "type": "sub",
-      "team": "ليدز يونايتد",
-      "player": "لوكاس نميتشا",
-      "detail": null
-     },
-     {
-      "minute": "75'",
-      "min": 75.0,
-      "type": "yellow",
-      "team": "أستون فيلا",
-      "player": "روس باركلي",
-      "detail": null
-     },
-     {
-      "minute": "77'",
-      "min": 77.0,
-      "type": "sub",
-      "team": "أستون فيلا",
-      "player": "براين مادجو",
-      "detail": null
-     },
-     {
-      "minute": "78'",
-      "min": 78.0,
-      "type": "yellow",
-      "team": "ليدز يونايتد",
-      "player": "نوا أوكافور",
-      "detail": null
-     },
-     {
-      "minute": "90'",
-      "min": 90.0,
-      "type": "sub",
-      "team": "أستون فيلا",
-      "player": "ماتيو روجيري",
-      "detail": null
-     },
-     {
-      "minute": "90'",
-      "min": 90.0,
-      "type": "sub",
-      "team": "أستون فيلا",
-      "player": "جورج هيمينغز",
-      "detail": null
-     }
-    ]
+    "events": []
    },
-   "score_home": 2,
-   "score_away": 0,
-   "status": "finished"
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming"
   },
-  "7|توتنهام هوتسبر|بورنموث": {
-   "src": "official",
-   "from": "جدول beIN الرسمي",
-   "chs": [
-    {
-     "n": "beIN SPORTS 1",
-     "enc": "enc",
-     "lbl": "مشفرة · Irdeto",
-     "sat": "يوتلسات 8 غرب · 11013 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
-     "unv": false
-    },
-    {
-     "n": "beIN SPORTS EN 1",
-     "enc": "enc",
-     "lbl": "مشفرة · Irdeto",
-     "sat": "سهيل سات 26 شرق · 10850 رأسي · 27500 · 2/3",
-     "unv": true
-    }
-   ],
-   "gid": 4741932,
-   "commentator": "محمد المبروكي",
-   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
-   "live": {
-    "status": "finished",
-    "statusText": "انتهت",
-    "minute": 90.0,
-    "score": {
-     "null": 0
-    },
-    "events": [
-     {
-      "minute": "12'",
-      "min": 12.0,
-      "type": "goal",
-      "team": "توتنهام هوتسبر",
-      "player": "جيمس ماديسون",
-      "detail": "1-0 · هدف ميداني"
-     },
-     {
-      "minute": "35'",
-      "min": 35.0,
-      "type": "yellow",
-      "team": "توتنهام هوتسبر",
-      "player": "ساندرو تونالي",
-      "detail": null
-     },
-     {
-      "minute": "61'",
-      "min": 61.0,
-      "type": "yellow",
-      "team": "بورنموث",
-      "player": "أدريان تروفيرت",
-      "detail": null
-     },
-     {
-      "minute": "62'",
-      "min": 62.0,
-      "type": "sub",
-      "team": "بورنموث",
-      "player": "أمين عدلي",
-      "detail": null
-     },
-     {
-      "minute": "63'",
-      "min": 63.0,
-      "type": "sub",
-      "team": "بورنموث",
-      "player": "فرانشيسكو إيفانيلسون",
-      "detail": null
-     },
-     {
-      "minute": "74'",
-      "min": 74.0,
-      "type": "sub",
-      "team": "توتنهام هوتسبر",
-      "player": "ماتياس تيل",
-      "detail": null
-     },
-     {
-      "minute": "74'",
-      "min": 74.0,
-      "type": "sub",
-      "team": "توتنهام هوتسبر",
-      "player": "لوكاس بيرغفال",
-      "detail": null
-     },
-     {
-      "minute": "77'",
-      "min": 77.0,
-      "type": "yellow",
-      "team": "بورنموث",
-      "player": "أمين عدلي",
-      "detail": null
-     },
-     {
-      "minute": "81'",
-      "min": 81.0,
-      "type": "sub",
-      "team": "توتنهام هوتسبر",
-      "player": "ديجان كولوسيفسكي",
-      "detail": null
-     },
-     {
-      "minute": "81'",
-      "min": 81.0,
-      "type": "sub",
-      "team": "بورنموث",
-      "player": "ريان كريستي",
-      "detail": null
-     },
-     {
-      "minute": "81'",
-      "min": 81.0,
-      "type": "sub",
-      "team": "بورنموث",
-      "player": "خوليو سولير",
-      "detail": null
-     },
-     {
-      "minute": "83'",
-      "min": 83.0,
-      "type": "yellow",
-      "team": "توتنهام هوتسبر",
-      "player": "بيدرو بورو",
-      "detail": null
-     },
-     {
-      "minute": "86'",
-      "min": 86.0,
-      "type": "sub",
-      "team": "بورنموث",
-      "player": "ألفارو رودريجيز",
-      "detail": null
-     },
-     {
-      "minute": "90'",
-      "min": 90.0,
-      "type": "sub",
-      "team": "توتنهام هوتسبر",
-      "player": "كونور غالاغير",
-      "detail": null
-     },
-     {
-      "minute": "90'",
-      "min": 90.0,
-      "type": "sub",
-      "team": "توتنهام هوتسبر",
-      "player": "آرشي غراي",
-      "detail": null
-     },
-     {
-      "minute": "90'",
-      "min": 90.0,
-      "type": "woodwork",
-      "team": "توتنهام هوتسبر",
-      "player": "دومينيك سولانكي",
-      "detail": null
-     }
-    ]
-   },
-   "score_home": 1,
-   "score_away": 0,
-   "status": "finished"
-  },
-  "7|هال سيتي|ليفربول": {
+  "7|مانشستر يونايتد|نوتنجهام فورست": {
    "src": "official",
    "from": "جدول beIN الرسمي",
    "chs": [
@@ -348,160 +63,23 @@
      "unv": true
     }
    ],
-   "gid": 4741936,
+   "gid": 4741934,
    "commentator": "عامر الخوذيري",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "live": {
-    "status": "finished",
-    "statusText": "انتهت",
-    "minute": 90.0,
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
     "score": {
-     "null": 1
+     "null": -1
     },
-    "events": [
-     {
-      "minute": "24'",
-      "min": 24.0,
-      "type": "woodwork",
-      "team": "هال سيتي",
-      "player": "لوكاس جورنا دوث",
-      "detail": null
-     },
-     {
-      "minute": "38'",
-      "min": 38.0,
-      "type": "yellow",
-      "team": "هال سيتي",
-      "player": "بروك نورتن كافي",
-      "detail": null
-     },
-     {
-      "minute": "39'",
-      "min": 39.0,
-      "type": "woodwork",
-      "team": "ليفربول",
-      "player": "أليكسندر إيزاك",
-      "detail": null
-     },
-     {
-      "minute": "45'",
-      "min": 45.0,
-      "type": "goal",
-      "team": "ليفربول",
-      "player": "اليكسيس ماك اليستر",
-      "detail": "0-1 · هدف ميداني"
-     },
-     {
-      "minute": "54'",
-      "min": 54.0,
-      "type": "sub",
-      "team": "هال سيتي",
-      "player": "بي. ماكناير",
-      "detail": null
-     },
-     {
-      "minute": "60'",
-      "min": 60.0,
-      "type": "goal",
-      "team": "هال سيتي",
-      "player": "جون إيغان",
-      "detail": "1-1 · هدف ميداني"
-     },
-     {
-      "minute": "71'",
-      "min": 71.0,
-      "type": "sub",
-      "team": "ليفربول",
-      "player": "فلوريان فيرتز",
-      "detail": null
-     },
-     {
-      "minute": "72'",
-      "min": 72.0,
-      "type": "sub",
-      "team": "هال سيتي",
-      "player": "محمد علي شو",
-      "detail": null
-     },
-     {
-      "minute": "72'",
-      "min": 72.0,
-      "type": "sub",
-      "team": "هال سيتي",
-      "player": "ينس هيرتو دال",
-      "detail": null
-     },
-     {
-      "minute": "77'",
-      "min": 77.0,
-      "type": "yellow",
-      "team": "هال سيتي",
-      "player": "ريغان سلاتر",
-      "detail": null
-     },
-     {
-      "minute": "82'",
-      "min": 82.0,
-      "type": "sub",
-      "team": "ليفربول",
-      "player": "فيدريكو كييزا\t",
-      "detail": null
-     },
-     {
-      "minute": "82'",
-      "min": 82.0,
-      "type": "yellow",
-      "team": "ليفربول",
-      "player": "ميلوس كيركيز",
-      "detail": null
-     },
-     {
-      "minute": "83'",
-      "min": 83.0,
-      "type": "sub",
-      "team": "ليفربول",
-      "player": "كوستاس تسيميكاس",
-      "detail": null
-     },
-     {
-      "minute": "87'",
-      "min": 87.0,
-      "type": "sub",
-      "team": "هال سيتي",
-      "player": "جو غيلهاردت",
-      "detail": null
-     },
-     {
-      "minute": "87'",
-      "min": 87.0,
-      "type": "sub",
-      "team": "هال سيتي",
-      "player": "كريستوس موزاكيتيس",
-      "detail": null
-     },
-     {
-      "minute": "89'",
-      "min": 89.0,
-      "type": "sub",
-      "team": "ليفربول",
-      "player": "لويس كوماس",
-      "detail": null
-     },
-     {
-      "minute": "90'",
-      "min": 90.0,
-      "type": "yellow",
-      "team": "هال سيتي",
-      "player": "لوكاس جورنا دوث",
-      "detail": null
-     }
-    ]
+    "events": []
    },
-   "score_home": 1,
-   "score_away": 1,
-   "status": "finished"
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming"
   },
-  "7|نيوكاسل يونايتد|مانشستر سيتي": {
+  "7|كريستال بالاس|أرسنال": {
    "src": "official",
    "from": "جدول beIN الرسمي",
    "chs": [
@@ -513,6 +91,13 @@
      "unv": false
     },
     {
+     "n": "beIN 4K",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 12604 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 11310 أفقي · 27500 · 2/3",
+     "unv": true
+    },
+    {
      "n": "beIN SPORTS EN 1",
      "enc": "enc",
      "lbl": "مشفرة · Irdeto",
@@ -520,558 +105,86 @@
      "unv": true
     }
    ],
-   "gid": 4741933,
-   "commentator": "علي سعيد الكعبي",
+   "gid": 4741939,
+   "commentator": "حسن العيدروس",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "live": {
-    "status": "finished",
-    "statusText": "انتهت",
-    "minute": 90.0,
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
     "score": {
-     "null": 2
+     "null": -1
     },
-    "events": [
-     {
-      "minute": "17'",
-      "min": 17.0,
-      "type": "goal",
-      "team": "مانشستر سيتي",
-      "player": "إيرلينج هالاند",
-      "detail": "0-1 · هدف ميداني"
-     },
-     {
-      "minute": "41'",
-      "min": 41.0,
-      "type": "goal",
-      "team": "نيوكاسل يونايتد",
-      "player": "جاكوب ميرفي",
-      "detail": "1-1 · هدف ميداني"
-     },
-     {
-      "minute": "44'",
-      "min": 44.0,
-      "type": "goal",
-      "team": "مانشستر سيتي",
-      "player": "جيريمي دوكو",
-      "detail": "1-2 · هدف ميداني"
-     },
-     {
-      "minute": "63'",
-      "min": 63.0,
-      "type": "sub",
-      "team": "مانشستر سيتي",
-      "player": "إليمان ندياي",
-      "detail": null
-     },
-     {
-      "minute": "64'",
-      "min": 64.0,
-      "type": "sub",
-      "team": "مانشستر سيتي",
-      "player": "نيكو أوريلي",
-      "detail": null
-     },
-     {
-      "minute": "73'",
-      "min": 72.0,
-      "type": "sub",
-      "team": "نيوكاسل يونايتد",
-      "player": "فابيان شار",
-      "detail": null
-     },
-     {
-      "minute": "73'",
-      "min": 73.0,
-      "type": "sub",
-      "team": "نيوكاسل يونايتد",
-      "player": "جوزيف ويلوك",
-      "detail": null
-     },
-     {
-      "minute": "73'",
-      "min": 73.0,
-      "type": "sub",
-      "team": "نيوكاسل يونايتد",
-      "player": "عمار ديديتش",
-      "detail": null
-     },
-     {
-      "minute": "73'",
-      "min": 73.0,
-      "type": "sub",
-      "team": "نيوكاسل يونايتد",
-      "player": "أنثوني إيلانجا",
-      "detail": null
-     },
-     {
-      "minute": "81'",
-      "min": 81.0,
-      "type": "sub",
-      "team": "مانشستر سيتي",
-      "player": "ريان شرقي",
-      "detail": null
-     },
-     {
-      "minute": "85'",
-      "min": 85.0,
-      "type": "sub",
-      "team": "نيوكاسل يونايتد",
-      "player": "ويليام أوسولا",
-      "detail": null
-     },
-     {
-      "minute": "90'",
-      "min": 90.0,
-      "type": "woodwork",
-      "team": "مانشستر سيتي",
-      "player": "ريان شرقي",
-      "detail": null
-     },
-     {
-      "minute": "90'",
-      "min": 90.0,
-      "type": "yellow",
-      "team": "مانشستر سيتي",
-      "player": "ريان شرقي",
-      "detail": null
-     }
-    ]
+    "events": []
    },
-   "score_home": 1,
-   "score_away": 2,
-   "status": "finished"
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming"
   },
-  "7|فولهام|برايتون": {
-   "src": "official",
-   "from": "جدول beIN الرسمي",
+  "552|الشرقية إنبي|البنك الاهلي": {
+   "src": "kooora",
+   "from": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "chs": [
     {
-     "n": "beIN SPORTS 2",
-     "enc": "enc",
-     "lbl": "مشفرة · Irdeto",
-     "sat": "يوتلسات 8 غرب · 11013 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "n": "ON Sport Max",
+     "enc": "free",
+     "lbl": null,
+     "sat": "نايل سات 201 · 11977 رأسي · 27500 · 5/6 | نايل سات 201 · 12015 رأسي · 27500 · 5/6",
      "unv": false
     }
    ],
-   "gid": 4741937,
-   "commentator": "باسم الزير",
+   "commentator": "محمد الكواليني",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "552",
+   "home": "الشرقية إنبي",
+   "away": "البنك الاهلي",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4804932,
    "live": {
-    "status": "finished",
-    "statusText": "انتهت",
-    "minute": 90.0,
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
     "score": {
-     "null": 4
+     "الشرقية إنبي": -1,
+     "البنك الاهلي": -1
     },
-    "events": [
-     {
-      "minute": "6'",
-      "min": 6.0,
-      "type": "goal",
-      "team": "برايتون",
-      "player": "جاك هنشلوود",
-      "detail": "0-1 · هدف ميداني"
-     },
-     {
-      "minute": "33'",
-      "min": 33.0,
-      "type": "yellow",
-      "team": "برايتون",
-      "player": "دييغو غوميس",
-      "detail": null
-     },
-     {
-      "minute": "35'",
-      "min": 35.0,
-      "type": "yellow",
-      "team": "فولهام",
-      "player": "رودريغو مونيز",
-      "detail": null
-     },
-     {
-      "minute": "46'",
-      "min": 46.0,
-      "type": "sub",
-      "team": "فولهام",
-      "player": "توم كيرني",
-      "detail": null
-     },
-     {
-      "minute": "46'",
-      "min": 46.0,
-      "type": "sub",
-      "team": "فولهام",
-      "player": "سيزار بالاسيوس",
-      "detail": null
-     },
-     {
-      "minute": "50'",
-      "min": 50.0,
-      "type": "goal",
-      "team": "برايتون",
-      "player": "جاك هنشلوود",
-      "detail": "0-2 · هدف ميداني"
-     },
-     {
-      "minute": "57'",
-      "min": 57.0,
-      "type": "goal",
-      "team": "برايتون",
-      "player": "تشارالامبوس كوستولاس",
-      "detail": "0-3 · هدف ميداني"
-     },
-     {
-      "minute": "62'",
-      "min": 62.0,
-      "type": "sub",
-      "team": "فولهام",
-      "player": "جونزالو جارسيا",
-      "detail": null
-     },
-     {
-      "minute": "63'",
-      "min": 63.0,
-      "type": "sub",
-      "team": "برايتون",
-      "player": "جوان حجام",
-      "detail": null
-     },
-     {
-      "minute": "70'",
-      "min": 70.0,
-      "type": "yellow",
-      "team": "برايتون",
-      "player": "تشيما أندريس",
-      "detail": null
-     },
-     {
-      "minute": "71'",
-      "min": 71.0,
-      "type": "sub",
-      "team": "برايتون",
-      "player": "كوستينيا",
-      "detail": null
-     },
-     {
-      "minute": "71'",
-      "min": 71.0,
-      "type": "sub",
-      "team": "برايتون",
-      "player": "ياسين عياري",
-      "detail": null
-     },
-     {
-      "minute": "77'",
-      "min": 77.0,
-      "type": "sub",
-      "team": "فولهام",
-      "player": "هوغو لارسون",
-      "detail": null
-     },
-     {
-      "minute": "81'",
-      "min": 81.0,
-      "type": "sub",
-      "team": "برايتون",
-      "player": "ماتس ويفر",
-      "detail": null
-     },
-     {
-      "minute": "81'",
-      "min": 81.0,
-      "type": "sub",
-      "team": "برايتون",
-      "player": "يانكوبا مينته",
-      "detail": null
-     },
-     {
-      "minute": "83'",
-      "min": 83.0,
-      "type": "yellow",
-      "team": "برايتون",
-      "player": "ماتس ويفر",
-      "detail": null
-     },
-     {
-      "minute": "85'",
-      "min": 85.0,
-      "type": "yellow",
-      "team": "فولهام",
-      "player": "جونزالو جارسيا",
-      "detail": null
-     },
-     {
-      "minute": "90'",
-      "min": 90.0,
-      "type": "goal",
-      "team": "برايتون",
-      "player": "ياسين عياري",
-      "detail": "0-4 · هدف ميداني"
-     },
-     {
-      "minute": "90'",
-      "min": 90.0,
-      "type": "yellow",
-      "team": "فولهام",
-      "player": "كالفين باسي",
-      "detail": null
-     }
-    ]
-   },
-   "score_home": 0,
-   "score_away": 4,
-   "status": "finished"
+    "events": []
+   }
   },
-  "7|إيفرتون|سندرلاند": {
-   "src": "official",
-   "from": "جدول beIN الرسمي",
+  "552|بيراميدز|الزمالك": {
+   "src": "kooora",
+   "from": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "chs": [
     {
-     "n": "beIN SPORTS 3",
-     "enc": "enc",
-     "lbl": "مشفرة · Irdeto",
-     "sat": "يوتلسات 8 غرب · 11013 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "n": "ON Sport",
+     "enc": "free",
+     "lbl": null,
+     "sat": "نايل سات 201 · 11977 رأسي · 27500 · 5/6 | نايل سات 201 · 12015 رأسي · 27500 · 5/6",
      "unv": false
     }
    ],
-   "gid": 4741938,
-   "commentator": "محمد بركات",
+   "commentator": "بلال علام",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "552",
+   "home": "بيراميدز",
+   "away": "الزمالك",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4804928,
    "live": {
-    "status": "finished",
-    "statusText": "انتهت",
-    "minute": 90.0,
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
     "score": {
-     "null": 2
+     "بيراميدز": -1,
+     "الزمالك": -1
     },
-    "events": [
-     {
-      "minute": "31'",
-      "min": 31.0,
-      "type": "yellow",
-      "team": "إيفرتون",
-      "player": "جاك جريليش",
-      "detail": null
-     },
-     {
-      "minute": "37'",
-      "min": 37.0,
-      "type": "yellow",
-      "team": "سندرلاند",
-      "player": "نيلسون أنجولو",
-      "detail": null
-     },
-     {
-      "minute": "41'",
-      "min": 41.0,
-      "type": "goal",
-      "team": "سندرلاند",
-      "player": "نيلسون أنجولو",
-      "detail": "0-1 · هدف ميداني"
-     },
-     {
-      "minute": "46'",
-      "min": 46.0,
-      "type": "sub",
-      "team": "إيفرتون",
-      "player": "جيك أوبراين",
-      "detail": null
-     },
-     {
-      "minute": "46'",
-      "min": 46.0,
-      "type": "sub",
-      "team": "إيفرتون",
-      "player": "تيريك جورج",
-      "detail": null
-     },
-     {
-      "minute": "58'",
-      "min": 58.0,
-      "type": "yellow",
-      "team": "سندرلاند",
-      "player": "تراي هوم",
-      "detail": null
-     },
-     {
-      "minute": "62'",
-      "min": 62.0,
-      "type": "yellow",
-      "team": "إيفرتون",
-      "player": "جيك أوبراين",
-      "detail": null
-     },
-     {
-      "minute": "70'",
-      "min": 70.0,
-      "type": "goal",
-      "team": "سندرلاند",
-      "player": "نوح جونيور صديقي",
-      "detail": "0-2 · هدف ميداني"
-     },
-     {
-      "minute": "71'",
-      "min": 71.0,
-      "type": "sub",
-      "team": "سندرلاند",
-      "player": "ويلسون إسيدور",
-      "detail": null
-     },
-     {
-      "minute": "76'",
-      "min": 76.0,
-      "type": "sub",
-      "team": "إيفرتون",
-      "player": "كارلوس ألكاراز",
-      "detail": null
-     },
-     {
-      "minute": "82'",
-      "min": 82.0,
-      "type": "sub",
-      "team": "سندرلاند",
-      "player": "دانييل بالارد",
-      "detail": null
-     },
-     {
-      "minute": "90'",
-      "min": 90.0,
-      "type": "yellow",
-      "team": "إيفرتون",
-      "player": "جيمس تاركوفسكي",
-      "detail": null
-     }
-    ]
-   },
-   "score_home": 0,
-   "score_away": 2,
-   "status": "finished"
-  },
-  "7|إبسويتش تاون|برينتفورد": {
-   "src": "official",
-   "from": "جدول beIN الرسمي",
-   "chs": [
-    {
-     "n": "beIN SPORTS 4",
-     "enc": "enc",
-     "lbl": "مشفرة · Irdeto",
-     "sat": "يوتلسات 8 غرب · 11054 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 11390 رأسي · 27500 · 2/3",
-     "unv": false
-    }
-   ],
-   "gid": 4741935,
-   "commentator": "محمد نضال",
-   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
-   "live": {
-    "status": "finished",
-    "statusText": "انتهت",
-    "minute": 90.0,
-    "score": {
-     "null": 0
-    },
-    "events": [
-     {
-      "minute": "3'",
-      "min": 3.0,
-      "type": "yellow",
-      "team": "إبسويتش تاون",
-      "player": "ليف دافيس",
-      "detail": null
-     },
-     {
-      "minute": "59'",
-      "min": 59.0,
-      "type": "sub",
-      "team": "برينتفورد",
-      "player": "كيفن شادي",
-      "detail": null
-     },
-     {
-      "minute": "59'",
-      "min": 59.0,
-      "type": "sub",
-      "team": "برينتفورد",
-      "player": "مامادو سانغاري",
-      "detail": null
-     },
-     {
-      "minute": "66'",
-      "min": 66.0,
-      "type": "sub",
-      "team": "إبسويتش تاون",
-      "player": "ديازين ماييدا",
-      "detail": null
-     },
-     {
-      "minute": "67'",
-      "min": 67.0,
-      "type": "sub",
-      "team": "إبسويتش تاون",
-      "player": "أكبوم",
-      "detail": null
-     },
-     {
-      "minute": "67'",
-      "min": 67.0,
-      "type": "sub",
-      "team": "إبسويتش تاون",
-      "player": "خوليو إنسيسو",
-      "detail": null
-     },
-     {
-      "minute": "72'",
-      "min": 72.0,
-      "type": "sub",
-      "team": "برينتفورد",
-      "player": "ماثياس ينسين",
-      "detail": null
-     },
-     {
-      "minute": "72'",
-      "min": 72.0,
-      "type": "sub",
-      "team": "برينتفورد",
-      "player": "الحاج مالك ضيوف",
-      "detail": null
-     },
-     {
-      "minute": "78'",
-      "min": 78.0,
-      "type": "sub",
-      "team": "إبسويتش تاون",
-      "player": "جادين فيلوجيني بيداس",
-      "detail": null
-     },
-     {
-      "minute": "87'",
-      "min": 87.0,
-      "type": "sub",
-      "team": "إبسويتش تاون",
-      "player": "جاكوب غريفز",
-      "detail": null
-     },
-     {
-      "minute": "88'",
-      "min": 88.0,
-      "type": "woodwork",
-      "team": "إبسويتش تاون",
-      "player": "عيسى ديوب",
-      "detail": null
-     },
-     {
-      "minute": "89'",
-      "min": 89.0,
-      "type": "sub",
-      "team": "برينتفورد",
-      "player": "جوستافو نونيس",
-      "detail": null
-     }
-    ]
-   },
-   "score_home": 0,
-   "score_away": 0,
-   "status": "finished"
+    "events": []
+   }
   }
  },
- "updated": "2026-12-26T22:13:41Z"
+ "updated": "2026-12-26T22:33:39Z"
 }
