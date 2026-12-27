@@ -7,9 +7,28 @@
 import fs from 'fs';
 const dir = process.argv[2] || '.';
 const rd = f => { try { return JSON.parse(fs.readFileSync(`${dir}/${f}`, 'utf8')); } catch { return null; } };
+const rd2 = p => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return null; } };
 const t = s => { const n = new Date(s || 0).getTime(); return isFinite(n) ? n : 0; };
 const hh = ms => ms ? new Date(ms).toISOString().replace('.000Z', 'Z') : 'never';
 const fx = rd('fixtures.json'), hl = rd('highlights.json');
+
+// Link-count guard (parent, 27 Dec 02:31): a rebuild must never drop a link that was already confirmed.
+// Usage: node scripts/hlcheck.mjs <dir> [previous-highlights.json]
+// If the previous file is given and the new one has fewer linked matches, refuse.
+const prevPath = process.argv[3];
+if (prevPath) {
+  const prev = rd2(prevPath);
+  if (prev) {
+    const count = d => Object.values((d && d.matches) || {}).filter(m => m && (m.highlights_video || m.short_video)).length;
+    const before = count(prev), after = count(hl);
+    console.log('linked matches: previous', before, '-> now', after);
+    if (after < before) {
+      console.error(`FAIL: the rebuild dropped ${before - after} linked match(es) (${before} -> ${after}).`);
+      console.error('      Start the build from the published highlights.json and merge on top of it.');
+      process.exit(1);
+    }
+  }
+}
 
 if (!hl) { console.error('FAIL: highlights.json missing or unreadable — run highlights.mjs before committing'); process.exit(1); }
 const hlGen = t(hl.generated);
