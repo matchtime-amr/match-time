@@ -1,74 +1,72 @@
 #!/usr/bin/env python3
 """hlkeys.py - guarantee a highlights.json key for every match that has finished.
 
-Why (parent, 27 Dec 2026): a match that kicks off after the fixtures build has no key in
-highlights.json at all, so when its official summary appears there is nowhere to put it and the
-card silently keeps no button (Coventry, ENPPI, Man Utd). Every finished match must have a key,
-even an empty one; the highlights pass fills it in later.
+Why (parent, 27 Dec 2026): a match with no key in highlights.json has nowhere to hold its summary,
+so a finished match can sit with no button even when the official summary exists (Coventry, ENPPI,
+Man Utd). Parent, 28 Dec 00:38: the first version only read today's fixtures.json, so matches that
+finished just before the midnight rollover were already gone and never got a key. This version reads
+the 365 games lists directly, for as many days as you pass, and keys every finished game it finds.
 
-Usage: python3 scripts/hlkeys.py <fixtures.json> <highlights.json> <365-games.json>
-  365-games.json = the daily webws.365scores.com/web/games list (English team names + kickoff).
-Prints how many keys it added. Never touches an existing key.
+Usage: python3 scripts/hlkeys.py <highlights.json> <365-games.json> [<365-games.json> ...]
+  365-games.json = webws.365scores.com/web/games?...&langId=1 for the day(s) you want covered
+  (pass today and yesterday; the English names are what the app matches item titles against).
+Existing keys are never touched. Prints what it added.
 """
-import json, sys, datetime
+import json, sys
 
-def load(p):
-    with open(p, encoding='utf-8') as f:
-        return json.load(f)
+FINISHED_TEXT = ('انتهت', 'Ended', 'Finished', 'FT', 'After Penalties', 'After Extra Time')
+
+def is_finished(g):
+    try:
+        if int(g.get('statusGroup')) == 4:
+            return True
+    except (TypeError, ValueError):
+        pass
+    return (g.get('statusText') or '') in FINISHED_TEXT
 
 def main():
-    if len(sys.argv) < 4:
-        print('usage: hlkeys.py <fixtures.json> <highlights.json> <365-games.json>')
+    if len(sys.argv) < 3:
+        print('usage: hlkeys.py <highlights.json> <365-games.json> [<365-games.json> ...]')
         return 2
-    fx = load(sys.argv[1])
-    hl = load(sys.argv[2])
-    games = load(sys.argv[3]).get('games') or []
-    by_gid = {}
-    for g in games:
-        try:
-            by_gid[int(g['id'])] = g
-        except (KeyError, TypeError, ValueError):
-            continue
+    hl_path = sys.argv[1]
+    with open(hl_path, encoding='utf-8') as f:
+        hl = json.load(f)
     matches = hl.setdefault('matches', {})
     added = 0
-    for key, fxr in (fx.get('fixtures') or {}).items():
-        live = fxr.get('live') or {}
-        if live.get('status') != 'finished':
-            continue
-        gid = fxr.get('gid') or live.get('gid')
-        if not gid:
-            print('  skip (no gid):', key)
-            continue
-        gid = int(gid)
-        if str(gid) in matches:
-            continue
-        g = by_gid.get(gid)
-        if not g:
-            print('  skip (not in the 365 list):', gid)
-            continue
-        def score(side):
-            v = (g.get(side) or {}).get('score')
+    seen = set()
+    for path in sys.argv[2:]:
+        with open(path, encoding='utf-8') as f:
+            games = json.load(f).get('games') or []
+        for g in games:
             try:
-                return int(v)
-            except (TypeError, ValueError):
-                return None
-        st = g.get('startTime')
-        try:
-            t = int(datetime.datetime.fromisoformat(st).timestamp() * 1000)
-        except (TypeError, ValueError):
-            t = None
-        matches[str(gid)] = {
-            'he': (g.get('homeCompetitor') or {}).get('name'),
-            'ae': (g.get('awayCompetitor') or {}).get('name'),
-            'hs': score('homeCompetitor'),
-            'as': score('awayCompetitor'),
-            't': t,
-        }
-        added += 1
-        print('  key added:', gid, matches[str(gid)]['he'], '-', matches[str(gid)]['ae'])
-    with open(sys.argv[2], 'w', encoding='utf-8') as f:
+                gid = int(g['id'])
+            except (KeyError, TypeError, ValueError):
+                continue
+            if gid in seen or not is_finished(g):
+                continue
+            seen.add(gid)
+            if str(gid) in matches:
+                continue
+            home = (g.get('homeCompetitor') or {})
+            away = (g.get('awayCompetitor') or {})
+            def score(side):
+                try:
+                    return int(side.get('score'))
+                except (TypeError, ValueError):
+                    return None
+            matches[str(gid)] = {
+                'he': home.get('name'),
+                'ae': away.get('name'),
+                'hs': score(home),
+                'as': score(away),
+                't': g.get('startTime'),
+            }
+            added += 1
+            print('  key added:', gid, matches[str(gid)]['he'], '-', matches[str(gid)]['ae'])
+    with open(hl_path, 'w', encoding='utf-8') as f:
         json.dump(hl, f, ensure_ascii=False, separators=(',', ':'))
-    print('hlkeys: %d key(s) added, %d match keys total' % (added, len(matches)))
+    print('hlkeys: %d key(s) added, %d match keys total, %d finished games scanned'
+          % (added, len(matches), len(seen)))
     return 0
 
 if __name__ == '__main__':
