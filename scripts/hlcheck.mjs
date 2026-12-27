@@ -50,4 +50,26 @@ const day = fx.day;
 const today = new Date().toISOString().slice(0, 10);
 const stale = Object.entries(matches).filter(([, m]) => m && m.t && new Date(m.t).toISOString().slice(0, 10) === day && !m.highlights_video);
 console.log(`fixtures day ${day}${day === today ? ' (today)' : ''} | finished matches without a link in highlights.json: ${stale.length}`);
+
+// Missing-key guard (parent, 27 Dec 22:36): a finished match with no key at all in highlights.json is
+// invisible to the count above, so its summary can never be linked (Coventry, ENPPI, Man Utd on 27 Dec).
+// Warn for every fixture that finished more than 90 minutes ago and has no key: run scripts/hlkeys.py.
+const ninetyMin = 90 * 60 * 1000;
+const noKey = [];
+for (const [k, f] of Object.entries(fx.fixtures || {})) {
+  const live = f && f.live ? f.live : null;
+  if (!live || live.status !== 'finished') continue;
+  const gid = f.gid || live.gid;
+  if (!gid) continue;
+  const kick = t(f.start || live.start);
+  const age = kick ? Date.now() - kick : Infinity;
+  if (age < ninetyMin) continue;
+  if (!matches[String(gid)]) noKey.push(`${gid} ${f.home || ''} - ${f.away || ''}`.trim());
+}
+if (noKey.length) {
+  console.warn(`WARN: ${noKey.length} finished match(es) have no key in highlights.json — run scripts/hlkeys.py before publishing:`);
+  for (const n of noKey) console.warn('  ', n);
+} else {
+  console.log('key guard: every finished match has a key in highlights.json');
+}
 console.log('OK: fixtures and highlights are from the same cycle');
