@@ -12,7 +12,7 @@ Usage: python3 scripts/hlkeys.py <highlights.json> <365-games.json> [<365-games.
   (pass today and yesterday; the English names are what the app matches item titles against).
 Existing keys are never touched. Prints what it added.
 """
-import json, sys
+import json, sys, datetime
 
 FINISHED_TEXT = ('انتهت', 'Ended', 'Finished', 'FT', 'After Penalties', 'After Extra Time')
 
@@ -54,12 +54,16 @@ def main():
                     return int(side.get('score'))
                 except (TypeError, ValueError):
                     return None
+            try:
+                t_ms = int(datetime.datetime.fromisoformat(g.get('startTime')).timestamp() * 1000)
+            except (TypeError, ValueError):
+                t_ms = None
             matches[str(gid)] = {
                 'he': home.get('name'),
                 'ae': away.get('name'),
                 'hs': score(home),
                 'as': score(away),
-                't': g.get('startTime'),
+                't': t_ms,
             }
             added += 1
             print('  key added:', gid, matches[str(gid)]['he'], '-', matches[str(gid)]['ae'])
