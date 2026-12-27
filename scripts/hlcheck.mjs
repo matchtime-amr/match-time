@@ -67,8 +67,11 @@ for (const [k, f] of Object.entries(fx.fixtures || {})) {
   if (!matches[String(gid)]) noKey.push(`${gid} ${f.home || ''} - ${f.away || ''}`.trim());
 }
 if (noKey.length) {
-  console.warn(`WARN: ${noKey.length} finished match(es) have no key in highlights.json — run scripts/hlkeys.py before publishing:`);
-  for (const n of noKey) console.warn('  ', n);
+  // Parent, 28 Dec 00:38: a warning is not enough - block the publish until hlkeys has run.
+  console.error(`FAIL: ${noKey.length} finished match(es) have no key in highlights.json.`);
+  for (const n of noKey) console.error('  ', n);
+  console.error('      Run scripts/hlkeys.py on today and yesterday 365 lists, then rebuild the highlights.');
+  process.exit(1);
 } else {
   console.log('key guard: every finished match has a key in highlights.json');
 }
