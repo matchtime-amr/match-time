@@ -1,570 +1,79 @@
 {
- "generated": "2026-12-27T19:21:53.240Z",
- "day": "2026-12-27",
+ "generated": "2026-12-27T22:15:02.269Z",
+ "day": "2026-12-28",
  "src": "365scores.com",
  "api": {
   "game": "https://webws.365scores.com/web/game/?appTypeId=5&langId=27&timezoneName=Egypt%20Standard%20Time&userCountryId=59&gameId=<gid>",
   "cors": "access-control-allow-origin: *"
  },
  "matches": {
-  "7|كوفنتري سيتي|تشيلسي": {
-   "gid": 4741940,
-   "comp": null,
-   "home": null,
-   "away": null,
-   "hs": 1,
-   "status": "finished",
-   "statusText": "انتهت",
-   "minute": 90.0,
-   "score": {
-    "null": 3
-   },
-   "events": [
-    {
-     "minute": "7'",
-     "min": 7.0,
-     "type": "goal",
-     "team": "تشيلسي",
-     "player": "جواو بيدرو",
-     "detail": "0-1 · هدف ميداني"
-    },
-    {
-     "minute": "50'",
-     "min": 50.0,
-     "type": "yellow",
-     "team": "تشيلسي",
-     "player": "مالو جوستو",
-     "detail": null
-    },
-    {
-     "minute": "56'",
-     "min": 56.0,
-     "type": "goal",
-     "team": "تشيلسي",
-     "player": "جواو بيدرو",
-     "detail": "0-2 · هدف ميداني"
-    },
-    {
-     "minute": "57'",
-     "min": 57.0,
-     "type": "sub",
-     "team": "كوفنتري سيتي",
-     "player": "براندون توماس أسانتي",
-     "detail": null
-    },
-    {
-     "minute": "62'",
-     "min": 62.0,
-     "type": "goal",
-     "team": "تشيلسي",
-     "player": "جواو بيدرو",
-     "detail": "0-3 · هدف ميداني"
-    },
-    {
-     "minute": "66'",
-     "min": 66.0,
-     "type": "sub",
-     "team": "تشيلسي",
-     "player": "داني ويلبيك",
-     "detail": null
-    },
-    {
-     "minute": "74'",
-     "min": 74.0,
-     "type": "sub",
-     "team": "كوفنتري سيتي",
-     "player": "جاي داسيلفا",
-     "detail": null
-    },
-    {
-     "minute": "74'",
-     "min": 74.0,
-     "type": "sub",
-     "team": "كوفنتري سيتي",
-     "player": "كالب ييرينكي",
-     "detail": null
-    },
-    {
-     "minute": "75'",
-     "min": 75.0,
-     "type": "sub",
-     "team": "كوفنتري سيتي",
-     "player": "إفرون ماسون-كلارك",
-     "detail": null
-    },
-    {
-     "minute": "75'",
-     "min": 75.0,
-     "type": "sub",
-     "team": "تشيلسي",
-     "player": "ويسلى فوفانا",
-     "detail": null
-    },
-    {
-     "minute": "75'",
-     "min": 75.0,
-     "type": "sub",
-     "team": "تشيلسي",
-     "player": "روميو لافيا",
-     "detail": null
-    },
-    {
-     "minute": "76'",
-     "min": 76.0,
-     "type": "goal",
-     "team": "كوفنتري سيتي",
-     "player": "إفرون ماسون-كلارك",
-     "detail": "1-3 · هدف ميداني"
-    },
-    {
-     "minute": "81'",
-     "min": 81.0,
-     "type": "yellow",
-     "team": "تشيلسي",
-     "player": "ماكسينس لكروا",
-     "detail": null
-    },
-    {
-     "minute": "82'",
-     "min": 82.0,
-     "type": "yellow",
-     "team": "كوفنتري سيتي",
-     "player": "جوستافو هامر",
-     "detail": null
-    },
-    {
-     "minute": "90'",
-     "min": 90.0,
-     "type": "yellow",
-     "team": "تشيلسي",
-     "player": "روميو لافيا",
-     "detail": null
-    },
-    {
-     "minute": "90'",
-     "min": 90.0,
-     "type": "sub",
-     "team": "تشيلسي",
-     "player": "فالنتين باركو",
-     "detail": null
-    },
-    {
-     "minute": "90'",
-     "min": 90.0,
-     "type": "sub",
-     "team": "تشيلسي",
-     "player": "جيوفاني كويندا",
-     "detail": null
-    },
-    {
-     "minute": "90'",
-     "min": 90.0,
-     "type": "yellow",
-     "team": "كوفنتري سيتي",
-     "player": "كالب ييرينكي",
-     "detail": null
-    }
-   ],
-   "as": 3,
-   "start": "2026-12-27T16:00:00+02:00"
-  },
-  "7|مانشستر يونايتد|نوتنجهام فورست": {
-   "gid": 4741934,
-   "comp": null,
-   "home": null,
-   "away": null,
-   "hs": 2,
-   "status": "finished",
-   "statusText": "انتهت",
-   "minute": 90.0,
-   "score": {
-    "null": 0
-   },
-   "events": [
-    {
-     "minute": "28'",
-     "min": 28.0,
-     "type": "yellow",
-     "team": "مانشستر يونايتد",
-     "player": "برونو فيرنانديز",
-     "detail": null
-    },
-    {
-     "minute": "37'",
-     "min": 37.0,
-     "type": "goal",
-     "team": "مانشستر يونايتد",
-     "player": null,
-     "detail": "1-0 · Var"
-    },
-    {
-     "minute": "46'",
-     "min": 46.0,
-     "type": "sub",
-     "team": "نوتنجهام فورست",
-     "player": "نِكو ويليامز",
-     "detail": null
-    },
-    {
-     "minute": "47'",
-     "min": 47.0,
-     "type": "goal",
-     "team": "مانشستر يونايتد",
-     "player": "يوري تيليمانس",
-     "detail": "2-0 · هدف ميداني"
-    },
-    {
-     "minute": "49'",
-     "min": 49.0,
-     "type": "yellow",
-     "team": "نوتنجهام فورست",
-     "player": "ليام ديلاب",
-     "detail": null
-    },
-    {
-     "minute": "51'",
-     "min": 51.0,
-     "type": "goal",
-     "team": "مانشستر يونايتد",
-     "player": "ماركوس راشفورد",
-     "detail": "3-0 · هدف ميداني"
-    },
-    {
-     "minute": "54'",
-     "min": 54.0,
-     "type": "yellow",
-     "team": "نوتنجهام فورست",
-     "player": "عثمان ديوماندي",
-     "detail": null
-    },
-    {
-     "minute": "54'",
-     "min": 54.0,
-     "type": "yellow",
-     "team": "مانشستر يونايتد",
-     "player": "هاري ماجواير",
-     "detail": null
-    },
-    {
-     "minute": "65'",
-     "min": 65.0,
-     "type": "sub",
-     "team": "نوتنجهام فورست",
-     "player": "إيجور جيسوس",
-     "detail": null
-    },
-    {
-     "minute": "66'",
-     "min": 66.0,
-     "type": "sub",
-     "team": "نوتنجهام فورست",
-     "player": "نيكولا ميلنكوفيتش",
-     "detail": null
-    },
-    {
-     "minute": "66'",
-     "min": 66.0,
-     "type": "sub",
-     "team": "نوتنجهام فورست",
-     "player": "جيمس ماكاتي",
-     "detail": null
-    },
-    {
-     "minute": "69'",
-     "min": 69.0,
-     "type": "sub",
-     "team": "مانشستر يونايتد",
-     "player": "ديوجو دالوت",
-     "detail": null
-    },
-    {
-     "minute": "78'",
-     "min": 78.0,
-     "type": "sub",
-     "team": "مانشستر يونايتد",
-     "player": "أيدين هيفين",
-     "detail": null
-    },
-    {
-     "minute": "79'",
-     "min": 79.0,
-     "type": "sub",
-     "team": "مانشستر يونايتد",
-     "player": "أندريه سانتوس",
-     "detail": null
-    },
-    {
-     "minute": "88'",
-     "min": 88.0,
-     "type": "sub",
-     "team": "مانشستر يونايتد",
-     "player": "جوشوا زيركزي",
-     "detail": null
-    },
-    {
-     "minute": "88'",
-     "min": 88.0,
-     "type": "sub",
-     "team": "مانشستر يونايتد",
-     "player": "شيا لاسي",
-     "detail": null
-    }
-   ],
-   "as": 0,
-   "start": "2026-12-27T18:30:00+02:00"
-  },
-  "7|كريستال بالاس|أرسنال": {
-   "gid": 4741939,
-   "comp": null,
-   "home": null,
-   "away": null,
-   "hs": 0,
-   "status": "live",
-   "statusText": "الشوط الأول",
-   "minute": 21.0,
-   "score": {
-    "null": 0
-   },
-   "events": [
-    {
-     "minute": "9'",
-     "min": 9.0,
-     "type": "yellow",
-     "team": "كريستال بالاس",
-     "player": "كريس ريتشاردز",
-     "detail": null
-    }
-   ],
-   "as": 0,
-   "start": "2026-12-27T21:00:00+02:00"
-  },
-  "552|الشرقية إنبي|البنك الاهلي": {
-   "gid": 4804932,
+  "552|الجونة|غزل المحلة": {
+   "gid": 4804933,
    "comp": "552",
-   "home": "الشرقية إنبي",
-   "away": "البنك الاهلي",
-   "hs": 1,
-   "status": "finished",
-   "statusText": "انتهت",
-   "minute": 90.0,
+   "home": "الجونة",
+   "away": "غزل المحلة",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
    "score": {
-    "الشرقية إنبي": 1,
-    "البنك الاهلي": 0
+    "الجونة": -1,
+    "غزل المحلة": -1
    },
-   "events": [
-    {
-     "minute": "9'",
-     "min": 9.0,
-     "type": "yellow",
-     "team": "البنك الاهلي",
-     "player": "محمد أشرف بن شرقي",
-     "detail": null
-    },
-    {
-     "minute": "11'",
-     "min": 11.0,
-     "type": "goal",
-     "team": "الشرقية إنبي",
-     "player": "حسام غانم",
-     "detail": "1-0 · هدف ميداني"
-    },
-    {
-     "minute": "29'",
-     "min": 29.0,
-     "type": "yellow",
-     "team": "الشرقية إنبي",
-     "player": "أحمد نادر حواش",
-     "detail": null
-    },
-    {
-     "minute": "30'",
-     "min": 30.0,
-     "type": "sub",
-     "team": "البنك الاهلي",
-     "player": "علي حمدي",
-     "detail": null
-    },
-    {
-     "minute": "37'",
-     "min": 37.0,
-     "type": "red",
-     "team": "الشرقية إنبي",
-     "player": "أحمد نادر حواش",
-     "detail": "Second Yellow Card"
-    },
-    {
-     "minute": "40'",
-     "min": 40.0,
-     "type": "woodwork",
-     "team": "البنك الاهلي",
-     "player": "مودي ناصر",
-     "detail": null
-    },
-    {
-     "minute": "44'",
-     "min": 44.0,
-     "type": "yellow",
-     "team": "الشرقية إنبي",
-     "player": "محمد بركات",
-     "detail": null
-    },
-    {
-     "minute": "46'",
-     "min": 46.0,
-     "type": "sub",
-     "team": "البنك الاهلي",
-     "player": "احمد ياسر ريان",
-     "detail": null
-    },
-    {
-     "minute": "46'",
-     "min": 46.0,
-     "type": "sub",
-     "team": "البنك الاهلي",
-     "player": "مصطفى شلبي",
-     "detail": null
-    },
-    {
-     "minute": "58'",
-     "min": 58.0,
-     "type": "sub",
-     "team": "البنك الاهلي",
-     "player": "أحمد مدبولى",
-     "detail": null
-    },
-    {
-     "minute": "65'",
-     "min": 65.0,
-     "type": "sub",
-     "team": "البنك الاهلي",
-     "player": "أسامة فيصل",
-     "detail": null
-    },
-    {
-     "minute": "68'",
-     "min": 68.0,
-     "type": "sub",
-     "team": "الشرقية إنبي",
-     "player": "محمود عبدالمنعم كهربا",
-     "detail": null
-    },
-    {
-     "minute": "68'",
-     "min": 68.0,
-     "type": "sub",
-     "team": "الشرقية إنبي",
-     "player": "سيد سعيد",
-     "detail": null
-    },
-    {
-     "minute": "68'",
-     "min": 68.0,
-     "type": "sub",
-     "team": "الشرقية إنبي",
-     "player": "يوسف عبدالواحد",
-     "detail": null
-    },
-    {
-     "minute": "80'",
-     "min": 80.0,
-     "type": "yellow",
-     "team": "البنك الاهلي",
-     "player": "أسامة فيصل",
-     "detail": null
-    },
-    {
-     "minute": "81'",
-     "min": 81.0,
-     "type": "sub",
-     "team": "الشرقية إنبي",
-     "player": "محمد سمير عبد الوهاب",
-     "detail": null
-    },
-    {
-     "minute": "87'",
-     "min": 87.0,
-     "type": "sub",
-     "team": "الشرقية إنبي",
-     "player": "احمد العجوز",
-     "detail": null
-    },
-    {
-     "minute": "90'",
-     "min": 90.0,
-     "type": "yellow",
-     "team": "الشرقية إنبي",
-     "player": "محمود عبدالمنعم كهربا",
-     "detail": null
-    },
-    {
-     "minute": "90'",
-     "min": 90.0,
-     "type": "yellow",
-     "team": "الشرقية إنبي",
-     "player": "احمد كالوشا",
-     "detail": null
-    },
-    {
-     "minute": "90'",
-     "min": 90.0,
-     "type": "yellow",
-     "team": "الشرقية إنبي",
-     "player": "رضا السيد",
-     "detail": null
-    }
-   ],
-   "as": 0,
-   "start": "2026-12-27T17:00:00+02:00"
+   "events": [],
+   "as": -1,
+   "start": "2026-12-28T17:00:00+02:00"
   },
-  "552|بيراميدز|الزمالك": {
-   "gid": 4804928,
+  "552|المقاولون العرب|ابو قير للاسمدة": {
+   "gid": 4804930,
    "comp": "552",
-   "home": "بيراميدز",
-   "away": "الزمالك",
-   "hs": 1,
-   "status": "live",
-   "statusText": "الشوط الثاني",
-   "minute": 57.0,
+   "home": "المقاولون العرب",
+   "away": "ابو قير للاسمدة",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
    "score": {
-    "بيراميدز": 1,
-    "الزمالك": 0
+    "المقاولون العرب": -1,
+    "ابو قير للاسمدة": -1
    },
-   "events": [
-    {
-     "minute": "6'",
-     "min": 6.0,
-     "type": "goal",
-     "team": "بيراميدز",
-     "player": "ناصر ماهر",
-     "detail": "1-0 · ركلة جزاء"
-    },
-    {
-     "minute": "21'",
-     "min": 21.0,
-     "type": "yellow",
-     "team": "الزمالك",
-     "player": "عمر جابر",
-     "detail": null
-    },
-    {
-     "minute": "41'",
-     "min": 41.0,
-     "type": "إضاعة الضّربات الجّزائيّة",
-     "team": "الزمالك",
-     "player": "عدي الدباغ",
-     "detail": null
-    },
-    {
-     "minute": "56'",
-     "min": 56.0,
-     "type": "sub",
-     "team": "بيراميدز",
-     "player": "إياد العسقلاني",
-     "detail": null
-    }
-   ],
-   "as": 0,
-   "start": "2026-12-27T20:00:00+02:00"
+   "events": [],
+   "as": -1,
+   "start": "2026-12-28T17:00:00+02:00"
+  },
+  "552|القناة|منتخب السويس بتروجت": {
+   "gid": 4804926,
+   "comp": "552",
+   "home": "القناة",
+   "away": "منتخب السويس بتروجت",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "القناة": -1,
+    "منتخب السويس بتروجت": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-28T20:00:00+02:00"
+  },
+  "552|الأهلي|الاتحاد السكندري": {
+   "gid": 4804924,
+   "comp": "552",
+   "home": "الأهلي",
+   "away": "الاتحاد السكندري",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "الأهلي": -1,
+    "الاتحاد السكندري": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-28T20:00:00+02:00"
   }
  }
 }
