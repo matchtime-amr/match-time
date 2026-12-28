@@ -1,150 +1,152 @@
 {
- "generated": "2026-12-28T20:42:58Z",
- "day": "2026-12-28",
+ "generated": "2026-12-28T22:10:59Z",
+ "day": "2026-12-29",
  "fixtures": {
-  "552|الجونة|غزل المحلة": {
+  "7|إيفرتون|مانشستر سيتي": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11013 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    },
+    {
+     "n": "beIN 4K",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 12604 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 11310 أفقي · 27500 · 2/3",
+     "unv": false
+    },
+    {
+     "n": "beIN SPORTS EN 1",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "سهيل سات 26 شرق · 10850 رأسي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "gid": 4741928,
+   "commentator": "أحمد البلوشي",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "home": "إيفرتون",
+   "away": "مانشستر سيتي",
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "إيفرتون": -1,
+     "مانشستر سيتي": -1
+    },
+    "events": []
+   },
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming"
+  },
+  "7|توتنهام هوتسبر|برايتون": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 2",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11013 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "gid": 4741922,
+   "commentator": "علي سعيد الكعبي",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "home": "توتنهام هوتسبر",
+   "away": "برايتون",
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "توتنهام هوتسبر": -1,
+     "برايتون": -1
+    },
+    "events": []
+   },
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming"
+  },
+  "7|هال سيتي|ليدز يونايتد": {
+   "src": "official",
+   "from": "جدول beIN الرسمي",
+   "chs": [
+    {
+     "n": "beIN SPORTS 3",
+     "enc": "enc",
+     "lbl": "مشفرة · Irdeto",
+     "sat": "يوتلسات 8 غرب · 11013 أفقي · 27500 · 2/3 | سهيل سات 26 شرق · 10810 أفقي · 27500 · 2/3",
+     "unv": false
+    }
+   ],
+   "gid": 4741926,
+   "commentator": "نوفل باشي",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "home": "هال سيتي",
+   "away": "ليدز يونايتد",
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "هال سيتي": -1,
+     "ليدز يونايتد": -1
+    },
+    "events": []
+   },
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming"
+  },
+  "552|وادي دجلة|بترول اسيوط": {
    "src": "kooora",
    "from": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "chs": [
     {
-     "n": "ON Sport Plus",
+     "n": "ON Sport",
      "enc": "free",
      "lbl": null,
      "sat": "نايل سات 201 · 11977 رأسي · 27500 · 5/6 | نايل سات 201 · 12015 رأسي · 27500 · 5/6",
      "unv": false
     }
    ],
-   "commentator": "طارق حسن",
+   "commentator": "محمد محمود عفيفي",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "552",
-   "home": "الجونة",
-   "away": "غزل المحلة",
-   "score_home": 0,
-   "score_away": 1,
-   "status": "finished",
-   "gid": 4804933,
+   "home": "وادي دجلة",
+   "away": "بترول اسيوط",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4804927,
    "live": {
-    "status": "finished",
-    "statusText": "انتهت",
-    "minute": 90.0,
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
     "score": {
-     "الجونة": 0,
-     "غزل المحلة": 1
+     "وادي دجلة": -1,
+     "بترول اسيوط": -1
     },
-    "events": [
-     {
-      "minute": "37'",
-      "min": 37.0,
-      "type": "goal",
-      "team": "غزل المحلة",
-      "player": "أحمد عتمان",
-      "detail": "0-1 · هدف ميداني"
-     },
-     {
-      "minute": "46'",
-      "min": 46.0,
-      "type": "sub",
-      "team": "الجونة",
-      "player": "رضا صلاح",
-      "detail": null
-     },
-     {
-      "minute": "53'",
-      "min": 53.0,
-      "type": "yellow",
-      "team": "الجونة",
-      "player": "مايكل إيغبيما",
-      "detail": null
-     },
-     {
-      "minute": "62'",
-      "min": 62.0,
-      "type": "yellow",
-      "team": "الجونة",
-      "player": "إسلام أبوسليمة",
-      "detail": null
-     },
-     {
-      "minute": "64'",
-      "min": 64.0,
-      "type": "sub",
-      "team": "الجونة",
-      "player": "علاء شعبان",
-      "detail": null
-     },
-     {
-      "minute": "65'",
-      "min": 65.0,
-      "type": "sub",
-      "team": "غزل المحلة",
-      "player": "يوسف حسن",
-      "detail": null
-     },
-     {
-      "minute": "76'",
-      "min": 76.0,
-      "type": "sub",
-      "team": "غزل المحلة",
-      "player": "أحمد ياسر",
-      "detail": null
-     },
-     {
-      "minute": "76'",
-      "min": 76.0,
-      "type": "sub",
-      "team": "غزل المحلة",
-      "player": "محمد إكباد",
-      "detail": null
-     },
-     {
-      "minute": "86'",
-      "min": 86.0,
-      "type": "yellow",
-      "team": "غزل المحلة",
-      "player": "محمد إكباد",
-      "detail": null
-     },
-     {
-      "minute": "88'",
-      "min": 88.0,
-      "type": "sub",
-      "team": "الجونة",
-      "player": "صلاح زايد",
-      "detail": null
-     },
-     {
-      "minute": "88'",
-      "min": 88.0,
-      "type": "sub",
-      "team": "الجونة",
-      "player": "أوجو صامويل",
-      "detail": null
-     },
-     {
-      "minute": "90'",
-      "min": 90.0,
-      "type": "sub",
-      "team": "غزل المحلة",
-      "player": "محمد أشرف",
-      "detail": null
-     },
-     {
-      "minute": "90'",
-      "min": 90.0,
-      "type": "sub",
-      "team": "غزل المحلة",
-      "player": "أحمد رأفت",
-      "detail": null
-     }
-    ]
+    "events": []
    }
   },
-  "552|المقاولون العرب|ابو قير للاسمدة": {
+  "552|طلائع الجيش|سيراميكا كليوباترا": {
    "src": "kooora",
    "from": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "chs": [
     {
-     "n": "ON Sport",
+     "n": "ON Sport Max",
      "enc": "free",
      "lbl": null,
      "sat": "نايل سات 201 · 11977 رأسي · 27500 · 5/6 | نايل سات 201 · 12015 رأسي · 27500 · 5/6",
@@ -154,306 +156,24 @@
    "commentator": "محمد الغياتي",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "552",
-   "home": "المقاولون العرب",
-   "away": "ابو قير للاسمدة",
-   "score_home": 1,
-   "score_away": 0,
-   "status": "finished",
-   "gid": 4804930,
+   "home": "طلائع الجيش",
+   "away": "سيراميكا كليوباترا",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4804925,
    "live": {
-    "status": "finished",
-    "statusText": "انتهت",
-    "minute": 90.0,
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
     "score": {
-     "المقاولون العرب": 1,
-     "ابو قير للاسمدة": 0
+     "طلائع الجيش": -1,
+     "سيراميكا كليوباترا": -1
     },
-    "events": [
-     {
-      "minute": "4'",
-      "min": 4.0,
-      "type": "yellow",
-      "team": "ابو قير للاسمدة",
-      "player": "محمد أشرف أوشا",
-      "detail": null
-     },
-     {
-      "minute": "42'",
-      "min": 42.0,
-      "type": "yellow",
-      "team": "ابو قير للاسمدة",
-      "player": "علي حسين",
-      "detail": null
-     },
-     {
-      "minute": "46'",
-      "min": 46.0,
-      "type": "sub",
-      "team": "ابو قير للاسمدة",
-      "player": "محمد علاء",
-      "detail": null
-     },
-     {
-      "minute": "48'",
-      "min": 48.0,
-      "type": "red",
-      "team": "ابو قير للاسمدة",
-      "player": "علي حسين",
-      "detail": "Second Yellow Card"
-     },
-     {
-      "minute": "59'",
-      "min": 59.0,
-      "type": "sub",
-      "team": "المقاولون العرب",
-      "player": "أحمد فؤاد",
-      "detail": null
-     },
-     {
-      "minute": "61'",
-      "min": 61.0,
-      "type": "yellow",
-      "team": "المقاولون العرب",
-      "player": "أحمد فؤاد",
-      "detail": null
-     },
-     {
-      "minute": "62'",
-      "min": 62.0,
-      "type": "sub",
-      "team": "ابو قير للاسمدة",
-      "player": "أحمد خالد",
-      "detail": null
-     },
-     {
-      "minute": "67'",
-      "min": 67.0,
-      "type": "yellow",
-      "team": "المقاولون العرب",
-      "player": "شادي حسين",
-      "detail": null
-     },
-     {
-      "minute": "72'",
-      "min": 72.0,
-      "type": "sub",
-      "team": "المقاولون العرب",
-      "player": "محمد سالم",
-      "detail": null
-     },
-     {
-      "minute": "72'",
-      "min": 72.0,
-      "type": "sub",
-      "team": "المقاولون العرب",
-      "player": "جواكيم أوجيرا",
-      "detail": null
-     },
-     {
-      "minute": "77'",
-      "min": 77.0,
-      "type": "yellow",
-      "team": "ابو قير للاسمدة",
-      "player": "هيثم شعبان",
-      "detail": null
-     },
-     {
-      "minute": "78'",
-      "min": 78.0,
-      "type": "goal",
-      "team": "المقاولون العرب",
-      "player": "أحمد مجدي كهربا",
-      "detail": "1-0 · هدف ميداني"
-     },
-     {
-      "minute": "81'",
-      "min": 81.0,
-      "type": "sub",
-      "team": "ابو قير للاسمدة",
-      "player": "زياد فرج",
-      "detail": null
-     },
-     {
-      "minute": "86'",
-      "min": 86.0,
-      "type": "sub",
-      "team": "المقاولون العرب",
-      "player": "دوكو دودو",
-      "detail": null
-     },
-     {
-      "minute": "87'",
-      "min": 87.0,
-      "type": "sub",
-      "team": "المقاولون العرب",
-      "player": "خالد عبدالفتاح",
-      "detail": null
-     },
-     {
-      "minute": "89'",
-      "min": 89.0,
-      "type": "yellow",
-      "team": "المقاولون العرب",
-      "player": "عمر طارق الوحش",
-      "detail": null
-     },
-     {
-      "minute": "90'",
-      "min": 90.0,
-      "type": "sub",
-      "team": "ابو قير للاسمدة",
-      "player": "سيف شيكا",
-      "detail": null
-     }
-    ]
+    "events": []
    }
   },
-  "552|القناة|منتخب السويس بتروجت": {
-   "src": "kooora",
-   "from": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
-   "chs": [
-    {
-     "n": "ON Sport Plus",
-     "enc": "free",
-     "lbl": null,
-     "sat": "نايل سات 201 · 11977 رأسي · 27500 · 5/6 | نايل سات 201 · 12015 رأسي · 27500 · 5/6",
-     "unv": false
-    }
-   ],
-   "commentator": "هشام معمر",
-   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
-   "comp": "552",
-   "home": "القناة",
-   "away": "منتخب السويس بتروجت",
-   "score_home": 0,
-   "score_away": 0,
-   "status": "finished",
-   "gid": 4804926,
-   "live": {
-    "status": "finished",
-    "statusText": "انتهت",
-    "minute": 90.0,
-    "score": {
-     "القناة": 0,
-     "منتخب السويس بتروجت": 0
-    },
-    "events": [
-     {
-      "minute": "14'",
-      "min": 14.0,
-      "type": "goal",
-      "team": "منتخب السويس بتروجت",
-      "player": "احمد ياسين",
-      "detail": "0-1 · Var"
-     },
-     {
-      "minute": "45'",
-      "min": 45.0,
-      "type": "yellow",
-      "team": "منتخب السويس بتروجت",
-      "player": "بدر موسى",
-      "detail": null
-     },
-     {
-      "minute": "46'",
-      "min": 46.0,
-      "type": "sub",
-      "team": "القناة",
-      "player": "أحمد علي عامر",
-      "detail": null
-     },
-     {
-      "minute": "46'",
-      "min": 46.0,
-      "type": "sub",
-      "team": "القناة",
-      "player": "مودي شلاطة",
-      "detail": null
-     },
-     {
-      "minute": "59'",
-      "min": 59.0,
-      "type": "sub",
-      "team": "منتخب السويس بتروجت",
-      "player": "كغاوجيلو سيكجوتا",
-      "detail": null
-     },
-     {
-      "minute": "59'",
-      "min": 59.0,
-      "type": "sub",
-      "team": "منتخب السويس بتروجت",
-      "player": "أبوبكر ليادي",
-      "detail": null
-     },
-     {
-      "minute": "59'",
-      "min": 59.0,
-      "type": "sub",
-      "team": "منتخب السويس بتروجت",
-      "player": "أمادو باه",
-      "detail": null
-     },
-     {
-      "minute": "64'",
-      "min": 64.0,
-      "type": "sub",
-      "team": "القناة",
-      "player": "محمد هلال",
-      "detail": null
-     },
-     {
-      "minute": "70'",
-      "min": 70.0,
-      "type": "yellow",
-      "team": "القناة",
-      "player": "أسامة النجار",
-      "detail": null
-     },
-     {
-      "minute": "71'",
-      "min": 71.0,
-      "type": "woodwork",
-      "team": "منتخب السويس بتروجت",
-      "player": "بدر موسى",
-      "detail": null
-     },
-     {
-      "minute": "73'",
-      "min": 73.0,
-      "type": "sub",
-      "team": "القناة",
-      "player": "محمد دياب",
-      "detail": null
-     },
-     {
-      "minute": "81'",
-      "min": 81.0,
-      "type": "yellow",
-      "team": "القناة",
-      "player": "محمد دياب",
-      "detail": null
-     },
-     {
-      "minute": "82'",
-      "min": 82.0,
-      "type": "sub",
-      "team": "منتخب السويس بتروجت",
-      "player": "سمير محمد",
-      "detail": null
-     },
-     {
-      "minute": "88'",
-      "min": 88.0,
-      "type": "sub",
-      "team": "القناة",
-      "player": "مؤمن راضي",
-      "detail": null
-     }
-    ]
-   }
-  },
-  "552|الأهلي|الاتحاد السكندري": {
+  "552|مودرن سبورت|المصري": {
    "src": "kooora",
    "from": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "chs": [
@@ -465,139 +185,58 @@
      "unv": false
     }
    ],
-   "commentator": "أيمن الكاشف",
+   "commentator": "محمد الشاذلي",
    "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
    "comp": "552",
-   "home": "الأهلي",
-   "away": "الاتحاد السكندري",
-   "score_home": 3,
-   "score_away": 0,
-   "status": "finished",
-   "gid": 4804924,
+   "home": "مودرن سبورت",
+   "away": "المصري",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4804931,
    "live": {
-    "status": "finished",
-    "statusText": "انتهت",
-    "minute": 90.0,
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
     "score": {
-     "الأهلي": 3,
-     "الاتحاد السكندري": 0
+     "مودرن سبورت": -1,
+     "المصري": -1
     },
-    "events": [
-     {
-      "minute": "45'",
-      "min": 45.0,
-      "type": "goal",
-      "team": "الأهلي",
-      "player": "أحمد سيد زيزو",
-      "detail": "1-0 · ركلة جزاء"
-     },
-     {
-      "minute": "45+1'",
-      "min": 46.0,
-      "type": "sub",
-      "team": "الاتحاد السكندري",
-      "player": "سيفيور إيزاك",
-      "detail": null
-     },
-     {
-      "minute": "45+1'",
-      "min": 46.0,
-      "type": "sub",
-      "team": "الاتحاد السكندري",
-      "player": "أنس وائل",
-      "detail": null
-     },
-     {
-      "minute": "55'",
-      "min": 55.0,
-      "type": "goal",
-      "team": "الأهلي",
-      "player": "أحمد سيد زيزو",
-      "detail": "2-0 · هدف ميداني"
-     },
-     {
-      "minute": "63'",
-      "min": 63.0,
-      "type": "sub",
-      "team": "الاتحاد السكندري",
-      "player": "أحمد ناجي",
-      "detail": null
-     },
-     {
-      "minute": "67'",
-      "min": 67.0,
-      "type": "sub",
-      "team": "الأهلي",
-      "player": "طاهر محمد طاهر",
-      "detail": null
-     },
-     {
-      "minute": "67'",
-      "min": 67.0,
-      "type": "sub",
-      "team": "الأهلي",
-      "player": "محمد مجدي أفشة",
-      "detail": null
-     },
-     {
-      "minute": "72'",
-      "min": 72.0,
-      "type": "woodwork",
-      "team": "الأهلي",
-      "player": "طاهر محمد طاهر",
-      "detail": null
-     },
-     {
-      "minute": "73'",
-      "min": 73.0,
-      "type": "sub",
-      "team": "الاتحاد السكندري",
-      "player": "كينيث سيماكولا",
-      "detail": null
-     },
-     {
-      "minute": "73'",
-      "min": 73.0,
-      "type": "sub",
-      "team": "الاتحاد السكندري",
-      "player": "جوزيف أرومالا",
-      "detail": null
-     },
-     {
-      "minute": "74'",
-      "min": 74.0,
-      "type": "sub",
-      "team": "الأهلي",
-      "player": "أحمد نبيل كوكا",
-      "detail": null
-     },
-     {
-      "minute": "83'",
-      "min": 83.0,
-      "type": "sub",
-      "team": "الأهلي",
-      "player": "حسين الشحات",
-      "detail": null
-     },
-     {
-      "minute": "83'",
-      "min": 83.0,
-      "type": "sub",
-      "team": "الأهلي",
-      "player": "سفيان بنجديدة",
-      "detail": null
-     },
-     {
-      "minute": "87'",
-      "min": 87.0,
-      "type": "goal",
-      "team": "الأهلي",
-      "player": "هادي رياض",
-      "detail": "3-0 · هدف ميداني"
-     }
-    ]
+    "events": []
+   }
+  },
+  "552|زد|سموحة": {
+   "src": "kooora",
+   "from": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "chs": [
+    {
+     "n": "ON Sport Max",
+     "enc": "free",
+     "lbl": null,
+     "sat": "نايل سات 201 · 11977 رأسي · 27500 · 5/6 | نايل سات 201 · 12015 رأسي · 27500 · 5/6",
+     "unv": false
+    }
+   ],
+   "commentator": "زياد الدكروري",
+   "commentator_src": "kooora.com — جدول مباريات اليوم (القنوات والمعلقين)",
+   "comp": "552",
+   "home": "زد",
+   "away": "سموحة",
+   "score_home": -1,
+   "score_away": -1,
+   "status": "upcoming",
+   "gid": 4804929,
+   "live": {
+    "status": "upcoming",
+    "statusText": "لم تبدأ",
+    "minute": null,
+    "score": {
+     "زد": -1,
+     "سموحة": -1
+    },
+    "events": []
    }
   }
  },
- "updated": "2026-12-28T20:42:51Z"
+ "updated": "2026-12-28T22:10:25Z"
 }

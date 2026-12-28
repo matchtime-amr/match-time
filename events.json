@@ -1,547 +1,130 @@
 {
- "generated": "2026-12-28T20:42:58Z",
- "day": "2026-12-28",
+ "generated": "2026-12-28T22:10:59Z",
+ "day": "2026-12-29",
  "src": "365scores.com",
  "api": {
   "game": "https://webws.365scores.com/web/game/?appTypeId=5&langId=27&timezoneName=Egypt%20Standard%20Time&userCountryId=59&gameId=<gid>",
   "cors": "access-control-allow-origin: *"
  },
  "matches": {
-  "552|الجونة|غزل المحلة": {
-   "gid": 4804933,
-   "comp": "552",
-   "home": "الجونة",
-   "away": "غزل المحلة",
-   "hs": 0,
-   "status": "finished",
-   "statusText": "انتهت",
-   "minute": 90.0,
+  "7|إيفرتون|مانشستر سيتي": {
+   "gid": 4741928,
+   "comp": null,
+   "home": "إيفرتون",
+   "away": "مانشستر سيتي",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
    "score": {
-    "الجونة": 0,
-    "غزل المحلة": 1
+    "إيفرتون": -1,
+    "مانشستر سيتي": -1
    },
-   "events": [
-    {
-     "minute": "37'",
-     "min": 37.0,
-     "type": "goal",
-     "team": "غزل المحلة",
-     "player": "أحمد عتمان",
-     "detail": "0-1 · هدف ميداني"
-    },
-    {
-     "minute": "46'",
-     "min": 46.0,
-     "type": "sub",
-     "team": "الجونة",
-     "player": "رضا صلاح",
-     "detail": null
-    },
-    {
-     "minute": "53'",
-     "min": 53.0,
-     "type": "yellow",
-     "team": "الجونة",
-     "player": "مايكل إيغبيما",
-     "detail": null
-    },
-    {
-     "minute": "62'",
-     "min": 62.0,
-     "type": "yellow",
-     "team": "الجونة",
-     "player": "إسلام أبوسليمة",
-     "detail": null
-    },
-    {
-     "minute": "64'",
-     "min": 64.0,
-     "type": "sub",
-     "team": "الجونة",
-     "player": "علاء شعبان",
-     "detail": null
-    },
-    {
-     "minute": "65'",
-     "min": 65.0,
-     "type": "sub",
-     "team": "غزل المحلة",
-     "player": "يوسف حسن",
-     "detail": null
-    },
-    {
-     "minute": "76'",
-     "min": 76.0,
-     "type": "sub",
-     "team": "غزل المحلة",
-     "player": "أحمد ياسر",
-     "detail": null
-    },
-    {
-     "minute": "76'",
-     "min": 76.0,
-     "type": "sub",
-     "team": "غزل المحلة",
-     "player": "محمد إكباد",
-     "detail": null
-    },
-    {
-     "minute": "86'",
-     "min": 86.0,
-     "type": "yellow",
-     "team": "غزل المحلة",
-     "player": "محمد إكباد",
-     "detail": null
-    },
-    {
-     "minute": "88'",
-     "min": 88.0,
-     "type": "sub",
-     "team": "الجونة",
-     "player": "صلاح زايد",
-     "detail": null
-    },
-    {
-     "minute": "88'",
-     "min": 88.0,
-     "type": "sub",
-     "team": "الجونة",
-     "player": "أوجو صامويل",
-     "detail": null
-    },
-    {
-     "minute": "90'",
-     "min": 90.0,
-     "type": "sub",
-     "team": "غزل المحلة",
-     "player": "محمد أشرف",
-     "detail": null
-    },
-    {
-     "minute": "90'",
-     "min": 90.0,
-     "type": "sub",
-     "team": "غزل المحلة",
-     "player": "أحمد رأفت",
-     "detail": null
-    }
-   ],
-   "as": 1,
-   "start": "2026-12-28T17:00:00+02:00"
+   "events": [],
+   "as": -1,
+   "start": "2026-12-29T22:15:00+02:00"
   },
-  "552|المقاولون العرب|ابو قير للاسمدة": {
-   "gid": 4804930,
-   "comp": "552",
-   "home": "المقاولون العرب",
-   "away": "ابو قير للاسمدة",
-   "hs": 1,
-   "status": "finished",
-   "statusText": "انتهت",
-   "minute": 90.0,
+  "7|توتنهام هوتسبر|برايتون": {
+   "gid": 4741922,
+   "comp": null,
+   "home": "توتنهام هوتسبر",
+   "away": "برايتون",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
    "score": {
-    "المقاولون العرب": 1,
-    "ابو قير للاسمدة": 0
+    "توتنهام هوتسبر": -1,
+    "برايتون": -1
    },
-   "events": [
-    {
-     "minute": "4'",
-     "min": 4.0,
-     "type": "yellow",
-     "team": "ابو قير للاسمدة",
-     "player": "محمد أشرف أوشا",
-     "detail": null
-    },
-    {
-     "minute": "42'",
-     "min": 42.0,
-     "type": "yellow",
-     "team": "ابو قير للاسمدة",
-     "player": "علي حسين",
-     "detail": null
-    },
-    {
-     "minute": "46'",
-     "min": 46.0,
-     "type": "sub",
-     "team": "ابو قير للاسمدة",
-     "player": "محمد علاء",
-     "detail": null
-    },
-    {
-     "minute": "48'",
-     "min": 48.0,
-     "type": "red",
-     "team": "ابو قير للاسمدة",
-     "player": "علي حسين",
-     "detail": "Second Yellow Card"
-    },
-    {
-     "minute": "59'",
-     "min": 59.0,
-     "type": "sub",
-     "team": "المقاولون العرب",
-     "player": "أحمد فؤاد",
-     "detail": null
-    },
-    {
-     "minute": "61'",
-     "min": 61.0,
-     "type": "yellow",
-     "team": "المقاولون العرب",
-     "player": "أحمد فؤاد",
-     "detail": null
-    },
-    {
-     "minute": "62'",
-     "min": 62.0,
-     "type": "sub",
-     "team": "ابو قير للاسمدة",
-     "player": "أحمد خالد",
-     "detail": null
-    },
-    {
-     "minute": "67'",
-     "min": 67.0,
-     "type": "yellow",
-     "team": "المقاولون العرب",
-     "player": "شادي حسين",
-     "detail": null
-    },
-    {
-     "minute": "72'",
-     "min": 72.0,
-     "type": "sub",
-     "team": "المقاولون العرب",
-     "player": "محمد سالم",
-     "detail": null
-    },
-    {
-     "minute": "72'",
-     "min": 72.0,
-     "type": "sub",
-     "team": "المقاولون العرب",
-     "player": "جواكيم أوجيرا",
-     "detail": null
-    },
-    {
-     "minute": "77'",
-     "min": 77.0,
-     "type": "yellow",
-     "team": "ابو قير للاسمدة",
-     "player": "هيثم شعبان",
-     "detail": null
-    },
-    {
-     "minute": "78'",
-     "min": 78.0,
-     "type": "goal",
-     "team": "المقاولون العرب",
-     "player": "أحمد مجدي كهربا",
-     "detail": "1-0 · هدف ميداني"
-    },
-    {
-     "minute": "81'",
-     "min": 81.0,
-     "type": "sub",
-     "team": "ابو قير للاسمدة",
-     "player": "زياد فرج",
-     "detail": null
-    },
-    {
-     "minute": "86'",
-     "min": 86.0,
-     "type": "sub",
-     "team": "المقاولون العرب",
-     "player": "دوكو دودو",
-     "detail": null
-    },
-    {
-     "minute": "87'",
-     "min": 87.0,
-     "type": "sub",
-     "team": "المقاولون العرب",
-     "player": "خالد عبدالفتاح",
-     "detail": null
-    },
-    {
-     "minute": "89'",
-     "min": 89.0,
-     "type": "yellow",
-     "team": "المقاولون العرب",
-     "player": "عمر طارق الوحش",
-     "detail": null
-    },
-    {
-     "minute": "90'",
-     "min": 90.0,
-     "type": "sub",
-     "team": "ابو قير للاسمدة",
-     "player": "سيف شيكا",
-     "detail": null
-    }
-   ],
-   "as": 0,
-   "start": "2026-12-28T17:00:00+02:00"
+   "events": [],
+   "as": -1,
+   "start": "2026-12-29T21:30:00+02:00"
   },
-  "552|القناة|منتخب السويس بتروجت": {
-   "gid": 4804926,
-   "comp": "552",
-   "home": "القناة",
-   "away": "منتخب السويس بتروجت",
-   "hs": 0,
-   "status": "finished",
-   "statusText": "انتهت",
-   "minute": 90.0,
+  "7|هال سيتي|ليدز يونايتد": {
+   "gid": 4741926,
+   "comp": null,
+   "home": "هال سيتي",
+   "away": "ليدز يونايتد",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
    "score": {
-    "القناة": 0,
-    "منتخب السويس بتروجت": 0
+    "هال سيتي": -1,
+    "ليدز يونايتد": -1
    },
-   "events": [
-    {
-     "minute": "14'",
-     "min": 14.0,
-     "type": "goal",
-     "team": "منتخب السويس بتروجت",
-     "player": "احمد ياسين",
-     "detail": "0-1 · Var"
-    },
-    {
-     "minute": "45'",
-     "min": 45.0,
-     "type": "yellow",
-     "team": "منتخب السويس بتروجت",
-     "player": "بدر موسى",
-     "detail": null
-    },
-    {
-     "minute": "46'",
-     "min": 46.0,
-     "type": "sub",
-     "team": "القناة",
-     "player": "أحمد علي عامر",
-     "detail": null
-    },
-    {
-     "minute": "46'",
-     "min": 46.0,
-     "type": "sub",
-     "team": "القناة",
-     "player": "مودي شلاطة",
-     "detail": null
-    },
-    {
-     "minute": "59'",
-     "min": 59.0,
-     "type": "sub",
-     "team": "منتخب السويس بتروجت",
-     "player": "كغاوجيلو سيكجوتا",
-     "detail": null
-    },
-    {
-     "minute": "59'",
-     "min": 59.0,
-     "type": "sub",
-     "team": "منتخب السويس بتروجت",
-     "player": "أبوبكر ليادي",
-     "detail": null
-    },
-    {
-     "minute": "59'",
-     "min": 59.0,
-     "type": "sub",
-     "team": "منتخب السويس بتروجت",
-     "player": "أمادو باه",
-     "detail": null
-    },
-    {
-     "minute": "64'",
-     "min": 64.0,
-     "type": "sub",
-     "team": "القناة",
-     "player": "محمد هلال",
-     "detail": null
-    },
-    {
-     "minute": "70'",
-     "min": 70.0,
-     "type": "yellow",
-     "team": "القناة",
-     "player": "أسامة النجار",
-     "detail": null
-    },
-    {
-     "minute": "71'",
-     "min": 71.0,
-     "type": "woodwork",
-     "team": "منتخب السويس بتروجت",
-     "player": "بدر موسى",
-     "detail": null
-    },
-    {
-     "minute": "73'",
-     "min": 73.0,
-     "type": "sub",
-     "team": "القناة",
-     "player": "محمد دياب",
-     "detail": null
-    },
-    {
-     "minute": "81'",
-     "min": 81.0,
-     "type": "yellow",
-     "team": "القناة",
-     "player": "محمد دياب",
-     "detail": null
-    },
-    {
-     "minute": "82'",
-     "min": 82.0,
-     "type": "sub",
-     "team": "منتخب السويس بتروجت",
-     "player": "سمير محمد",
-     "detail": null
-    },
-    {
-     "minute": "88'",
-     "min": 88.0,
-     "type": "sub",
-     "team": "القناة",
-     "player": "مؤمن راضي",
-     "detail": null
-    }
-   ],
-   "as": 0,
-   "start": "2026-12-28T20:00:00+02:00"
+   "events": [],
+   "as": -1,
+   "start": "2026-12-29T21:30:00+02:00"
   },
-  "552|الأهلي|الاتحاد السكندري": {
-   "gid": 4804924,
+  "552|وادي دجلة|بترول اسيوط": {
+   "gid": 4804927,
    "comp": "552",
-   "home": "الأهلي",
-   "away": "الاتحاد السكندري",
-   "hs": 3,
-   "status": "finished",
-   "statusText": "انتهت",
-   "minute": 90.0,
+   "home": "وادي دجلة",
+   "away": "بترول اسيوط",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
    "score": {
-    "الأهلي": 3,
-    "الاتحاد السكندري": 0
+    "وادي دجلة": -1,
+    "بترول اسيوط": -1
    },
-   "events": [
-    {
-     "minute": "45'",
-     "min": 45.0,
-     "type": "goal",
-     "team": "الأهلي",
-     "player": "أحمد سيد زيزو",
-     "detail": "1-0 · ركلة جزاء"
-    },
-    {
-     "minute": "45+1'",
-     "min": 46.0,
-     "type": "sub",
-     "team": "الاتحاد السكندري",
-     "player": "سيفيور إيزاك",
-     "detail": null
-    },
-    {
-     "minute": "45+1'",
-     "min": 46.0,
-     "type": "sub",
-     "team": "الاتحاد السكندري",
-     "player": "أنس وائل",
-     "detail": null
-    },
-    {
-     "minute": "55'",
-     "min": 55.0,
-     "type": "goal",
-     "team": "الأهلي",
-     "player": "أحمد سيد زيزو",
-     "detail": "2-0 · هدف ميداني"
-    },
-    {
-     "minute": "63'",
-     "min": 63.0,
-     "type": "sub",
-     "team": "الاتحاد السكندري",
-     "player": "أحمد ناجي",
-     "detail": null
-    },
-    {
-     "minute": "67'",
-     "min": 67.0,
-     "type": "sub",
-     "team": "الأهلي",
-     "player": "طاهر محمد طاهر",
-     "detail": null
-    },
-    {
-     "minute": "67'",
-     "min": 67.0,
-     "type": "sub",
-     "team": "الأهلي",
-     "player": "محمد مجدي أفشة",
-     "detail": null
-    },
-    {
-     "minute": "72'",
-     "min": 72.0,
-     "type": "woodwork",
-     "team": "الأهلي",
-     "player": "طاهر محمد طاهر",
-     "detail": null
-    },
-    {
-     "minute": "73'",
-     "min": 73.0,
-     "type": "sub",
-     "team": "الاتحاد السكندري",
-     "player": "كينيث سيماكولا",
-     "detail": null
-    },
-    {
-     "minute": "73'",
-     "min": 73.0,
-     "type": "sub",
-     "team": "الاتحاد السكندري",
-     "player": "جوزيف أرومالا",
-     "detail": null
-    },
-    {
-     "minute": "74'",
-     "min": 74.0,
-     "type": "sub",
-     "team": "الأهلي",
-     "player": "أحمد نبيل كوكا",
-     "detail": null
-    },
-    {
-     "minute": "83'",
-     "min": 83.0,
-     "type": "sub",
-     "team": "الأهلي",
-     "player": "حسين الشحات",
-     "detail": null
-    },
-    {
-     "minute": "83'",
-     "min": 83.0,
-     "type": "sub",
-     "team": "الأهلي",
-     "player": "سفيان بنجديدة",
-     "detail": null
-    },
-    {
-     "minute": "87'",
-     "min": 87.0,
-     "type": "goal",
-     "team": "الأهلي",
-     "player": "هادي رياض",
-     "detail": "3-0 · هدف ميداني"
-    }
-   ],
-   "as": 0,
-   "start": "2026-12-28T20:00:00+02:00"
+   "events": [],
+   "as": -1,
+   "start": "2026-12-29T17:00:00+02:00"
+  },
+  "552|طلائع الجيش|سيراميكا كليوباترا": {
+   "gid": 4804925,
+   "comp": "552",
+   "home": "طلائع الجيش",
+   "away": "سيراميكا كليوباترا",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "طلائع الجيش": -1,
+    "سيراميكا كليوباترا": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-29T17:00:00+02:00"
+  },
+  "552|مودرن سبورت|المصري": {
+   "gid": 4804931,
+   "comp": "552",
+   "home": "مودرن سبورت",
+   "away": "المصري",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "مودرن سبورت": -1,
+    "المصري": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-29T20:00:00+02:00"
+  },
+  "552|زد|سموحة": {
+   "gid": 4804929,
+   "comp": "552",
+   "home": "زد",
+   "away": "سموحة",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
+   "score": {
+    "زد": -1,
+    "سموحة": -1
+   },
+   "events": [],
+   "as": -1,
+   "start": "2026-12-29T20:00:00+02:00"
   }
  }
 }
