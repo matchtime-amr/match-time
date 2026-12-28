@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T19:28:14Z",
+ "generated": "2026-12-28T20:42:58Z",
  "day": "2026-12-28",
  "fixtures": {
   "552|الجونة|غزل المحلة": {
@@ -253,8 +253,8 @@
       "minute": "77'",
       "min": 77.0,
       "type": "yellow",
-      "team": "المقاولون العرب",
-      "player": "طلعت محرم",
+      "team": "ابو قير للاسمدة",
+      "player": "هيثم شعبان",
       "detail": null
      },
      {
@@ -327,12 +327,12 @@
    "away": "منتخب السويس بتروجت",
    "score_home": 0,
    "score_away": 0,
-   "status": "live",
+   "status": "finished",
    "gid": 4804926,
    "live": {
-    "status": "live",
-    "statusText": "الشوط الثاني",
-    "minute": 64.0,
+    "status": "finished",
+    "statusText": "انتهت",
+    "minute": 90.0,
     "score": {
      "القناة": 0,
      "منتخب السويس بتروجت": 0
@@ -355,7 +355,15 @@
       "detail": null
      },
      {
-      "minute": "45+1'",
+      "minute": "46'",
+      "min": 46.0,
+      "type": "sub",
+      "team": "القناة",
+      "player": "أحمد علي عامر",
+      "detail": null
+     },
+     {
+      "minute": "46'",
       "min": 46.0,
       "type": "sub",
       "team": "القناة",
@@ -363,11 +371,11 @@
       "detail": null
      },
      {
-      "minute": "45+1'",
-      "min": 46.0,
+      "minute": "59'",
+      "min": 59.0,
       "type": "sub",
-      "team": "القناة",
-      "player": "أحمد علي عامر",
+      "team": "منتخب السويس بتروجت",
+      "player": "كغاوجيلو سيكجوتا",
       "detail": null
      },
      {
@@ -387,11 +395,59 @@
       "detail": null
      },
      {
-      "minute": "59'",
-      "min": 59.0,
+      "minute": "64'",
+      "min": 64.0,
+      "type": "sub",
+      "team": "القناة",
+      "player": "محمد هلال",
+      "detail": null
+     },
+     {
+      "minute": "70'",
+      "min": 70.0,
+      "type": "yellow",
+      "team": "القناة",
+      "player": "أسامة النجار",
+      "detail": null
+     },
+     {
+      "minute": "71'",
+      "min": 71.0,
+      "type": "woodwork",
+      "team": "منتخب السويس بتروجت",
+      "player": "بدر موسى",
+      "detail": null
+     },
+     {
+      "minute": "73'",
+      "min": 73.0,
+      "type": "sub",
+      "team": "القناة",
+      "player": "محمد دياب",
+      "detail": null
+     },
+     {
+      "minute": "81'",
+      "min": 81.0,
+      "type": "yellow",
+      "team": "القناة",
+      "player": "محمد دياب",
+      "detail": null
+     },
+     {
+      "minute": "82'",
+      "min": 82.0,
       "type": "sub",
       "team": "منتخب السويس بتروجت",
-      "player": "كغاوجيلو سيكجوتا",
+      "player": "سمير محمد",
+      "detail": null
+     },
+     {
+      "minute": "88'",
+      "min": 88.0,
+      "type": "sub",
+      "team": "القناة",
+      "player": "مؤمن راضي",
       "detail": null
      }
     ]
@@ -414,16 +470,16 @@
    "comp": "552",
    "home": "الأهلي",
    "away": "الاتحاد السكندري",
-   "score_home": 2,
+   "score_home": 3,
    "score_away": 0,
-   "status": "live",
+   "status": "finished",
    "gid": 4804924,
    "live": {
-    "status": "live",
-    "statusText": "الشوط الثاني",
-    "minute": 64.0,
+    "status": "finished",
+    "statusText": "انتهت",
+    "minute": 90.0,
     "score": {
-     "الأهلي": 2,
+     "الأهلي": 3,
      "الاتحاد السكندري": 0
     },
     "events": [
@@ -436,7 +492,7 @@
       "detail": "1-0 · ركلة جزاء"
      },
      {
-      "minute": "46'",
+      "minute": "45+1'",
       "min": 46.0,
       "type": "sub",
       "team": "الاتحاد السكندري",
@@ -444,7 +500,7 @@
       "detail": null
      },
      {
-      "minute": "46'",
+      "minute": "45+1'",
       "min": 46.0,
       "type": "sub",
       "team": "الاتحاد السكندري",
@@ -466,10 +522,82 @@
       "team": "الاتحاد السكندري",
       "player": "أحمد ناجي",
       "detail": null
+     },
+     {
+      "minute": "67'",
+      "min": 67.0,
+      "type": "sub",
+      "team": "الأهلي",
+      "player": "طاهر محمد طاهر",
+      "detail": null
+     },
+     {
+      "minute": "67'",
+      "min": 67.0,
+      "type": "sub",
+      "team": "الأهلي",
+      "player": "محمد مجدي أفشة",
+      "detail": null
+     },
+     {
+      "minute": "72'",
+      "min": 72.0,
+      "type": "woodwork",
+      "team": "الأهلي",
+      "player": "طاهر محمد طاهر",
+      "detail": null
+     },
+     {
+      "minute": "73'",
+      "min": 73.0,
+      "type": "sub",
+      "team": "الاتحاد السكندري",
+      "player": "كينيث سيماكولا",
+      "detail": null
+     },
+     {
+      "minute": "73'",
+      "min": 73.0,
+      "type": "sub",
+      "team": "الاتحاد السكندري",
+      "player": "جوزيف أرومالا",
+      "detail": null
+     },
+     {
+      "minute": "74'",
+      "min": 74.0,
+      "type": "sub",
+      "team": "الأهلي",
+      "player": "أحمد نبيل كوكا",
+      "detail": null
+     },
+     {
+      "minute": "83'",
+      "min": 83.0,
+      "type": "sub",
+      "team": "الأهلي",
+      "player": "حسين الشحات",
+      "detail": null
+     },
+     {
+      "minute": "83'",
+      "min": 83.0,
+      "type": "sub",
+      "team": "الأهلي",
+      "player": "سفيان بنجديدة",
+      "detail": null
+     },
+     {
+      "minute": "87'",
+      "min": 87.0,
+      "type": "goal",
+      "team": "الأهلي",
+      "player": "هادي رياض",
+      "detail": "3-0 · هدف ميداني"
      }
     ]
    }
   }
  },
- "updated": "2026-12-28T19:27:40Z"
+ "updated": "2026-12-28T20:42:51Z"
 }
