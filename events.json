@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T16:26:25.946Z",
+ "generated": "2026-12-28T19:28:14Z",
  "day": "2026-12-28",
  "src": "365scores.com",
  "api": {
@@ -13,9 +13,9 @@
    "home": "الجونة",
    "away": "غزل المحلة",
    "hs": 0,
-   "status": "live",
-   "statusText": "الشوط الثاني",
-   "minute": 64.0,
+   "status": "finished",
+   "statusText": "انتهت",
+   "minute": 90.0,
    "score": {
     "الجونة": 0,
     "غزل المحلة": 1
@@ -30,7 +30,7 @@
      "detail": "0-1 · هدف ميداني"
     },
     {
-     "minute": "45+1'",
+     "minute": "46'",
      "min": 46.0,
      "type": "sub",
      "team": "الجونة",
@@ -52,6 +52,78 @@
      "team": "الجونة",
      "player": "إسلام أبوسليمة",
      "detail": null
+    },
+    {
+     "minute": "64'",
+     "min": 64.0,
+     "type": "sub",
+     "team": "الجونة",
+     "player": "علاء شعبان",
+     "detail": null
+    },
+    {
+     "minute": "65'",
+     "min": 65.0,
+     "type": "sub",
+     "team": "غزل المحلة",
+     "player": "يوسف حسن",
+     "detail": null
+    },
+    {
+     "minute": "76'",
+     "min": 76.0,
+     "type": "sub",
+     "team": "غزل المحلة",
+     "player": "أحمد ياسر",
+     "detail": null
+    },
+    {
+     "minute": "76'",
+     "min": 76.0,
+     "type": "sub",
+     "team": "غزل المحلة",
+     "player": "محمد إكباد",
+     "detail": null
+    },
+    {
+     "minute": "86'",
+     "min": 86.0,
+     "type": "yellow",
+     "team": "غزل المحلة",
+     "player": "محمد إكباد",
+     "detail": null
+    },
+    {
+     "minute": "88'",
+     "min": 88.0,
+     "type": "sub",
+     "team": "الجونة",
+     "player": "صلاح زايد",
+     "detail": null
+    },
+    {
+     "minute": "88'",
+     "min": 88.0,
+     "type": "sub",
+     "team": "الجونة",
+     "player": "أوجو صامويل",
+     "detail": null
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "sub",
+     "team": "غزل المحلة",
+     "player": "محمد أشرف",
+     "detail": null
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "sub",
+     "team": "غزل المحلة",
+     "player": "أحمد رأفت",
+     "detail": null
     }
    ],
    "as": 1,
@@ -62,12 +134,12 @@
    "comp": "552",
    "home": "المقاولون العرب",
    "away": "ابو قير للاسمدة",
-   "hs": 0,
-   "status": "live",
-   "statusText": "الشوط الثاني",
-   "minute": 63.0,
+   "hs": 1,
+   "status": "finished",
+   "statusText": "انتهت",
+   "minute": 90.0,
    "score": {
-    "المقاولون العرب": 0,
+    "المقاولون العرب": 1,
     "ابو قير للاسمدة": 0
    },
    "events": [
@@ -88,7 +160,7 @@
      "detail": null
     },
     {
-     "minute": "45+1'",
+     "minute": "46'",
      "min": 46.0,
      "type": "sub",
      "team": "ابو قير للاسمدة",
@@ -126,6 +198,86 @@
      "team": "ابو قير للاسمدة",
      "player": "أحمد خالد",
      "detail": null
+    },
+    {
+     "minute": "67'",
+     "min": 67.0,
+     "type": "yellow",
+     "team": "المقاولون العرب",
+     "player": "شادي حسين",
+     "detail": null
+    },
+    {
+     "minute": "72'",
+     "min": 72.0,
+     "type": "sub",
+     "team": "المقاولون العرب",
+     "player": "محمد سالم",
+     "detail": null
+    },
+    {
+     "minute": "72'",
+     "min": 72.0,
+     "type": "sub",
+     "team": "المقاولون العرب",
+     "player": "جواكيم أوجيرا",
+     "detail": null
+    },
+    {
+     "minute": "77'",
+     "min": 77.0,
+     "type": "yellow",
+     "team": "المقاولون العرب",
+     "player": "طلعت محرم",
+     "detail": null
+    },
+    {
+     "minute": "78'",
+     "min": 78.0,
+     "type": "goal",
+     "team": "المقاولون العرب",
+     "player": "أحمد مجدي كهربا",
+     "detail": "1-0 · هدف ميداني"
+    },
+    {
+     "minute": "81'",
+     "min": 81.0,
+     "type": "sub",
+     "team": "ابو قير للاسمدة",
+     "player": "زياد فرج",
+     "detail": null
+    },
+    {
+     "minute": "86'",
+     "min": 86.0,
+     "type": "sub",
+     "team": "المقاولون العرب",
+     "player": "دوكو دودو",
+     "detail": null
+    },
+    {
+     "minute": "87'",
+     "min": 87.0,
+     "type": "sub",
+     "team": "المقاولون العرب",
+     "player": "خالد عبدالفتاح",
+     "detail": null
+    },
+    {
+     "minute": "89'",
+     "min": 89.0,
+     "type": "yellow",
+     "team": "المقاولون العرب",
+     "player": "عمر طارق الوحش",
+     "detail": null
+    },
+    {
+     "minute": "90'",
+     "min": 90.0,
+     "type": "sub",
+     "team": "ابو قير للاسمدة",
+     "player": "سيف شيكا",
+     "detail": null
     }
    ],
    "as": 0,
@@ -136,16 +288,73 @@
    "comp": "552",
    "home": "القناة",
    "away": "منتخب السويس بتروجت",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 0,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": 64.0,
    "score": {
-    "القناة": -1,
-    "منتخب السويس بتروجت": -1
+    "القناة": 0,
+    "منتخب السويس بتروجت": 0
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "14'",
+     "min": 14.0,
+     "type": "goal",
+     "team": "منتخب السويس بتروجت",
+     "player": "احمد ياسين",
+     "detail": "0-1 · Var"
+    },
+    {
+     "minute": "45'",
+     "min": 45.0,
+     "type": "yellow",
+     "team": "منتخب السويس بتروجت",
+     "player": "بدر موسى",
+     "detail": null
+    },
+    {
+     "minute": "45+1'",
+     "min": 46.0,
+     "type": "sub",
+     "team": "القناة",
+     "player": "مودي شلاطة",
+     "detail": null
+    },
+    {
+     "minute": "45+1'",
+     "min": 46.0,
+     "type": "sub",
+     "team": "القناة",
+     "player": "أحمد علي عامر",
+     "detail": null
+    },
+    {
+     "minute": "59'",
+     "min": 59.0,
+     "type": "sub",
+     "team": "منتخب السويس بتروجت",
+     "player": "أبوبكر ليادي",
+     "detail": null
+    },
+    {
+     "minute": "59'",
+     "min": 59.0,
+     "type": "sub",
+     "team": "منتخب السويس بتروجت",
+     "player": "أمادو باه",
+     "detail": null
+    },
+    {
+     "minute": "59'",
+     "min": 59.0,
+     "type": "sub",
+     "team": "منتخب السويس بتروجت",
+     "player": "كغاوجيلو سيكجوتا",
+     "detail": null
+    }
+   ],
+   "as": 0,
    "start": "2026-12-28T20:00:00+02:00"
   },
   "552|الأهلي|الاتحاد السكندري": {
@@ -153,16 +362,57 @@
    "comp": "552",
    "home": "الأهلي",
    "away": "الاتحاد السكندري",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 2,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": 64.0,
    "score": {
-    "الأهلي": -1,
-    "الاتحاد السكندري": -1
+    "الأهلي": 2,
+    "الاتحاد السكندري": 0
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "45'",
+     "min": 45.0,
+     "type": "goal",
+     "team": "الأهلي",
+     "player": "أحمد سيد زيزو",
+     "detail": "1-0 · ركلة جزاء"
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "sub",
+     "team": "الاتحاد السكندري",
+     "player": "سيفيور إيزاك",
+     "detail": null
+    },
+    {
+     "minute": "46'",
+     "min": 46.0,
+     "type": "sub",
+     "team": "الاتحاد السكندري",
+     "player": "أنس وائل",
+     "detail": null
+    },
+    {
+     "minute": "55'",
+     "min": 55.0,
+     "type": "goal",
+     "team": "الأهلي",
+     "player": "أحمد سيد زيزو",
+     "detail": "2-0 · هدف ميداني"
+    },
+    {
+     "minute": "63'",
+     "min": 63.0,
+     "type": "sub",
+     "team": "الاتحاد السكندري",
+     "player": "أحمد ناجي",
+     "detail": null
+    }
+   ],
+   "as": 0,
    "start": "2026-12-28T20:00:00+02:00"
   }
  }
