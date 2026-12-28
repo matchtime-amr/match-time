@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T22:15:02.269Z",
+ "generated": "2026-12-28T16:26:25.946Z",
  "day": "2026-12-28",
  "src": "365scores.com",
  "api": {
@@ -12,16 +12,49 @@
    "comp": "552",
    "home": "الجونة",
    "away": "غزل المحلة",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 0,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": 64.0,
    "score": {
-    "الجونة": -1,
-    "غزل المحلة": -1
+    "الجونة": 0,
+    "غزل المحلة": 1
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "37'",
+     "min": 37.0,
+     "type": "goal",
+     "team": "غزل المحلة",
+     "player": "أحمد عتمان",
+     "detail": "0-1 · هدف ميداني"
+    },
+    {
+     "minute": "45+1'",
+     "min": 46.0,
+     "type": "sub",
+     "team": "الجونة",
+     "player": "رضا صلاح",
+     "detail": null
+    },
+    {
+     "minute": "53'",
+     "min": 53.0,
+     "type": "yellow",
+     "team": "الجونة",
+     "player": "مايكل إيغبيما",
+     "detail": null
+    },
+    {
+     "minute": "62'",
+     "min": 62.0,
+     "type": "yellow",
+     "team": "الجونة",
+     "player": "إسلام أبوسليمة",
+     "detail": null
+    }
+   ],
+   "as": 1,
    "start": "2026-12-28T17:00:00+02:00"
   },
   "552|المقاولون العرب|ابو قير للاسمدة": {
@@ -29,16 +62,73 @@
    "comp": "552",
    "home": "المقاولون العرب",
    "away": "ابو قير للاسمدة",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 0,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": 63.0,
    "score": {
-    "المقاولون العرب": -1,
-    "ابو قير للاسمدة": -1
+    "المقاولون العرب": 0,
+    "ابو قير للاسمدة": 0
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "4'",
+     "min": 4.0,
+     "type": "yellow",
+     "team": "ابو قير للاسمدة",
+     "player": "محمد أشرف أوشا",
+     "detail": null
+    },
+    {
+     "minute": "42'",
+     "min": 42.0,
+     "type": "yellow",
+     "team": "ابو قير للاسمدة",
+     "player": "علي حسين",
+     "detail": null
+    },
+    {
+     "minute": "45+1'",
+     "min": 46.0,
+     "type": "sub",
+     "team": "ابو قير للاسمدة",
+     "player": "محمد علاء",
+     "detail": null
+    },
+    {
+     "minute": "48'",
+     "min": 48.0,
+     "type": "red",
+     "team": "ابو قير للاسمدة",
+     "player": "علي حسين",
+     "detail": "Second Yellow Card"
+    },
+    {
+     "minute": "59'",
+     "min": 59.0,
+     "type": "sub",
+     "team": "المقاولون العرب",
+     "player": "أحمد فؤاد",
+     "detail": null
+    },
+    {
+     "minute": "61'",
+     "min": 61.0,
+     "type": "yellow",
+     "team": "المقاولون العرب",
+     "player": "أحمد فؤاد",
+     "detail": null
+    },
+    {
+     "minute": "62'",
+     "min": 62.0,
+     "type": "sub",
+     "team": "ابو قير للاسمدة",
+     "player": "أحمد خالد",
+     "detail": null
+    }
+   ],
+   "as": 0,
    "start": "2026-12-28T17:00:00+02:00"
   },
   "552|القناة|منتخب السويس بتروجت": {
