@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T16:15:13Z",
+ "generated": "2026-12-29T19:19:59Z",
  "day": "2026-12-29",
  "fixtures": {
   "7|إيفرتون|مانشستر سيتي": {
@@ -128,12 +128,12 @@
    "away": "بترول اسيوط",
    "score_home": 1,
    "score_away": 1,
-   "status": "live",
+   "status": "finished",
    "gid": 4804927,
    "live": {
-    "status": "live",
-    "statusText": "الشوط الثاني",
-    "minute": 54.0,
+    "status": "finished",
+    "statusText": "انتهت",
+    "minute": 90.0,
     "score": {
      "وادي دجلة": 1,
      "بترول اسيوط": 1
@@ -164,7 +164,7 @@
       "detail": "1-1 · هدف ميداني"
      },
      {
-      "minute": "45+1'",
+      "minute": "46'",
       "min": 46.0,
       "type": "sub",
       "team": "بترول اسيوط",
@@ -172,11 +172,83 @@
       "detail": null
      },
      {
-      "minute": "52'",
-      "min": 52.0,
+      "minute": "51'",
+      "min": 51.0,
       "type": "yellow",
       "team": "وادي دجلة",
       "player": "يحيى مصطفى",
+      "detail": null
+     },
+     {
+      "minute": "67'",
+      "min": 67.0,
+      "type": "sub",
+      "team": "وادي دجلة",
+      "player": "محمود دياسطي",
+      "detail": null
+     },
+     {
+      "minute": "67'",
+      "min": 67.0,
+      "type": "sub",
+      "team": "وادي دجلة",
+      "player": "آسر هاني",
+      "detail": null
+     },
+     {
+      "minute": "74'",
+      "min": 74.0,
+      "type": "sub",
+      "team": "وادي دجلة",
+      "player": "شادي ماهر",
+      "detail": null
+     },
+     {
+      "minute": "74'",
+      "min": 74.0,
+      "type": "sub",
+      "team": "وادي دجلة",
+      "player": "محمد عبد الرحيم",
+      "detail": null
+     },
+     {
+      "minute": "80'",
+      "min": 80.0,
+      "type": "sub",
+      "team": "بترول اسيوط",
+      "player": "محمد تايب هشه",
+      "detail": null
+     },
+     {
+      "minute": "81'",
+      "min": 81.0,
+      "type": "sub",
+      "team": "بترول اسيوط",
+      "player": "أحمد مجدي",
+      "detail": null
+     },
+     {
+      "minute": "86'",
+      "min": 86.0,
+      "type": "sub",
+      "team": "وادي دجلة",
+      "player": "حمزة حسان",
+      "detail": null
+     },
+     {
+      "minute": "87'",
+      "min": 86.0,
+      "type": "sub",
+      "team": "بترول اسيوط",
+      "player": "أحمد عربي",
+      "detail": null
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "sub",
+      "team": "بترول اسيوط",
+      "player": "جوشوا إيغاجي",
       "detail": null
      }
     ]
@@ -200,16 +272,16 @@
    "home": "طلائع الجيش",
    "away": "سيراميكا كليوباترا",
    "score_home": 1,
-   "score_away": 0,
-   "status": "live",
+   "score_away": 1,
+   "status": "finished",
    "gid": 4804925,
    "live": {
-    "status": "live",
-    "statusText": "الشوط الثاني",
-    "minute": 53.0,
+    "status": "finished",
+    "statusText": "انتهت",
+    "minute": 90.0,
     "score": {
      "طلائع الجيش": 1,
-     "سيراميكا كليوباترا": 0
+     "سيراميكا كليوباترا": 1
     },
     "events": [
      {
@@ -245,7 +317,7 @@
       "detail": null
      },
      {
-      "minute": "45+1'",
+      "minute": "46'",
       "min": 46.0,
       "type": "sub",
       "team": "طلائع الجيش",
@@ -259,6 +331,110 @@
       "team": "طلائع الجيش",
       "player": "يحيى مصطفى",
       "detail": "1-0 · هدف ميداني"
+     },
+     {
+      "minute": "58'",
+      "min": 58.0,
+      "type": "goal",
+      "team": "سيراميكا كليوباترا",
+      "player": "نيجك جراديشار",
+      "detail": "1-1 · ركلة جزاء"
+     },
+     {
+      "minute": "59'",
+      "min": 59.0,
+      "type": "yellow",
+      "team": "سيراميكا كليوباترا",
+      "player": "خالد النبريص",
+      "detail": null
+     },
+     {
+      "minute": "60'",
+      "min": 60.0,
+      "type": "sub",
+      "team": "سيراميكا كليوباترا",
+      "player": "حسين السيد",
+      "detail": null
+     },
+     {
+      "minute": "60'",
+      "min": 60.0,
+      "type": "sub",
+      "team": "سيراميكا كليوباترا",
+      "player": "صديق أوجولا",
+      "detail": null
+     },
+     {
+      "minute": "68'",
+      "min": 68.0,
+      "type": "sub",
+      "team": "طلائع الجيش",
+      "player": "كريم طارق",
+      "detail": null
+     },
+     {
+      "minute": "68'",
+      "min": 68.0,
+      "type": "sub",
+      "team": "طلائع الجيش",
+      "player": "إسماعيل أورو أوجورو",
+      "detail": null
+     },
+     {
+      "minute": "78'",
+      "min": 78.0,
+      "type": "sub",
+      "team": "طلائع الجيش",
+      "player": "خالد أبو زيادة",
+      "detail": null
+     },
+     {
+      "minute": "78'",
+      "min": 78.0,
+      "type": "sub",
+      "team": "سيراميكا كليوباترا",
+      "player": "محمد عماد",
+      "detail": null
+     },
+     {
+      "minute": "79'",
+      "min": 79.0,
+      "type": "yellow",
+      "team": "طلائع الجيش",
+      "player": "مصطفي الخواجة",
+      "detail": null
+     },
+     {
+      "minute": "83'",
+      "min": 83.0,
+      "type": "sub",
+      "team": "طلائع الجيش",
+      "player": "أحمد وحيد",
+      "detail": null
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "sub",
+      "team": "سيراميكا كليوباترا",
+      "player": "أيمن موكا",
+      "detail": null
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "yellow",
+      "team": "طلائع الجيش",
+      "player": "مؤمن محمود",
+      "detail": null
+     },
+     {
+      "minute": "90'",
+      "min": 90.0,
+      "type": "yellow",
+      "team": "سيراميكا كليوباترا",
+      "player": "نيجك جراديشار",
+      "detail": null
      }
     ]
    }
@@ -280,19 +456,44 @@
    "comp": "552",
    "home": "مودرن سبورت",
    "away": "المصري",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 0,
+   "score_away": 0,
+   "status": "live",
    "gid": 4804931,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": 52.0,
     "score": {
-     "مودرن سبورت": -1,
-     "المصري": -1
+     "مودرن سبورت": 0,
+     "المصري": 0
     },
-    "events": []
+    "events": [
+     {
+      "minute": "45+1'",
+      "min": 46.0,
+      "type": "sub",
+      "team": "مودرن سبورت",
+      "player": "احمد مصطفى",
+      "detail": null
+     },
+     {
+      "minute": "46'",
+      "min": 46.0,
+      "type": "sub",
+      "team": "مودرن سبورت",
+      "player": "عبدالرحمن رزق",
+      "detail": null
+     },
+     {
+      "minute": "47'",
+      "min": 47.0,
+      "type": "sub",
+      "team": "مودرن سبورت",
+      "player": "محمد مسعد",
+      "detail": null
+     }
+    ]
    }
   },
   "552|زد|سموحة": {
@@ -312,21 +513,46 @@
    "comp": "552",
    "home": "زد",
    "away": "سموحة",
-   "score_home": -1,
-   "score_away": -1,
-   "status": "upcoming",
+   "score_home": 0,
+   "score_away": 0,
+   "status": "live",
    "gid": 4804929,
    "live": {
-    "status": "upcoming",
-    "statusText": "لم تبدأ",
-    "minute": null,
+    "status": "live",
+    "statusText": "الشوط الثاني",
+    "minute": 53.0,
     "score": {
-     "زد": -1,
-     "سموحة": -1
+     "زد": 0,
+     "سموحة": 0
     },
-    "events": []
+    "events": [
+     {
+      "minute": "38'",
+      "min": 38.0,
+      "type": "sub",
+      "team": "سموحة",
+      "player": "عبدالغني محمد",
+      "detail": null
+     },
+     {
+      "minute": "45+1'",
+      "min": 46.0,
+      "type": "sub",
+      "team": "زد",
+      "player": "محمد ربيعة",
+      "detail": null
+     },
+     {
+      "minute": "45+1'",
+      "min": 46.0,
+      "type": "sub",
+      "team": "سموحة",
+      "player": "علي جمال",
+      "detail": null
+     }
+    ]
    }
   }
  },
- "updated": "2026-12-29T16:15:11Z"
+ "updated": "2026-12-29T19:17:04Z"
 }
