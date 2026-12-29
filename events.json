@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T22:10:59Z",
+ "generated": "2026-12-29T16:15:13Z",
  "day": "2026-12-29",
  "src": "365scores.com",
  "api": {
@@ -63,16 +63,57 @@
    "comp": "552",
    "home": "وادي دجلة",
    "away": "بترول اسيوط",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 1,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": 54.0,
    "score": {
-    "وادي دجلة": -1,
-    "بترول اسيوط": -1
+    "وادي دجلة": 1,
+    "بترول اسيوط": 1
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "29'",
+     "min": 29.0,
+     "type": "goal",
+     "team": "وادي دجلة",
+     "player": "زياد أسامة",
+     "detail": "1-0 · هدف ميداني"
+    },
+    {
+     "minute": "39'",
+     "min": 39.0,
+     "type": "yellow",
+     "team": "وادي دجلة",
+     "player": "محمد سعيد جهينة",
+     "detail": null
+    },
+    {
+     "minute": "45'",
+     "min": 45.0,
+     "type": "goal",
+     "team": "بترول اسيوط",
+     "player": "شي بوندي",
+     "detail": "1-1 · هدف ميداني"
+    },
+    {
+     "minute": "45+1'",
+     "min": 46.0,
+     "type": "sub",
+     "team": "بترول اسيوط",
+     "player": "محمد عيد",
+     "detail": null
+    },
+    {
+     "minute": "52'",
+     "min": 52.0,
+     "type": "yellow",
+     "team": "وادي دجلة",
+     "player": "يحيى مصطفى",
+     "detail": null
+    }
+   ],
+   "as": 1,
    "start": "2026-12-29T17:00:00+02:00"
   },
   "552|طلائع الجيش|سيراميكا كليوباترا": {
@@ -80,16 +121,65 @@
    "comp": "552",
    "home": "طلائع الجيش",
    "away": "سيراميكا كليوباترا",
-   "hs": -1,
-   "status": "upcoming",
-   "statusText": "لم تبدأ",
-   "minute": null,
+   "hs": 1,
+   "status": "live",
+   "statusText": "الشوط الثاني",
+   "minute": 53.0,
    "score": {
-    "طلائع الجيش": -1,
-    "سيراميكا كليوباترا": -1
+    "طلائع الجيش": 1,
+    "سيراميكا كليوباترا": 0
    },
-   "events": [],
-   "as": -1,
+   "events": [
+    {
+     "minute": "1'",
+     "min": 1.0,
+     "type": "yellow",
+     "team": "طلائع الجيش",
+     "player": "رجب عمران",
+     "detail": null
+    },
+    {
+     "minute": "15'",
+     "min": 15.0,
+     "type": "woodwork",
+     "team": "سيراميكا كليوباترا",
+     "player": "خالد النبريص",
+     "detail": null
+    },
+    {
+     "minute": "36'",
+     "min": 36.0,
+     "type": "yellow",
+     "team": "طلائع الجيش",
+     "player": "عمرو طارق",
+     "detail": null
+    },
+    {
+     "minute": "38'",
+     "min": 38.0,
+     "type": "yellow",
+     "team": "طلائع الجيش",
+     "player": "جمعة مشهور",
+     "detail": null
+    },
+    {
+     "minute": "45+1'",
+     "min": 46.0,
+     "type": "sub",
+     "team": "طلائع الجيش",
+     "player": "يحيى مصطفى",
+     "detail": null
+    },
+    {
+     "minute": "50'",
+     "min": 50.0,
+     "type": "goal",
+     "team": "طلائع الجيش",
+     "player": "يحيى مصطفى",
+     "detail": "1-0 · هدف ميداني"
+    }
+   ],
+   "as": 0,
    "start": "2026-12-29T17:00:00+02:00"
   },
   "552|مودرن سبورت|المصري": {
