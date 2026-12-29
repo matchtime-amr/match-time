@@ -1,446 +1,130 @@
 {
- "generated": "2026-12-29T19:19:59Z",
- "day": "2026-12-29",
+ "generated": "2026-12-29T22:18:46Z",
+ "day": "2026-12-30",
  "src": "365scores.com",
  "api": {
   "game": "https://webws.365scores.com/web/game/?appTypeId=5&langId=27&timezoneName=Egypt%20Standard%20Time&userCountryId=59&gameId=<gid>",
   "cors": "access-control-allow-origin: *"
  },
  "matches": {
-  "7|إيفرتون|مانشستر سيتي": {
-   "gid": 4741928,
+  "7|فولهام|أرسنال": {
+   "gid": 4741927,
    "comp": null,
-   "home": "إيفرتون",
-   "away": "مانشستر سيتي",
+   "home": "فولهام",
+   "away": "أرسنال",
    "hs": -1,
    "status": "upcoming",
    "statusText": "لم تبدأ",
    "minute": null,
    "score": {
-    "إيفرتون": -1,
-    "مانشستر سيتي": -1
+    "فولهام": -1,
+    "أرسنال": -1
    },
    "events": [],
    "as": -1,
-   "start": "2026-12-29T22:15:00+02:00"
+   "start": "2026-12-30T21:30:00+02:00"
   },
-  "7|توتنهام هوتسبر|برايتون": {
-   "gid": 4741922,
+  "7|أستون فيلا|ليفربول": {
+   "gid": 4741931,
    "comp": null,
-   "home": "توتنهام هوتسبر",
-   "away": "برايتون",
+   "home": "أستون فيلا",
+   "away": "ليفربول",
    "hs": -1,
    "status": "upcoming",
    "statusText": "لم تبدأ",
    "minute": null,
    "score": {
-    "توتنهام هوتسبر": -1,
-    "برايتون": -1
+    "أستون فيلا": -1,
+    "ليفربول": -1
    },
    "events": [],
    "as": -1,
-   "start": "2026-12-29T21:30:00+02:00"
+   "start": "2026-12-30T22:15:00+02:00"
   },
-  "7|هال سيتي|ليدز يونايتد": {
-   "gid": 4741926,
+  "7|إبسويتش تاون|تشيلسي": {
+   "gid": 4741925,
    "comp": null,
-   "home": "هال سيتي",
-   "away": "ليدز يونايتد",
+   "home": "إبسويتش تاون",
+   "away": "تشيلسي",
    "hs": -1,
    "status": "upcoming",
    "statusText": "لم تبدأ",
    "minute": null,
    "score": {
-    "هال سيتي": -1,
-    "ليدز يونايتد": -1
+    "إبسويتش تاون": -1,
+    "تشيلسي": -1
    },
    "events": [],
    "as": -1,
-   "start": "2026-12-29T21:30:00+02:00"
+   "start": "2026-12-30T22:15:00+02:00"
   },
-  "552|وادي دجلة|بترول اسيوط": {
-   "gid": 4804927,
-   "comp": "552",
-   "home": "وادي دجلة",
-   "away": "بترول اسيوط",
-   "hs": 1,
-   "status": "finished",
-   "statusText": "انتهت",
-   "minute": 90.0,
+  "7|مانشستر يونايتد|سندرلاند": {
+   "gid": 4741924,
+   "comp": null,
+   "home": "مانشستر يونايتد",
+   "away": "سندرلاند",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
    "score": {
-    "وادي دجلة": 1,
-    "بترول اسيوط": 1
+    "مانشستر يونايتد": -1,
+    "سندرلاند": -1
    },
-   "events": [
-    {
-     "minute": "29'",
-     "min": 29.0,
-     "type": "goal",
-     "team": "وادي دجلة",
-     "player": "زياد أسامة",
-     "detail": "1-0 · هدف ميداني"
-    },
-    {
-     "minute": "39'",
-     "min": 39.0,
-     "type": "yellow",
-     "team": "وادي دجلة",
-     "player": "محمد سعيد جهينة",
-     "detail": null
-    },
-    {
-     "minute": "45'",
-     "min": 45.0,
-     "type": "goal",
-     "team": "بترول اسيوط",
-     "player": "شي بوندي",
-     "detail": "1-1 · هدف ميداني"
-    },
-    {
-     "minute": "46'",
-     "min": 46.0,
-     "type": "sub",
-     "team": "بترول اسيوط",
-     "player": "محمد عيد",
-     "detail": null
-    },
-    {
-     "minute": "51'",
-     "min": 51.0,
-     "type": "yellow",
-     "team": "وادي دجلة",
-     "player": "يحيى مصطفى",
-     "detail": null
-    },
-    {
-     "minute": "67'",
-     "min": 67.0,
-     "type": "sub",
-     "team": "وادي دجلة",
-     "player": "محمود دياسطي",
-     "detail": null
-    },
-    {
-     "minute": "67'",
-     "min": 67.0,
-     "type": "sub",
-     "team": "وادي دجلة",
-     "player": "آسر هاني",
-     "detail": null
-    },
-    {
-     "minute": "74'",
-     "min": 74.0,
-     "type": "sub",
-     "team": "وادي دجلة",
-     "player": "شادي ماهر",
-     "detail": null
-    },
-    {
-     "minute": "74'",
-     "min": 74.0,
-     "type": "sub",
-     "team": "وادي دجلة",
-     "player": "محمد عبد الرحيم",
-     "detail": null
-    },
-    {
-     "minute": "80'",
-     "min": 80.0,
-     "type": "sub",
-     "team": "بترول اسيوط",
-     "player": "محمد تايب هشه",
-     "detail": null
-    },
-    {
-     "minute": "81'",
-     "min": 81.0,
-     "type": "sub",
-     "team": "بترول اسيوط",
-     "player": "أحمد مجدي",
-     "detail": null
-    },
-    {
-     "minute": "86'",
-     "min": 86.0,
-     "type": "sub",
-     "team": "وادي دجلة",
-     "player": "حمزة حسان",
-     "detail": null
-    },
-    {
-     "minute": "87'",
-     "min": 86.0,
-     "type": "sub",
-     "team": "بترول اسيوط",
-     "player": "أحمد عربي",
-     "detail": null
-    },
-    {
-     "minute": "90'",
-     "min": 90.0,
-     "type": "sub",
-     "team": "بترول اسيوط",
-     "player": "جوشوا إيغاجي",
-     "detail": null
-    }
-   ],
-   "as": 1,
-   "start": "2026-12-29T17:00:00+02:00"
+   "events": [],
+   "as": -1,
+   "start": "2026-12-30T21:30:00+02:00"
   },
-  "552|طلائع الجيش|سيراميكا كليوباترا": {
-   "gid": 4804925,
-   "comp": "552",
-   "home": "طلائع الجيش",
-   "away": "سيراميكا كليوباترا",
-   "hs": 1,
-   "status": "finished",
-   "statusText": "انتهت",
-   "minute": 90.0,
+  "7|نيوكاسل يونايتد|نوتنجهام فورست": {
+   "gid": 4741923,
+   "comp": null,
+   "home": "نيوكاسل يونايتد",
+   "away": "نوتنجهام فورست",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
    "score": {
-    "طلائع الجيش": 1,
-    "سيراميكا كليوباترا": 1
+    "نيوكاسل يونايتد": -1,
+    "نوتنجهام فورست": -1
    },
-   "events": [
-    {
-     "minute": "1'",
-     "min": 1.0,
-     "type": "yellow",
-     "team": "طلائع الجيش",
-     "player": "رجب عمران",
-     "detail": null
-    },
-    {
-     "minute": "15'",
-     "min": 15.0,
-     "type": "woodwork",
-     "team": "سيراميكا كليوباترا",
-     "player": "خالد النبريص",
-     "detail": null
-    },
-    {
-     "minute": "36'",
-     "min": 36.0,
-     "type": "yellow",
-     "team": "طلائع الجيش",
-     "player": "عمرو طارق",
-     "detail": null
-    },
-    {
-     "minute": "38'",
-     "min": 38.0,
-     "type": "yellow",
-     "team": "طلائع الجيش",
-     "player": "جمعة مشهور",
-     "detail": null
-    },
-    {
-     "minute": "46'",
-     "min": 46.0,
-     "type": "sub",
-     "team": "طلائع الجيش",
-     "player": "يحيى مصطفى",
-     "detail": null
-    },
-    {
-     "minute": "50'",
-     "min": 50.0,
-     "type": "goal",
-     "team": "طلائع الجيش",
-     "player": "يحيى مصطفى",
-     "detail": "1-0 · هدف ميداني"
-    },
-    {
-     "minute": "58'",
-     "min": 58.0,
-     "type": "goal",
-     "team": "سيراميكا كليوباترا",
-     "player": "نيجك جراديشار",
-     "detail": "1-1 · ركلة جزاء"
-    },
-    {
-     "minute": "59'",
-     "min": 59.0,
-     "type": "yellow",
-     "team": "سيراميكا كليوباترا",
-     "player": "خالد النبريص",
-     "detail": null
-    },
-    {
-     "minute": "60'",
-     "min": 60.0,
-     "type": "sub",
-     "team": "سيراميكا كليوباترا",
-     "player": "حسين السيد",
-     "detail": null
-    },
-    {
-     "minute": "60'",
-     "min": 60.0,
-     "type": "sub",
-     "team": "سيراميكا كليوباترا",
-     "player": "صديق أوجولا",
-     "detail": null
-    },
-    {
-     "minute": "68'",
-     "min": 68.0,
-     "type": "sub",
-     "team": "طلائع الجيش",
-     "player": "كريم طارق",
-     "detail": null
-    },
-    {
-     "minute": "68'",
-     "min": 68.0,
-     "type": "sub",
-     "team": "طلائع الجيش",
-     "player": "إسماعيل أورو أوجورو",
-     "detail": null
-    },
-    {
-     "minute": "78'",
-     "min": 78.0,
-     "type": "sub",
-     "team": "طلائع الجيش",
-     "player": "خالد أبو زيادة",
-     "detail": null
-    },
-    {
-     "minute": "78'",
-     "min": 78.0,
-     "type": "sub",
-     "team": "سيراميكا كليوباترا",
-     "player": "محمد عماد",
-     "detail": null
-    },
-    {
-     "minute": "79'",
-     "min": 79.0,
-     "type": "yellow",
-     "team": "طلائع الجيش",
-     "player": "مصطفي الخواجة",
-     "detail": null
-    },
-    {
-     "minute": "83'",
-     "min": 83.0,
-     "type": "sub",
-     "team": "طلائع الجيش",
-     "player": "أحمد وحيد",
-     "detail": null
-    },
-    {
-     "minute": "90'",
-     "min": 90.0,
-     "type": "sub",
-     "team": "سيراميكا كليوباترا",
-     "player": "أيمن موكا",
-     "detail": null
-    },
-    {
-     "minute": "90'",
-     "min": 90.0,
-     "type": "yellow",
-     "team": "طلائع الجيش",
-     "player": "مؤمن محمود",
-     "detail": null
-    },
-    {
-     "minute": "90'",
-     "min": 90.0,
-     "type": "yellow",
-     "team": "سيراميكا كليوباترا",
-     "player": "نيجك جراديشار",
-     "detail": null
-    }
-   ],
-   "as": 1,
-   "start": "2026-12-29T17:00:00+02:00"
+   "events": [],
+   "as": -1,
+   "start": "2026-12-30T21:30:00+02:00"
   },
-  "552|مودرن سبورت|المصري": {
-   "gid": 4804931,
-   "comp": "552",
-   "home": "مودرن سبورت",
-   "away": "المصري",
-   "hs": 0,
-   "status": "live",
-   "statusText": "الشوط الثاني",
-   "minute": 52.0,
+  "7|كريستال بالاس|بورنموث": {
+   "gid": 4741929,
+   "comp": null,
+   "home": "كريستال بالاس",
+   "away": "بورنموث",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
    "score": {
-    "مودرن سبورت": 0,
-    "المصري": 0
+    "كريستال بالاس": -1,
+    "بورنموث": -1
    },
-   "events": [
-    {
-     "minute": "45+1'",
-     "min": 46.0,
-     "type": "sub",
-     "team": "مودرن سبورت",
-     "player": "احمد مصطفى",
-     "detail": null
-    },
-    {
-     "minute": "46'",
-     "min": 46.0,
-     "type": "sub",
-     "team": "مودرن سبورت",
-     "player": "عبدالرحمن رزق",
-     "detail": null
-    },
-    {
-     "minute": "47'",
-     "min": 47.0,
-     "type": "sub",
-     "team": "مودرن سبورت",
-     "player": "محمد مسعد",
-     "detail": null
-    }
-   ],
-   "as": 0,
-   "start": "2026-12-29T20:00:00+02:00"
+   "events": [],
+   "as": -1,
+   "start": "2026-12-30T21:30:00+02:00"
   },
-  "552|زد|سموحة": {
-   "gid": 4804929,
-   "comp": "552",
-   "home": "زد",
-   "away": "سموحة",
-   "hs": 0,
-   "status": "live",
-   "statusText": "الشوط الثاني",
-   "minute": 53.0,
+  "7|كوفنتري سيتي|برينتفورد": {
+   "gid": 4741930,
+   "comp": null,
+   "home": "كوفنتري سيتي",
+   "away": "برينتفورد",
+   "hs": -1,
+   "status": "upcoming",
+   "statusText": "لم تبدأ",
+   "minute": null,
    "score": {
-    "زد": 0,
-    "سموحة": 0
+    "كوفنتري سيتي": -1,
+    "برينتفورد": -1
    },
-   "events": [
-    {
-     "minute": "38'",
-     "min": 38.0,
-     "type": "sub",
-     "team": "سموحة",
-     "player": "عبدالغني محمد",
-     "detail": null
-    },
-    {
-     "minute": "45+1'",
-     "min": 46.0,
-     "type": "sub",
-     "team": "زد",
-     "player": "محمد ربيعة",
-     "detail": null
-    },
-    {
-     "minute": "45+1'",
-     "min": 46.0,
-     "type": "sub",
-     "team": "سموحة",
-     "player": "علي جمال",
-     "detail": null
-    }
-   ],
-   "as": 0,
-   "start": "2026-12-29T20:00:00+02:00"
+   "events": [],
+   "as": -1,
+   "start": "2026-12-30T21:30:00+02:00"
   }
  }
 }
